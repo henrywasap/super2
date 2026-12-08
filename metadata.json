@@ -1,0 +1,6 @@
+{
+  "name": "Súper La Ceiba · ERP de Control",
+  "description": "Sistema ERP con POS, control de ubicaciones, FEFO, arqueo ciego, conciliación de tarjetas, compras 3-way match, CxC, planilla y Dashboard de Fugas para Súper La Ceiba.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

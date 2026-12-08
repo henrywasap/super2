@@ -1,0 +1,2112 @@
+fecha,cliente,tipo,monto
+2025-01-01,Vulcanizadora Rápida,Venta a crédito,29.77
+2025-01-01,Familia Alas,Venta a crédito,44.64
+2025-01-01,Comedor El Pilar,Venta a crédito,0.87
+2025-01-02,Cafetín UDB Norte,Venta a crédito,10.77
+2025-01-02,Familia Alas,Venta a crédito,3.1
+2025-01-02,Iglesia Betania,Venta a crédito,53.96
+2025-01-02,Familia Menjívar,Venta a crédito,3.68
+2025-01-02,Comedor El Pilar,Venta a crédito,1.16
+2025-01-02,Librería Escolar,Venta a crédito,18.07
+2025-01-03,Familia Orellana,Venta a crédito,7.44
+2025-01-03,Cancha Los Pinos,Venta a crédito,12.54
+2025-01-03,Clínica Dental Sonrisa,Venta a crédito,29.44
+2025-01-03,Panadería La Espiga,Venta a crédito,40.56
+2025-01-04,Taller Don Memo,Venta a crédito,5.02
+2025-01-04,Don Chepe (vecino),Venta a crédito,17.79
+2025-01-04,Clínica Dental Sonrisa,Venta a crédito,63.89
+2025-01-05,Cancha Los Pinos,Venta a crédito,38.52
+2025-01-05,Escuela Santa Lucía,Venta a crédito,4.37
+2025-01-05,Cafetín UDB Norte,Venta a crédito,32.85
+2025-01-05,Familia Pineda,Venta a crédito,1.43
+2025-01-05,Comedor Las Palmas,Venta a crédito,9.53
+2025-01-05,Familia Menjívar,Venta a crédito,8.06
+2025-01-06,Taller Don Memo,Venta a crédito,31.2
+2025-01-06,Familia Alas,Venta a crédito,11.78
+2025-01-06,Escuela Santa Lucía,Venta a crédito,20.44
+2025-01-06,Comedor El Pilar,Venta a crédito,8.31
+2025-01-07,Familia Orellana,Venta a crédito,29.82
+2025-01-07,Veterinaria Patitas,Venta a crédito,7.91
+2025-01-07,Cafetín UDB Norte,Venta a crédito,26.0
+2025-01-08,Familia Menjívar,Venta a crédito,24.19
+2025-01-08,Barbería Fénix,Venta a crédito,35.06
+2025-01-08,Pupusería Doña Tina,Venta a crédito,19.44
+2025-01-09,Taller El Cholo,Venta a crédito,5.47
+2025-01-09,Familia Orellana,Venta a crédito,14.71
+2025-01-09,Barbería Fénix,Venta a crédito,5.25
+2025-01-09,Ferretería La Unión,Venta a crédito,31.85
+2025-01-09,Familia Menjívar,Venta a crédito,8.02
+2025-01-10,Don Chepe (vecino),Venta a crédito,67.25
+2025-01-10,Familia Alas,Venta a crédito,10.09
+2025-01-10,Pupusería Doña Tina,Venta a crédito,19.24
+2025-01-11,Comedor Las Palmas,Venta a crédito,23.56
+2025-01-11,Familia Menjívar,Venta a crédito,14.15
+2025-01-11,Familia Orellana,Venta a crédito,57.28
+2025-01-12,Cancha Los Pinos,Venta a crédito,4.18
+2025-01-12,Taller El Cholo,Venta a crédito,9.8
+2025-01-12,Ferretería La Unión,Venta a crédito,20.44
+2025-01-12,Familia Alas,Venta a crédito,0.83
+2025-01-12,Librería Escolar,Venta a crédito,2.12
+2025-01-12,Clínica Dental Sonrisa,Venta a crédito,69.04
+2025-01-13,Doña Rosa (tienda vecina),Venta a crédito,9.83
+2025-01-13,Vulcanizadora Rápida,Venta a crédito,30.5
+2025-01-13,Comedor El Pilar,Venta a crédito,0.67
+2025-01-13,Don Chepe (vecino),Venta a crédito,2.05
+2025-01-13,Escuela Santa Lucía,Venta a crédito,6.97
+2025-01-13,Familia Cruz,Venta a crédito,9.99
+2025-01-14,Taller El Cholo,Venta a crédito,20.88
+2025-01-14,Librería Escolar,Venta a crédito,17.31
+2025-01-14,Cafetín UDB Norte,Venta a crédito,19.58
+2025-01-15,Cafetín UDB Norte,Venta a crédito,26.23
+2025-01-15,Don Chepe (vecino),Venta a crédito,2.75
+2025-01-15,Pupusería Doña Tina,Venta a crédito,7.15
+2025-01-15,Familia Alas,Venta a crédito,15.81
+2025-01-15,Familia Pineda,Venta a crédito,18.81
+2025-01-15,Doña Rosa (tienda vecina),Venta a crédito,12.74
+2025-01-15,Doña Rosa (tienda vecina),Abono,-15.77
+2025-01-15,Taller El Cholo,Abono,-17.91
+2025-01-15,Comedor Las Palmas,Abono,-28.1
+2025-01-15,Iglesia Betania,Abono,-17.26
+2025-01-15,Escuela Santa Lucía,Abono,-9.87
+2025-01-15,Familia Menjívar,Abono,-17.98
+2025-01-15,Panadería La Espiga,Abono,-11.74
+2025-01-15,Pupusería Doña Tina,Abono,-12.91
+2025-01-15,Cancha Los Pinos,Abono,-28.5
+2025-01-15,Familia Alas,Abono,-62.96
+2025-01-15,Barbería Fénix,Abono,-32.81
+2025-01-15,Librería Escolar,Abono,-31.38
+2025-01-15,Familia Pineda,Abono,-17.07
+2025-01-15,Don Chepe (vecino),Abono,-68.11
+2025-01-15,Clínica Dental Sonrisa,Abono,-120.65
+2025-01-15,Cafetín UDB Norte,Abono,-94.22
+2025-01-15,Taller Don Memo,Abono,-27.02
+2025-01-15,Comedor El Pilar,Abono,-7.52
+2025-01-15,Familia Cruz,Abono,-7.03
+2025-01-15,Veterinaria Patitas,Abono,-6.62
+2025-01-15,Ferretería La Unión,Abono,-36.11
+2025-01-15,Familia Orellana,Abono,-78.04
+2025-01-15,Vulcanizadora Rápida,Abono,-29.73
+2025-01-16,Taller El Cholo,Venta a crédito,30.05
+2025-01-16,Don Chepe (vecino),Venta a crédito,18.3
+2025-01-16,Cafetín UDB Norte,Venta a crédito,3.49
+2025-01-16,Cancha Los Pinos,Venta a crédito,0.49
+2025-01-16,Familia Alas,Venta a crédito,18.77
+2025-01-17,Comedor El Pilar,Venta a crédito,10.0
+2025-01-17,Familia Alas,Venta a crédito,33.11
+2025-01-17,Vulcanizadora Rápida,Venta a crédito,0.82
+2025-01-17,Don Chepe (vecino),Venta a crédito,16.18
+2025-01-17,Iglesia Betania,Venta a crédito,18.73
+2025-01-17,Comedor Las Palmas,Venta a crédito,0.49
+2025-01-18,Vulcanizadora Rápida,Venta a crédito,48.67
+2025-01-18,Escuela Santa Lucía,Venta a crédito,1.36
+2025-01-18,Barbería Fénix,Venta a crédito,12.13
+2025-01-18,Familia Rivas,Venta a crédito,16.38
+2025-01-18,Familia Pineda,Venta a crédito,10.91
+2025-01-19,Clínica Dental Sonrisa,Venta a crédito,15.06
+2025-01-19,Comedor El Pilar,Venta a crédito,12.98
+2025-01-19,Comedor Las Palmas,Venta a crédito,13.81
+2025-01-19,Vulcanizadora Rápida,Venta a crédito,4.71
+2025-01-19,Familia Pineda,Venta a crédito,47.34
+2025-01-20,Ferretería La Unión,Venta a crédito,19.08
+2025-01-20,Familia Rivas,Venta a crédito,23.83
+2025-01-20,Pupusería Doña Tina,Venta a crédito,11.31
+2025-01-21,Don Chepe (vecino),Venta a crédito,9.29
+2025-01-21,Familia Cruz,Venta a crédito,23.03
+2025-01-21,Familia Alas,Venta a crédito,5.8
+2025-01-21,Ferretería La Unión,Venta a crédito,26.1
+2025-01-21,Familia Pineda,Venta a crédito,6.59
+2025-01-21,Doña Rosa (tienda vecina),Venta a crédito,4.16
+2025-01-22,Don Chepe (vecino),Venta a crédito,2.19
+2025-01-22,Comedor El Pilar,Venta a crédito,9.22
+2025-01-22,Veterinaria Patitas,Venta a crédito,36.15
+2025-01-22,Panadería La Espiga,Venta a crédito,1.43
+2025-01-22,Doña Rosa (tienda vecina),Venta a crédito,19.45
+2025-01-23,Familia Menjívar,Venta a crédito,16.26
+2025-01-23,Cafetín UDB Norte,Venta a crédito,18.15
+2025-01-23,Don Chepe (vecino),Venta a crédito,4.27
+2025-01-23,Cancha Los Pinos,Venta a crédito,35.13
+2025-01-24,Librería Escolar,Venta a crédito,1.54
+2025-01-24,Cancha Los Pinos,Venta a crédito,2.78
+2025-01-24,Veterinaria Patitas,Venta a crédito,1.15
+2025-01-24,Familia Cruz,Venta a crédito,7.69
+2025-01-24,Taller Don Memo,Venta a crédito,22.21
+2025-01-24,Familia Pineda,Venta a crédito,57.74
+2025-01-25,Cafetín UDB Norte,Venta a crédito,18.0
+2025-01-25,Don Chepe (vecino),Venta a crédito,6.18
+2025-01-25,Librería Escolar,Venta a crédito,21.66
+2025-01-25,Panadería La Espiga,Venta a crédito,60.43
+2025-01-26,Iglesia Betania,Venta a crédito,5.21
+2025-01-26,Veterinaria Patitas,Venta a crédito,0.09
+2025-01-26,Taller El Cholo,Venta a crédito,31.85
+2025-01-26,Barbería Fénix,Venta a crédito,37.25
+2025-01-26,Don Chepe (vecino),Venta a crédito,0.06
+2025-01-26,Familia Rivas,Venta a crédito,24.85
+2025-01-27,Don Chepe (vecino),Venta a crédito,6.3
+2025-01-27,Iglesia Betania,Venta a crédito,26.77
+2025-01-27,Panadería La Espiga,Venta a crédito,1.22
+2025-01-27,Librería Escolar,Venta a crédito,21.38
+2025-01-28,Cafetín UDB Norte,Venta a crédito,18.72
+2025-01-28,Taller El Cholo,Venta a crédito,2.57
+2025-01-28,Cancha Los Pinos,Venta a crédito,7.54
+2025-01-28,Comedor El Pilar,Venta a crédito,5.93
+2025-01-28,Iglesia Betania,Venta a crédito,40.27
+2025-01-29,Iglesia Betania,Venta a crédito,23.23
+2025-01-29,Familia Pineda,Venta a crédito,6.84
+2025-01-29,Taller El Cholo,Venta a crédito,35.16
+2025-01-29,Librería Escolar,Venta a crédito,0.52
+2025-01-30,Don Chepe (vecino),Venta a crédito,6.04
+2025-01-30,Pupusería Doña Tina,Venta a crédito,3.35
+2025-01-30,Clínica Dental Sonrisa,Venta a crédito,63.47
+2025-01-30,Doña Rosa (tienda vecina),Abono,-24.24
+2025-01-30,Taller El Cholo,Abono,-58.78
+2025-01-30,Comedor Las Palmas,Abono,-14.78
+2025-01-30,Iglesia Betania,Abono,-50.68
+2025-01-30,Escuela Santa Lucía,Abono,-6.58
+2025-01-30,Familia Menjívar,Abono,-18.21
+2025-01-30,Panadería La Espiga,Abono,-32.02
+2025-01-30,Pupusería Doña Tina,Abono,-14.92
+2025-01-30,Cancha Los Pinos,Abono,-37.07
+2025-01-30,Familia Alas,Abono,-68.26
+2025-01-30,Barbería Fénix,Abono,-40.78
+2025-01-30,Librería Escolar,Abono,-43.32
+2025-01-30,Familia Pineda,Abono,-90.66
+2025-01-30,Don Chepe (vecino),Abono,-62.06
+2025-01-30,Clínica Dental Sonrisa,Abono,-90.65
+2025-01-30,Cafetín UDB Norte,Abono,-55.68
+2025-01-30,Familia Rivas,Abono,-36.41
+2025-01-30,Taller Don Memo,Abono,-24.85
+2025-01-30,Comedor El Pilar,Abono,-33.02
+2025-01-30,Familia Cruz,Abono,-23.55
+2025-01-30,Veterinaria Patitas,Abono,-32.34
+2025-01-30,Ferretería La Unión,Abono,-47.54
+2025-01-30,Familia Orellana,Abono,-21.83
+2025-01-30,Vulcanizadora Rápida,Abono,-49.9
+2025-01-31,Doña Rosa (tienda vecina),Venta a crédito,8.96
+2025-01-31,Familia Pineda,Venta a crédito,2.19
+2025-01-31,Taller Don Memo,Venta a crédito,4.55
+2025-01-31,Pupusería Doña Tina,Venta a crédito,4.2
+2025-01-31,Comedor Las Palmas,Venta a crédito,37.0
+2025-01-31,Don Chepe (vecino),Venta a crédito,35.66
+2025-02-01,Taller El Cholo,Venta a crédito,24.59
+2025-02-01,Comedor Las Palmas,Venta a crédito,2.05
+2025-02-01,Familia Pineda,Venta a crédito,37.63
+2025-02-01,Cafetín UDB Norte,Venta a crédito,6.05
+2025-02-01,Familia Rivas,Venta a crédito,14.33
+2025-02-01,Ferretería La Unión,Venta a crédito,0.7
+2025-02-02,Taller El Cholo,Venta a crédito,20.06
+2025-02-02,Familia Cruz,Venta a crédito,59.12
+2025-02-02,Escuela Santa Lucía,Venta a crédito,19.39
+2025-02-03,Cancha Los Pinos,Venta a crédito,1.36
+2025-02-03,Comedor El Pilar,Venta a crédito,36.56
+2025-02-03,Vulcanizadora Rápida,Venta a crédito,32.54
+2025-02-04,Familia Alas,Venta a crédito,0.07
+2025-02-04,Taller Don Memo,Venta a crédito,25.15
+2025-02-04,Familia Menjívar,Venta a crédito,10.79
+2025-02-04,Familia Orellana,Venta a crédito,16.7
+2025-02-05,Veterinaria Patitas,Venta a crédito,21.03
+2025-02-05,Familia Pineda,Venta a crédito,12.46
+2025-02-05,Familia Rivas,Venta a crédito,13.29
+2025-02-05,Cancha Los Pinos,Venta a crédito,7.57
+2025-02-06,Librería Escolar,Venta a crédito,3.66
+2025-02-06,Clínica Dental Sonrisa,Venta a crédito,7.37
+2025-02-06,Pupusería Doña Tina,Venta a crédito,32.96
+2025-02-06,Escuela Santa Lucía,Venta a crédito,6.98
+2025-02-06,Comedor El Pilar,Venta a crédito,18.39
+2025-02-06,Familia Orellana,Venta a crédito,12.14
+2025-02-07,Escuela Santa Lucía,Venta a crédito,29.93
+2025-02-07,Taller Don Memo,Venta a crédito,11.89
+2025-02-07,Familia Rivas,Venta a crédito,4.12
+2025-02-07,Panadería La Espiga,Venta a crédito,16.65
+2025-02-07,Familia Menjívar,Venta a crédito,14.16
+2025-02-08,Familia Pineda,Venta a crédito,11.34
+2025-02-08,Cafetín UDB Norte,Venta a crédito,14.87
+2025-02-08,Familia Cruz,Venta a crédito,9.0
+2025-02-08,Escuela Santa Lucía,Venta a crédito,15.14
+2025-02-08,Familia Orellana,Venta a crédito,31.15
+2025-02-09,Don Chepe (vecino),Venta a crédito,9.27
+2025-02-09,Ferretería La Unión,Venta a crédito,37.83
+2025-02-09,Familia Orellana,Venta a crédito,18.42
+2025-02-09,Cafetín UDB Norte,Venta a crédito,19.19
+2025-02-10,Pupusería Doña Tina,Venta a crédito,18.64
+2025-02-10,Comedor El Pilar,Venta a crédito,19.31
+2025-02-10,Taller Don Memo,Venta a crédito,24.25
+2025-02-11,Familia Alas,Venta a crédito,31.63
+2025-02-11,Cafetín UDB Norte,Venta a crédito,2.3
+2025-02-11,Taller El Cholo,Venta a crédito,3.12
+2025-02-11,Librería Escolar,Venta a crédito,4.22
+2025-02-11,Escuela Santa Lucía,Venta a crédito,0.71
+2025-02-11,Panadería La Espiga,Venta a crédito,17.13
+2025-02-12,Clínica Dental Sonrisa,Venta a crédito,25.12
+2025-02-12,Taller Don Memo,Venta a crédito,24.41
+2025-02-12,Veterinaria Patitas,Venta a crédito,24.92
+2025-02-13,Vulcanizadora Rápida,Venta a crédito,7.96
+2025-02-13,Don Chepe (vecino),Venta a crédito,4.14
+2025-02-13,Taller Don Memo,Venta a crédito,2.57
+2025-02-13,Barbería Fénix,Venta a crédito,57.3
+2025-02-14,Don Chepe (vecino),Venta a crédito,6.87
+2025-02-14,Familia Menjívar,Venta a crédito,9.0
+2025-02-14,Comedor El Pilar,Venta a crédito,22.36
+2025-02-14,Vulcanizadora Rápida,Venta a crédito,19.96
+2025-02-14,Cancha Los Pinos,Venta a crédito,10.63
+2025-02-14,Cafetín UDB Norte,Venta a crédito,1.67
+2025-02-15,Don Chepe (vecino),Venta a crédito,23.45
+2025-02-15,Cafetín UDB Norte,Venta a crédito,26.77
+2025-02-15,Comedor Las Palmas,Venta a crédito,42.29
+2025-02-15,Doña Rosa (tienda vecina),Abono,-11.57
+2025-02-15,Taller El Cholo,Abono,-54.24
+2025-02-15,Comedor Las Palmas,Abono,-59.99
+2025-02-15,Iglesia Betania,Abono,-30.47
+2025-02-15,Escuela Santa Lucía,Abono,-25.58
+2025-02-15,Familia Menjívar,Abono,-22.52
+2025-02-15,Panadería La Espiga,Abono,-27.46
+2025-02-15,Pupusería Doña Tina,Abono,-26.26
+2025-02-15,Cancha Los Pinos,Abono,-31.03
+2025-02-15,Familia Alas,Abono,-31.03
+2025-02-15,Barbería Fénix,Abono,-61.69
+2025-02-15,Librería Escolar,Abono,-11.78
+2025-02-15,Familia Pineda,Abono,-86.31
+2025-02-15,Don Chepe (vecino),Abono,-79.82
+2025-02-15,Clínica Dental Sonrisa,Abono,-45.89
+2025-02-15,Cafetín UDB Norte,Abono,-64.61
+2025-02-15,Familia Rivas,Abono,-31.09
+2025-02-15,Taller Don Memo,Abono,-69.26
+2025-02-15,Comedor El Pilar,Abono,-79.46
+2025-02-15,Familia Cruz,Abono,-58.96
+2025-02-15,Veterinaria Patitas,Abono,-39.9
+2025-02-15,Ferretería La Unión,Abono,-43.52
+2025-02-15,Familia Orellana,Abono,-60.22
+2025-02-15,Vulcanizadora Rápida,Abono,-55.12
+2025-02-16,Taller El Cholo,Venta a crédito,45.18
+2025-02-16,Veterinaria Patitas,Venta a crédito,4.85
+2025-02-16,Familia Alas,Venta a crédito,38.1
+2025-02-17,Panadería La Espiga,Venta a crédito,27.21
+2025-02-17,Ferretería La Unión,Venta a crédito,9.62
+2025-02-17,Familia Rivas,Venta a crédito,12.14
+2025-02-17,Cafetín UDB Norte,Venta a crédito,1.66
+2025-02-17,Taller Don Memo,Venta a crédito,8.09
+2025-02-18,Clínica Dental Sonrisa,Venta a crédito,25.67
+2025-02-18,Pupusería Doña Tina,Venta a crédito,9.92
+2025-02-18,Librería Escolar,Venta a crédito,13.98
+2025-02-18,Barbería Fénix,Venta a crédito,12.34
+2025-02-19,Familia Rivas,Venta a crédito,10.32
+2025-02-19,Familia Pineda,Venta a crédito,11.7
+2025-02-19,Cafetín UDB Norte,Venta a crédito,7.66
+2025-02-19,Familia Orellana,Venta a crédito,24.87
+2025-02-19,Familia Menjívar,Venta a crédito,10.57
+2025-02-19,Doña Rosa (tienda vecina),Venta a crédito,0.4
+2025-02-20,Cancha Los Pinos,Venta a crédito,20.29
+2025-02-20,Cafetín UDB Norte,Venta a crédito,7.02
+2025-02-20,Comedor El Pilar,Venta a crédito,23.59
+2025-02-20,Doña Rosa (tienda vecina),Venta a crédito,10.87
+2025-02-20,Don Chepe (vecino),Venta a crédito,3.79
+2025-02-21,Familia Orellana,Venta a crédito,16.81
+2025-02-21,Comedor Las Palmas,Venta a crédito,16.76
+2025-02-21,Familia Menjívar,Venta a crédito,10.98
+2025-02-21,Don Chepe (vecino),Venta a crédito,8.98
+2025-02-21,Panadería La Espiga,Venta a crédito,22.85
+2025-02-21,Familia Pineda,Venta a crédito,6.63
+2025-02-22,Cafetín UDB Norte,Venta a crédito,20.07
+2025-02-22,Familia Alas,Venta a crédito,37.55
+2025-02-22,Familia Cruz,Venta a crédito,26.68
+2025-02-22,Panadería La Espiga,Venta a crédito,0.38
+2025-02-23,Familia Rivas,Venta a crédito,0.06
+2025-02-23,Comedor El Pilar,Venta a crédito,53.9
+2025-02-23,Clínica Dental Sonrisa,Venta a crédito,18.97
+2025-02-24,Taller El Cholo,Venta a crédito,2.42
+2025-02-24,Familia Alas,Venta a crédito,33.42
+2025-02-24,Veterinaria Patitas,Venta a crédito,4.01
+2025-02-24,Vulcanizadora Rápida,Venta a crédito,5.06
+2025-02-24,Pupusería Doña Tina,Venta a crédito,2.85
+2025-02-24,Familia Rivas,Venta a crédito,3.37
+2025-02-25,Veterinaria Patitas,Venta a crédito,11.46
+2025-02-25,Escuela Santa Lucía,Venta a crédito,50.93
+2025-02-25,Comedor Las Palmas,Venta a crédito,2.15
+2025-02-26,Escuela Santa Lucía,Venta a crédito,39.02
+2025-02-26,Veterinaria Patitas,Venta a crédito,0.79
+2025-02-26,Vulcanizadora Rápida,Venta a crédito,16.37
+2025-02-26,Comedor Las Palmas,Venta a crédito,17.59
+2025-02-27,Barbería Fénix,Venta a crédito,45.27
+2025-02-27,Familia Pineda,Venta a crédito,10.59
+2025-02-27,Familia Menjívar,Venta a crédito,6.27
+2025-02-28,Don Chepe (vecino),Venta a crédito,20.29
+2025-02-28,Iglesia Betania,Venta a crédito,21.93
+2025-02-28,Ferretería La Unión,Venta a crédito,29.07
+2025-02-28,Doña Rosa (tienda vecina),Abono,-11.05
+2025-02-28,Taller El Cholo,Abono,-50.34
+2025-02-28,Comedor Las Palmas,Abono,-47.17
+2025-02-28,Iglesia Betania,Abono,-27.16
+2025-02-28,Escuela Santa Lucía,Abono,-47.94
+2025-02-28,Familia Menjívar,Abono,-25.94
+2025-02-28,Panadería La Espiga,Abono,-38.43
+2025-02-28,Pupusería Doña Tina,Abono,-22.2
+2025-02-28,Cancha Los Pinos,Abono,-24.52
+2025-02-28,Familia Alas,Abono,-94.59
+2025-02-28,Barbería Fénix,Abono,-51.29
+2025-02-28,Librería Escolar,Abono,-14.56
+2025-02-28,Familia Pineda,Abono,-37.47
+2025-02-28,Don Chepe (vecino),Abono,-51.81
+2025-02-28,Clínica Dental Sonrisa,Abono,-46.89
+2025-02-28,Cafetín UDB Norte,Abono,-54.76
+2025-02-28,Familia Rivas,Abono,-29.78
+2025-02-28,Taller Don Memo,Abono,-27.65
+2025-02-28,Comedor El Pilar,Abono,-82.7
+2025-02-28,Familia Cruz,Abono,-35.83
+2025-02-28,Veterinaria Patitas,Abono,-25.48
+2025-02-28,Ferretería La Unión,Abono,-36.59
+2025-02-28,Familia Orellana,Abono,-58.32
+2025-02-28,Vulcanizadora Rápida,Abono,-36.9
+2025-03-01,Familia Menjívar,Venta a crédito,31.29
+2025-03-01,Ferretería La Unión,Venta a crédito,62.5
+2025-03-01,Don Chepe (vecino),Venta a crédito,14.21
+2025-03-02,Cancha Los Pinos,Venta a crédito,9.1
+2025-03-02,Comedor Las Palmas,Venta a crédito,0.25
+2025-03-02,Familia Menjívar,Venta a crédito,2.02
+2025-03-02,Veterinaria Patitas,Venta a crédito,22.03
+2025-03-02,Escuela Santa Lucía,Venta a crédito,20.85
+2025-03-02,Clínica Dental Sonrisa,Venta a crédito,36.63
+2025-03-03,Cancha Los Pinos,Venta a crédito,22.11
+2025-03-03,Familia Pineda,Venta a crédito,20.97
+2025-03-03,Familia Rivas,Venta a crédito,22.3
+2025-03-04,Comedor El Pilar,Venta a crédito,26.17
+2025-03-04,Comedor Las Palmas,Venta a crédito,17.62
+2025-03-04,Taller Don Memo,Venta a crédito,20.23
+2025-03-05,Familia Pineda,Venta a crédito,3.79
+2025-03-05,Comedor El Pilar,Venta a crédito,22.61
+2025-03-05,Comedor Las Palmas,Venta a crédito,48.97
+2025-03-06,Taller Don Memo,Venta a crédito,30.43
+2025-03-06,Librería Escolar,Venta a crédito,16.88
+2025-03-06,Familia Menjívar,Venta a crédito,8.58
+2025-03-07,Librería Escolar,Venta a crédito,2.1
+2025-03-07,Escuela Santa Lucía,Venta a crédito,45.16
+2025-03-07,Clínica Dental Sonrisa,Venta a crédito,18.53
+2025-03-07,Doña Rosa (tienda vecina),Venta a crédito,6.37
+2025-03-08,Familia Rivas,Venta a crédito,43.2
+2025-03-08,Cafetín UDB Norte,Venta a crédito,7.19
+2025-03-08,Comedor Las Palmas,Venta a crédito,0.73
+2025-03-08,Panadería La Espiga,Venta a crédito,6.59
+2025-03-08,Ferretería La Unión,Venta a crédito,21.17
+2025-03-08,Familia Cruz,Venta a crédito,31.96
+2025-03-09,Comedor Las Palmas,Venta a crédito,34.76
+2025-03-09,Familia Pineda,Venta a crédito,7.76
+2025-03-09,Familia Cruz,Venta a crédito,11.62
+2025-03-09,Familia Menjívar,Venta a crédito,39.14
+2025-03-10,Pupusería Doña Tina,Venta a crédito,15.4
+2025-03-10,Veterinaria Patitas,Venta a crédito,39.23
+2025-03-10,Iglesia Betania,Venta a crédito,8.03
+2025-03-11,Doña Rosa (tienda vecina),Venta a crédito,20.34
+2025-03-11,Taller El Cholo,Venta a crédito,7.21
+2025-03-11,Taller Don Memo,Venta a crédito,37.27
+2025-03-12,Familia Orellana,Venta a crédito,33.11
+2025-03-12,Taller El Cholo,Venta a crédito,18.49
+2025-03-12,Librería Escolar,Venta a crédito,6.5
+2025-03-12,Taller Don Memo,Venta a crédito,10.55
+2025-03-13,Comedor El Pilar,Venta a crédito,3.9
+2025-03-13,Escuela Santa Lucía,Venta a crédito,37.33
+2025-03-13,Familia Alas,Venta a crédito,37.23
+2025-03-14,Taller Don Memo,Venta a crédito,63.49
+2025-03-14,Familia Menjívar,Venta a crédito,0.46
+2025-03-14,Comedor Las Palmas,Venta a crédito,12.7
+2025-03-14,Cafetín UDB Norte,Venta a crédito,3.08
+2025-03-15,Cancha Los Pinos,Venta a crédito,51.11
+2025-03-15,Panadería La Espiga,Venta a crédito,6.37
+2025-03-15,Familia Rivas,Venta a crédito,11.34
+2025-03-15,Vulcanizadora Rápida,Venta a crédito,43.04
+2025-03-15,Familia Alas,Venta a crédito,6.14
+2025-03-15,Librería Escolar,Venta a crédito,0.45
+2025-03-15,Doña Rosa (tienda vecina),Abono,-22.26
+2025-03-15,Taller El Cholo,Abono,-36.72
+2025-03-15,Comedor Las Palmas,Abono,-100.02
+2025-03-15,Iglesia Betania,Abono,-23.51
+2025-03-15,Escuela Santa Lucía,Abono,-62.68
+2025-03-15,Familia Menjívar,Abono,-46.01
+2025-03-15,Panadería La Espiga,Abono,-31.04
+2025-03-15,Pupusería Doña Tina,Abono,-19.1
+2025-03-15,Cancha Los Pinos,Abono,-57.02
+2025-03-15,Familia Alas,Abono,-51.44
+2025-03-15,Barbería Fénix,Abono,-13.96
+2025-03-15,Librería Escolar,Abono,-23.89
+2025-03-15,Familia Pineda,Abono,-33.4
+2025-03-15,Don Chepe (vecino),Abono,-16.25
+2025-03-15,Clínica Dental Sonrisa,Abono,-54.56
+2025-03-15,Cafetín UDB Norte,Abono,-18.23
+2025-03-15,Familia Rivas,Abono,-51.04
+2025-03-15,Taller Don Memo,Abono,-139.21
+2025-03-15,Comedor El Pilar,Abono,-50.76
+2025-03-15,Familia Cruz,Abono,-45.65
+2025-03-15,Veterinaria Patitas,Abono,-55.03
+2025-03-15,Ferretería La Unión,Abono,-78.99
+2025-03-15,Familia Orellana,Abono,-31.03
+2025-03-15,Vulcanizadora Rápida,Abono,-38.07
+2025-03-16,Familia Menjívar,Venta a crédito,51.56
+2025-03-16,Cancha Los Pinos,Venta a crédito,28.52
+2025-03-16,Librería Escolar,Venta a crédito,23.98
+2025-03-17,Cancha Los Pinos,Venta a crédito,2.9
+2025-03-17,Pupusería Doña Tina,Venta a crédito,3.12
+2025-03-17,Cafetín UDB Norte,Venta a crédito,21.1
+2025-03-17,Don Chepe (vecino),Venta a crédito,33.59
+2025-03-18,Taller El Cholo,Venta a crédito,26.92
+2025-03-18,Familia Cruz,Venta a crédito,28.43
+2025-03-18,Ferretería La Unión,Venta a crédito,12.13
+2025-03-19,Barbería Fénix,Venta a crédito,48.85
+2025-03-19,Comedor El Pilar,Venta a crédito,16.2
+2025-03-19,Ferretería La Unión,Venta a crédito,2.84
+2025-03-20,Cafetín UDB Norte,Venta a crédito,5.59
+2025-03-20,Cancha Los Pinos,Venta a crédito,42.37
+2025-03-20,Taller Don Memo,Venta a crédito,21.57
+2025-03-20,Escuela Santa Lucía,Venta a crédito,19.61
+2025-03-20,Ferretería La Unión,Venta a crédito,5.73
+2025-03-21,Veterinaria Patitas,Venta a crédito,28.28
+2025-03-21,Familia Menjívar,Venta a crédito,2.71
+2025-03-21,Taller El Cholo,Venta a crédito,43.31
+2025-03-21,Comedor El Pilar,Venta a crédito,4.71
+2025-03-21,Clínica Dental Sonrisa,Venta a crédito,7.52
+2025-03-21,Don Chepe (vecino),Venta a crédito,3.58
+2025-03-22,Cancha Los Pinos,Venta a crédito,76.7
+2025-03-22,Ferretería La Unión,Venta a crédito,1.78
+2025-03-22,Cafetín UDB Norte,Venta a crédito,6.94
+2025-03-23,Familia Cruz,Venta a crédito,3.98
+2025-03-23,Ferretería La Unión,Venta a crédito,12.64
+2025-03-23,Clínica Dental Sonrisa,Venta a crédito,49.79
+2025-03-23,Iglesia Betania,Venta a crédito,19.75
+2025-03-24,Barbería Fénix,Venta a crédito,7.59
+2025-03-24,Familia Orellana,Venta a crédito,25.25
+2025-03-24,Clínica Dental Sonrisa,Venta a crédito,11.97
+2025-03-24,Doña Rosa (tienda vecina),Venta a crédito,15.72
+2025-03-25,Comedor Las Palmas,Venta a crédito,6.18
+2025-03-25,Librería Escolar,Venta a crédito,2.13
+2025-03-25,Veterinaria Patitas,Venta a crédito,30.51
+2025-03-25,Clínica Dental Sonrisa,Venta a crédito,6.28
+2025-03-25,Familia Alas,Venta a crédito,17.37
+2025-03-26,Familia Menjívar,Venta a crédito,12.21
+2025-03-26,Cancha Los Pinos,Venta a crédito,5.03
+2025-03-26,Librería Escolar,Venta a crédito,13.19
+2025-03-26,Comedor El Pilar,Venta a crédito,27.46
+2025-03-26,Vulcanizadora Rápida,Venta a crédito,1.65
+2025-03-27,Familia Orellana,Venta a crédito,0.3
+2025-03-27,Comedor Las Palmas,Venta a crédito,8.08
+2025-03-27,Familia Pineda,Venta a crédito,7.8
+2025-03-27,Clínica Dental Sonrisa,Venta a crédito,22.38
+2025-03-27,Iglesia Betania,Venta a crédito,26.79
+2025-03-27,Cancha Los Pinos,Venta a crédito,9.67
+2025-03-28,Familia Alas,Venta a crédito,54.03
+2025-03-28,Comedor El Pilar,Venta a crédito,8.28
+2025-03-28,Familia Rivas,Venta a crédito,21.43
+2025-03-28,Cafetín UDB Norte,Venta a crédito,22.81
+2025-03-29,Veterinaria Patitas,Venta a crédito,2.62
+2025-03-29,Taller El Cholo,Venta a crédito,28.43
+2025-03-29,Escuela Santa Lucía,Venta a crédito,14.1
+2025-03-29,Doña Rosa (tienda vecina),Venta a crédito,43.05
+2025-03-30,Taller Don Memo,Venta a crédito,7.57
+2025-03-30,Veterinaria Patitas,Venta a crédito,70.37
+2025-03-30,Familia Cruz,Venta a crédito,15.75
+2025-03-30,Cafetín UDB Norte,Venta a crédito,3.01
+2025-03-30,Doña Rosa (tienda vecina),Abono,-56.48
+2025-03-30,Taller El Cholo,Abono,-68.43
+2025-03-30,Comedor Las Palmas,Abono,-34.41
+2025-03-30,Iglesia Betania,Abono,-31.35
+2025-03-30,Escuela Santa Lucía,Abono,-57.4
+2025-03-30,Familia Menjívar,Abono,-45.2
+2025-03-30,Panadería La Espiga,Abono,-20.69
+2025-03-30,Pupusería Doña Tina,Abono,-16.09
+2025-03-30,Cancha Los Pinos,Abono,-117.93
+2025-03-30,Familia Alas,Abono,-68.37
+2025-03-30,Barbería Fénix,Abono,-44.68
+2025-03-30,Librería Escolar,Abono,-32.6
+2025-03-30,Familia Pineda,Abono,-14.34
+2025-03-30,Don Chepe (vecino),Abono,-36.24
+2025-03-30,Clínica Dental Sonrisa,Abono,-89.9
+2025-03-30,Cafetín UDB Norte,Abono,-44.58
+2025-03-30,Familia Rivas,Abono,-39.06
+2025-03-30,Taller Don Memo,Abono,-52.19
+2025-03-30,Comedor El Pilar,Abono,-56.08
+2025-03-30,Familia Cruz,Abono,-42.35
+2025-03-30,Veterinaria Patitas,Abono,-115.64
+2025-03-30,Ferretería La Unión,Abono,-38.82
+2025-03-30,Familia Orellana,Abono,-32.45
+2025-03-30,Vulcanizadora Rápida,Abono,-17.37
+2025-03-31,Veterinaria Patitas,Venta a crédito,7.06
+2025-03-31,Familia Orellana,Venta a crédito,35.71
+2025-03-31,Vulcanizadora Rápida,Venta a crédito,4.29
+2025-03-31,Escuela Santa Lucía,Venta a crédito,1.22
+2025-03-31,Ferretería La Unión,Venta a crédito,21.45
+2025-04-01,Veterinaria Patitas,Venta a crédito,24.05
+2025-04-01,Familia Rivas,Venta a crédito,9.24
+2025-04-01,Barbería Fénix,Venta a crédito,6.55
+2025-04-01,Familia Alas,Venta a crédito,25.57
+2025-04-01,Escuela Santa Lucía,Venta a crédito,18.22
+2025-04-02,Cancha Los Pinos,Venta a crédito,33.29
+2025-04-02,Taller El Cholo,Venta a crédito,25.43
+2025-04-02,Comedor El Pilar,Venta a crédito,17.82
+2025-04-03,Cancha Los Pinos,Venta a crédito,53.9
+2025-04-03,Familia Orellana,Venta a crédito,0.71
+2025-04-03,Escuela Santa Lucía,Venta a crédito,3.26
+2025-04-03,Veterinaria Patitas,Venta a crédito,20.14
+2025-04-04,Ferretería La Unión,Venta a crédito,37.53
+2025-04-04,Iglesia Betania,Venta a crédito,11.39
+2025-04-04,Taller Don Memo,Venta a crédito,18.95
+2025-04-04,Doña Rosa (tienda vecina),Venta a crédito,16.85
+2025-04-04,Familia Orellana,Venta a crédito,10.26
+2025-04-05,Familia Orellana,Venta a crédito,5.28
+2025-04-05,Familia Pineda,Venta a crédito,19.17
+2025-04-05,Librería Escolar,Venta a crédito,20.58
+2025-04-05,Don Chepe (vecino),Venta a crédito,1.64
+2025-04-05,Familia Cruz,Venta a crédito,60.95
+2025-04-06,Comedor Las Palmas,Venta a crédito,38.84
+2025-04-06,Don Chepe (vecino),Venta a crédito,19.42
+2025-04-06,Vulcanizadora Rápida,Venta a crédito,26.63
+2025-04-07,Librería Escolar,Venta a crédito,17.06
+2025-04-07,Familia Alas,Venta a crédito,5.19
+2025-04-07,Pupusería Doña Tina,Venta a crédito,23.77
+2025-04-07,Cancha Los Pinos,Venta a crédito,20.91
+2025-04-07,Familia Menjívar,Venta a crédito,7.14
+2025-04-08,Vulcanizadora Rápida,Venta a crédito,11.06
+2025-04-08,Iglesia Betania,Venta a crédito,40.0
+2025-04-08,Doña Rosa (tienda vecina),Venta a crédito,22.64
+2025-04-09,Barbería Fénix,Venta a crédito,17.42
+2025-04-09,Don Chepe (vecino),Venta a crédito,45.13
+2025-04-09,Familia Orellana,Venta a crédito,2.41
+2025-04-09,Taller Don Memo,Venta a crédito,11.43
+2025-04-10,Doña Rosa (tienda vecina),Venta a crédito,20.85
+2025-04-10,Comedor Las Palmas,Venta a crédito,12.96
+2025-04-10,Familia Rivas,Venta a crédito,49.56
+2025-04-11,Cafetín UDB Norte,Venta a crédito,39.75
+2025-04-11,Comedor Las Palmas,Venta a crédito,31.36
+2025-04-11,Familia Alas,Venta a crédito,18.65
+2025-04-11,Barbería Fénix,Venta a crédito,0.52
+2025-04-11,Don Chepe (vecino),Venta a crédito,21.78
+2025-04-11,Clínica Dental Sonrisa,Venta a crédito,6.4
+2025-04-12,Taller Don Memo,Venta a crédito,62.67
+2025-04-12,Panadería La Espiga,Venta a crédito,8.86
+2025-04-12,Cancha Los Pinos,Venta a crédito,14.65
+2025-04-12,Comedor Las Palmas,Venta a crédito,15.83
+2025-04-13,Doña Rosa (tienda vecina),Venta a crédito,7.93
+2025-04-13,Taller Don Memo,Venta a crédito,51.26
+2025-04-13,Barbería Fénix,Venta a crédito,22.86
+2025-04-13,Familia Alas,Venta a crédito,11.99
+2025-04-14,Clínica Dental Sonrisa,Venta a crédito,3.3
+2025-04-14,Comedor El Pilar,Venta a crédito,10.87
+2025-04-14,Escuela Santa Lucía,Venta a crédito,4.01
+2025-04-14,Barbería Fénix,Venta a crédito,24.9
+2025-04-14,Taller Don Memo,Venta a crédito,31.21
+2025-04-14,Familia Menjívar,Venta a crédito,1.74
+2025-04-15,Familia Orellana,Venta a crédito,4.49
+2025-04-15,Librería Escolar,Venta a crédito,6.73
+2025-04-15,Familia Cruz,Venta a crédito,12.3
+2025-04-15,Clínica Dental Sonrisa,Venta a crédito,47.55
+2025-04-15,Doña Rosa (tienda vecina),Abono,-56.95
+2025-04-15,Taller El Cholo,Abono,-50.44
+2025-04-15,Comedor Las Palmas,Abono,-84.43
+2025-04-15,Iglesia Betania,Abono,-34.62
+2025-04-15,Escuela Santa Lucía,Abono,-45.64
+2025-04-15,Familia Menjívar,Abono,-38.19
+2025-04-15,Panadería La Espiga,Abono,-14.72
+2025-04-15,Pupusería Doña Tina,Abono,-17.05
+2025-04-15,Cancha Los Pinos,Abono,-109.12
+2025-04-15,Familia Alas,Abono,-57.32
+2025-04-15,Barbería Fénix,Abono,-60.23
+2025-04-15,Librería Escolar,Abono,-44.36
+2025-04-15,Familia Pineda,Abono,-17.97
+2025-04-15,Don Chepe (vecino),Abono,-67.76
+2025-04-15,Clínica Dental Sonrisa,Abono,-61.29
+2025-04-15,Cafetín UDB Norte,Abono,-41.36
+2025-04-15,Familia Rivas,Abono,-51.32
+2025-04-15,Taller Don Memo,Abono,-136.56
+2025-04-15,Comedor El Pilar,Abono,-41.2
+2025-04-15,Familia Cruz,Abono,-73.0
+2025-04-15,Veterinaria Patitas,Abono,-68.24
+2025-04-15,Ferretería La Unión,Abono,-48.62
+2025-04-15,Familia Orellana,Abono,-47.9
+2025-04-15,Vulcanizadora Rápida,Abono,-27.66
+2025-04-16,Doña Rosa (tienda vecina),Venta a crédito,19.02
+2025-04-16,Cancha Los Pinos,Venta a crédito,24.38
+2025-04-16,Panadería La Espiga,Venta a crédito,15.75
+2025-04-16,Vulcanizadora Rápida,Venta a crédito,13.04
+2025-04-16,Familia Orellana,Venta a crédito,1.89
+2025-04-17,Clínica Dental Sonrisa,Venta a crédito,18.68
+2025-04-17,Familia Cruz,Venta a crédito,0.77
+2025-04-17,Librería Escolar,Venta a crédito,1.73
+2025-04-17,Familia Menjívar,Venta a crédito,43.96
+2025-04-17,Familia Rivas,Venta a crédito,17.8
+2025-04-17,Cancha Los Pinos,Venta a crédito,2.21
+2025-04-18,Familia Menjívar,Venta a crédito,10.7
+2025-04-18,Librería Escolar,Venta a crédito,38.73
+2025-04-18,Familia Pineda,Venta a crédito,35.9
+2025-04-18,Barbería Fénix,Venta a crédito,12.23
+2025-04-19,Vulcanizadora Rápida,Venta a crédito,69.25
+2025-04-19,Familia Rivas,Venta a crédito,39.81
+2025-04-19,Taller El Cholo,Venta a crédito,3.26
+2025-04-19,Familia Orellana,Venta a crédito,6.0
+2025-04-20,Pupusería Doña Tina,Venta a crédito,8.53
+2025-04-20,Vulcanizadora Rápida,Venta a crédito,27.42
+2025-04-20,Panadería La Espiga,Venta a crédito,39.9
+2025-04-20,Comedor Las Palmas,Venta a crédito,15.07
+2025-04-21,Vulcanizadora Rápida,Venta a crédito,31.21
+2025-04-21,Librería Escolar,Venta a crédito,11.01
+2025-04-21,Familia Alas,Venta a crédito,6.3
+2025-04-21,Don Chepe (vecino),Venta a crédito,8.22
+2025-04-21,Escuela Santa Lucía,Venta a crédito,11.19
+2025-04-22,Taller Don Memo,Venta a crédito,13.35
+2025-04-22,Familia Rivas,Venta a crédito,37.51
+2025-04-22,Familia Menjívar,Venta a crédito,10.66
+2025-04-23,Ferretería La Unión,Venta a crédito,3.31
+2025-04-23,Librería Escolar,Venta a crédito,48.25
+2025-04-23,Taller Don Memo,Venta a crédito,11.98
+2025-04-23,Familia Alas,Venta a crédito,0.13
+2025-04-23,Veterinaria Patitas,Venta a crédito,3.58
+2025-04-23,Clínica Dental Sonrisa,Venta a crédito,19.78
+2025-04-24,Familia Pineda,Venta a crédito,1.16
+2025-04-24,Comedor El Pilar,Venta a crédito,4.01
+2025-04-24,Librería Escolar,Venta a crédito,3.93
+2025-04-24,Familia Cruz,Venta a crédito,50.86
+2025-04-24,Comedor Las Palmas,Venta a crédito,6.5
+2025-04-25,Pupusería Doña Tina,Venta a crédito,13.59
+2025-04-25,Taller Don Memo,Venta a crédito,7.37
+2025-04-25,Taller El Cholo,Venta a crédito,10.07
+2025-04-25,Cancha Los Pinos,Venta a crédito,21.15
+2025-04-25,Doña Rosa (tienda vecina),Venta a crédito,5.72
+2025-04-25,Don Chepe (vecino),Venta a crédito,18.81
+2025-04-26,Familia Alas,Venta a crédito,21.94
+2025-04-26,Veterinaria Patitas,Venta a crédito,8.86
+2025-04-26,Escuela Santa Lucía,Venta a crédito,47.45
+2025-04-26,Librería Escolar,Venta a crédito,25.47
+2025-04-26,Cafetín UDB Norte,Venta a crédito,0.04
+2025-04-27,Ferretería La Unión,Venta a crédito,6.94
+2025-04-27,Familia Alas,Venta a crédito,78.29
+2025-04-27,Familia Menjívar,Venta a crédito,9.09
+2025-04-28,Vulcanizadora Rápida,Venta a crédito,15.84
+2025-04-28,Familia Cruz,Venta a crédito,4.63
+2025-04-28,Don Chepe (vecino),Venta a crédito,20.21
+2025-04-28,Iglesia Betania,Venta a crédito,2.16
+2025-04-28,Taller Don Memo,Venta a crédito,18.26
+2025-04-29,Iglesia Betania,Venta a crédito,34.3
+2025-04-29,Cafetín UDB Norte,Venta a crédito,15.37
+2025-04-29,Clínica Dental Sonrisa,Venta a crédito,0.29
+2025-04-29,Doña Rosa (tienda vecina),Venta a crédito,16.17
+2025-04-30,Familia Rivas,Venta a crédito,7.78
+2025-04-30,Taller El Cholo,Venta a crédito,16.44
+2025-04-30,Don Chepe (vecino),Venta a crédito,40.66
+2025-04-30,Familia Orellana,Venta a crédito,2.39
+2025-04-30,Doña Rosa (tienda vecina),Abono,-44.26
+2025-04-30,Taller El Cholo,Abono,-36.16
+2025-04-30,Comedor Las Palmas,Abono,-36.78
+2025-04-30,Iglesia Betania,Abono,-40.75
+2025-04-30,Escuela Santa Lucía,Abono,-49.11
+2025-04-30,Familia Menjívar,Abono,-50.56
+2025-04-30,Panadería La Espiga,Abono,-30.46
+2025-04-30,Pupusería Doña Tina,Abono,-22.56
+2025-04-30,Cancha Los Pinos,Abono,-80.95
+2025-04-30,Familia Alas,Abono,-110.77
+2025-04-30,Barbería Fénix,Abono,-28.98
+2025-04-30,Librería Escolar,Abono,-115.42
+2025-04-30,Familia Pineda,Abono,-29.04
+2025-04-30,Don Chepe (vecino),Abono,-92.99
+2025-04-30,Clínica Dental Sonrisa,Abono,-41.75
+2025-04-30,Cafetín UDB Norte,Abono,-23.19
+2025-04-30,Familia Rivas,Abono,-82.09
+2025-04-30,Taller Don Memo,Abono,-83.83
+2025-04-30,Comedor El Pilar,Abono,-11.62
+2025-04-30,Familia Cruz,Abono,-50.33
+2025-04-30,Veterinaria Patitas,Abono,-20.06
+2025-04-30,Ferretería La Unión,Abono,-22.57
+2025-04-30,Familia Orellana,Abono,-22.53
+2025-04-30,Vulcanizadora Rápida,Abono,-97.42
+2025-05-01,Barbería Fénix,Venta a crédito,32.45
+2025-05-01,Librería Escolar,Venta a crédito,1.93
+2025-05-01,Familia Orellana,Venta a crédito,22.23
+2025-05-01,Cafetín UDB Norte,Venta a crédito,17.76
+2025-05-02,Familia Pineda,Venta a crédito,39.0
+2025-05-02,Ferretería La Unión,Venta a crédito,22.41
+2025-05-02,Veterinaria Patitas,Venta a crédito,23.51
+2025-05-03,Pupusería Doña Tina,Venta a crédito,54.75
+2025-05-03,Librería Escolar,Venta a crédito,2.11
+2025-05-03,Familia Orellana,Venta a crédito,5.73
+2025-05-03,Familia Menjívar,Venta a crédito,0.7
+2025-05-03,Familia Cruz,Venta a crédito,17.23
+2025-05-03,Escuela Santa Lucía,Venta a crédito,11.26
+2025-05-04,Pupusería Doña Tina,Venta a crédito,33.14
+2025-05-04,Veterinaria Patitas,Venta a crédito,6.5
+2025-05-04,Taller Don Memo,Venta a crédito,13.98
+2025-05-04,Familia Pineda,Venta a crédito,17.1
+2025-05-05,Comedor El Pilar,Venta a crédito,11.01
+2025-05-05,Taller Don Memo,Venta a crédito,12.51
+2025-05-05,Comedor Las Palmas,Venta a crédito,23.15
+2025-05-05,Escuela Santa Lucía,Venta a crédito,5.34
+2025-05-05,Familia Menjívar,Venta a crédito,3.9
+2025-05-06,Familia Orellana,Venta a crédito,50.58
+2025-05-06,Veterinaria Patitas,Venta a crédito,6.27
+2025-05-06,Familia Cruz,Venta a crédito,4.48
+2025-05-06,Doña Rosa (tienda vecina),Venta a crédito,5.3
+2025-05-07,Clínica Dental Sonrisa,Venta a crédito,0.07
+2025-05-07,Doña Rosa (tienda vecina),Venta a crédito,26.15
+2025-05-07,Familia Rivas,Venta a crédito,1.55
+2025-05-07,Veterinaria Patitas,Venta a crédito,35.69
+2025-05-08,Panadería La Espiga,Venta a crédito,14.95
+2025-05-08,Familia Cruz,Venta a crédito,6.05
+2025-05-08,Pupusería Doña Tina,Venta a crédito,16.61
+2025-05-08,Comedor El Pilar,Venta a crédito,22.91
+2025-05-08,Familia Menjívar,Venta a crédito,26.25
+2025-05-09,Taller El Cholo,Venta a crédito,27.06
+2025-05-09,Barbería Fénix,Venta a crédito,9.31
+2025-05-09,Taller Don Memo,Venta a crédito,14.97
+2025-05-09,Comedor Las Palmas,Venta a crédito,31.86
+2025-05-09,Comedor El Pilar,Venta a crédito,3.73
+2025-05-10,Cancha Los Pinos,Venta a crédito,5.64
+2025-05-10,Comedor El Pilar,Venta a crédito,8.96
+2025-05-10,Familia Rivas,Venta a crédito,20.92
+2025-05-10,Iglesia Betania,Venta a crédito,65.92
+2025-05-11,Familia Menjívar,Venta a crédito,30.58
+2025-05-11,Familia Pineda,Venta a crédito,1.17
+2025-05-11,Familia Orellana,Venta a crédito,57.4
+2025-05-12,Familia Alas,Venta a crédito,12.83
+2025-05-12,Panadería La Espiga,Venta a crédito,17.39
+2025-05-12,Comedor El Pilar,Venta a crédito,4.48
+2025-05-12,Veterinaria Patitas,Venta a crédito,3.59
+2025-05-12,Taller El Cholo,Venta a crédito,2.74
+2025-05-12,Familia Cruz,Venta a crédito,26.37
+2025-05-13,Taller El Cholo,Venta a crédito,1.48
+2025-05-13,Don Chepe (vecino),Venta a crédito,32.24
+2025-05-13,Barbería Fénix,Venta a crédito,8.33
+2025-05-13,Ferretería La Unión,Venta a crédito,13.92
+2025-05-13,Iglesia Betania,Venta a crédito,3.42
+2025-05-13,Panadería La Espiga,Venta a crédito,4.12
+2025-05-14,Comedor Las Palmas,Venta a crédito,31.85
+2025-05-14,Ferretería La Unión,Venta a crédito,11.22
+2025-05-14,Familia Alas,Venta a crédito,31.82
+2025-05-15,Comedor El Pilar,Venta a crédito,25.1
+2025-05-15,Familia Pineda,Venta a crédito,48.34
+2025-05-15,Familia Cruz,Venta a crédito,3.53
+2025-05-15,Doña Rosa (tienda vecina),Abono,-34.11
+2025-05-15,Comedor Las Palmas,Abono,-75.88
+2025-05-15,Iglesia Betania,Abono,-48.23
+2025-05-15,Escuela Santa Lucía,Abono,-42.8
+2025-05-15,Familia Menjívar,Abono,-53.73
+2025-05-15,Panadería La Espiga,Abono,-27.14
+2025-05-15,Pupusería Doña Tina,Abono,-50.03
+2025-05-15,Familia Alas,Abono,-50.06
+2025-05-15,Barbería Fénix,Abono,-51.53
+2025-05-15,Librería Escolar,Abono,-21.55
+2025-05-15,Familia Pineda,Abono,-91.27
+2025-05-15,Don Chepe (vecino),Abono,-44.27
+2025-05-15,Clínica Dental Sonrisa,Abono,-13.21
+2025-05-15,Cafetín UDB Norte,Abono,-19.47
+2025-05-15,Taller Don Memo,Abono,-47.72
+2025-05-15,Comedor El Pilar,Abono,-64.69
+2025-05-15,Familia Cruz,Abono,-63.99
+2025-05-15,Veterinaria Patitas,Abono,-58.97
+2025-05-15,Ferretería La Unión,Abono,-39.96
+2025-05-15,Familia Orellana,Abono,-110.22
+2025-05-16,Escuela Santa Lucía,Venta a crédito,1.52
+2025-05-16,Cafetín UDB Norte,Venta a crédito,14.39
+2025-05-16,Comedor Las Palmas,Venta a crédito,20.28
+2025-05-16,Taller Don Memo,Venta a crédito,38.82
+2025-05-16,Familia Pineda,Venta a crédito,4.82
+2025-05-17,Doña Rosa (tienda vecina),Venta a crédito,1.54
+2025-05-17,Panadería La Espiga,Venta a crédito,2.89
+2025-05-17,Veterinaria Patitas,Venta a crédito,8.89
+2025-05-17,Familia Menjívar,Venta a crédito,10.53
+2025-05-17,Escuela Santa Lucía,Venta a crédito,37.64
+2025-05-17,Don Chepe (vecino),Venta a crédito,33.53
+2025-05-18,Familia Orellana,Venta a crédito,16.23
+2025-05-18,Doña Rosa (tienda vecina),Venta a crédito,7.34
+2025-05-18,Escuela Santa Lucía,Venta a crédito,53.46
+2025-05-19,Familia Orellana,Venta a crédito,27.44
+2025-05-19,Iglesia Betania,Venta a crédito,13.89
+2025-05-19,Doña Rosa (tienda vecina),Venta a crédito,26.83
+2025-05-20,Iglesia Betania,Venta a crédito,3.55
+2025-05-20,Taller Don Memo,Venta a crédito,32.96
+2025-05-20,Familia Pineda,Venta a crédito,3.3
+2025-05-20,Cancha Los Pinos,Venta a crédito,3.08
+2025-05-20,Taller El Cholo,Venta a crédito,24.28
+2025-05-20,Comedor Las Palmas,Venta a crédito,0.29
+2025-05-21,Cancha Los Pinos,Venta a crédito,17.77
+2025-05-21,Pupusería Doña Tina,Venta a crédito,20.69
+2025-05-21,Escuela Santa Lucía,Venta a crédito,16.45
+2025-05-21,Familia Orellana,Venta a crédito,3.69
+2025-05-22,Veterinaria Patitas,Venta a crédito,23.65
+2025-05-22,Vulcanizadora Rápida,Venta a crédito,24.7
+2025-05-22,Cafetín UDB Norte,Venta a crédito,1.96
+2025-05-22,Escuela Santa Lucía,Venta a crédito,19.82
+2025-05-23,Familia Menjívar,Venta a crédito,0.56
+2025-05-23,Cancha Los Pinos,Venta a crédito,8.75
+2025-05-23,Taller Don Memo,Venta a crédito,80.86
+2025-05-24,Barbería Fénix,Venta a crédito,28.55
+2025-05-24,Iglesia Betania,Venta a crédito,27.74
+2025-05-24,Familia Alas,Venta a crédito,8.04
+2025-05-24,Cancha Los Pinos,Venta a crédito,19.68
+2025-05-24,Familia Cruz,Venta a crédito,16.55
+2025-05-25,Familia Menjívar,Venta a crédito,21.25
+2025-05-25,Familia Cruz,Venta a crédito,8.29
+2025-05-25,Clínica Dental Sonrisa,Venta a crédito,13.13
+2025-05-25,Barbería Fénix,Venta a crédito,8.65
+2025-05-25,Comedor El Pilar,Venta a crédito,26.67
+2025-05-25,Cancha Los Pinos,Venta a crédito,2.33
+2025-05-26,Veterinaria Patitas,Venta a crédito,7.55
+2025-05-26,Comedor Las Palmas,Venta a crédito,2.36
+2025-05-26,Familia Cruz,Venta a crédito,11.45
+2025-05-26,Familia Menjívar,Venta a crédito,2.39
+2025-05-26,Pupusería Doña Tina,Venta a crédito,37.61
+2025-05-26,Comedor El Pilar,Venta a crédito,7.71
+2025-05-27,Escuela Santa Lucía,Venta a crédito,20.8
+2025-05-27,Familia Rivas,Venta a crédito,6.3
+2025-05-27,Librería Escolar,Venta a crédito,10.56
+2025-05-27,Taller Don Memo,Venta a crédito,18.24
+2025-05-28,Ferretería La Unión,Venta a crédito,15.15
+2025-05-28,Familia Rivas,Venta a crédito,5.03
+2025-05-28,Librería Escolar,Venta a crédito,50.61
+2025-05-29,Cafetín UDB Norte,Venta a crédito,19.03
+2025-05-29,Taller Don Memo,Venta a crédito,13.15
+2025-05-29,Comedor Las Palmas,Venta a crédito,23.21
+2025-05-29,Veterinaria Patitas,Venta a crédito,3.94
+2025-05-29,Cancha Los Pinos,Venta a crédito,11.04
+2025-05-29,Familia Orellana,Venta a crédito,12.71
+2025-05-30,Familia Cruz,Venta a crédito,1.56
+2025-05-30,Comedor Las Palmas,Venta a crédito,34.41
+2025-05-30,Don Chepe (vecino),Venta a crédito,4.93
+2025-05-30,Escuela Santa Lucía,Venta a crédito,44.53
+2025-05-30,Doña Rosa (tienda vecina),Abono,-43.63
+2025-05-30,Comedor Las Palmas,Abono,-79.51
+2025-05-30,Iglesia Betania,Abono,-49.91
+2025-05-30,Escuela Santa Lucía,Abono,-86.71
+2025-05-30,Familia Menjívar,Abono,-43.84
+2025-05-30,Panadería La Espiga,Abono,-24.31
+2025-05-30,Pupusería Doña Tina,Abono,-46.42
+2025-05-30,Familia Alas,Abono,-20.64
+2025-05-30,Barbería Fénix,Abono,-38.69
+2025-05-30,Librería Escolar,Abono,-49.72
+2025-05-30,Familia Pineda,Abono,-27.18
+2025-05-30,Don Chepe (vecino),Abono,-37.1
+2025-05-30,Clínica Dental Sonrisa,Abono,-11.14
+2025-05-30,Cafetín UDB Norte,Abono,-35.07
+2025-05-30,Taller Don Memo,Abono,-161.04
+2025-05-30,Comedor El Pilar,Abono,-37.68
+2025-05-30,Familia Cruz,Abono,-43.4
+2025-05-30,Veterinaria Patitas,Abono,-55.17
+2025-05-30,Ferretería La Unión,Abono,-25.45
+2025-05-30,Familia Orellana,Abono,-67.74
+2025-05-31,Doña Rosa (tienda vecina),Venta a crédito,0.4
+2025-05-31,Iglesia Betania,Venta a crédito,29.41
+2025-05-31,Don Chepe (vecino),Venta a crédito,63.2
+2025-06-01,Comedor El Pilar,Venta a crédito,6.7
+2025-06-01,Familia Menjívar,Venta a crédito,7.96
+2025-06-01,Familia Alas,Venta a crédito,51.28
+2025-06-01,Cafetín UDB Norte,Venta a crédito,22.01
+2025-06-01,Pupusería Doña Tina,Venta a crédito,6.43
+2025-06-02,Veterinaria Patitas,Venta a crédito,5.62
+2025-06-02,Escuela Santa Lucía,Venta a crédito,10.69
+2025-06-02,Familia Rivas,Venta a crédito,0.47
+2025-06-02,Ferretería La Unión,Venta a crédito,52.65
+2025-06-03,Vulcanizadora Rápida,Venta a crédito,26.46
+2025-06-03,Don Chepe (vecino),Venta a crédito,7.76
+2025-06-03,Ferretería La Unión,Venta a crédito,1.47
+2025-06-03,Familia Pineda,Venta a crédito,19.89
+2025-06-04,Clínica Dental Sonrisa,Venta a crédito,5.49
+2025-06-04,Familia Menjívar,Venta a crédito,14.44
+2025-06-04,Ferretería La Unión,Venta a crédito,9.9
+2025-06-04,Familia Alas,Venta a crédito,15.17
+2025-06-04,Taller El Cholo,Venta a crédito,30.63
+2025-06-04,Familia Rivas,Venta a crédito,5.09
+2025-06-05,Familia Orellana,Venta a crédito,11.31
+2025-06-05,Barbería Fénix,Venta a crédito,59.52
+2025-06-05,Vulcanizadora Rápida,Venta a crédito,9.99
+2025-06-06,Cafetín UDB Norte,Venta a crédito,15.63
+2025-06-06,Taller Don Memo,Venta a crédito,0.15
+2025-06-06,Comedor El Pilar,Venta a crédito,16.59
+2025-06-06,Familia Orellana,Venta a crédito,14.23
+2025-06-06,Comedor Las Palmas,Venta a crédito,45.96
+2025-06-07,Doña Rosa (tienda vecina),Venta a crédito,17.27
+2025-06-07,Vulcanizadora Rápida,Venta a crédito,40.21
+2025-06-07,Familia Cruz,Venta a crédito,32.25
+2025-06-07,Librería Escolar,Venta a crédito,3.84
+2025-06-08,Doña Rosa (tienda vecina),Venta a crédito,6.2
+2025-06-08,Ferretería La Unión,Venta a crédito,16.06
+2025-06-08,Panadería La Espiga,Venta a crédito,16.23
+2025-06-08,Barbería Fénix,Venta a crédito,14.6
+2025-06-08,Familia Menjívar,Venta a crédito,23.03
+2025-06-09,Taller Don Memo,Venta a crédito,28.06
+2025-06-09,Pupusería Doña Tina,Venta a crédito,7.24
+2025-06-09,Familia Rivas,Venta a crédito,8.14
+2025-06-09,Don Chepe (vecino),Venta a crédito,5.11
+2025-06-09,Escuela Santa Lucía,Venta a crédito,22.89
+2025-06-10,Cancha Los Pinos,Venta a crédito,31.39
+2025-06-10,Familia Menjívar,Venta a crédito,0.28
+2025-06-10,Clínica Dental Sonrisa,Venta a crédito,13.92
+2025-06-10,Panadería La Espiga,Venta a crédito,7.43
+2025-06-10,Doña Rosa (tienda vecina),Venta a crédito,7.01
+2025-06-10,Escuela Santa Lucía,Venta a crédito,1.25
+2025-06-11,Familia Rivas,Venta a crédito,34.84
+2025-06-11,Doña Rosa (tienda vecina),Venta a crédito,17.26
+2025-06-11,Pupusería Doña Tina,Venta a crédito,5.62
+2025-06-11,Veterinaria Patitas,Venta a crédito,14.83
+2025-06-12,Vulcanizadora Rápida,Venta a crédito,5.39
+2025-06-12,Familia Pineda,Venta a crédito,13.23
+2025-06-12,Familia Orellana,Venta a crédito,20.16
+2025-06-12,Don Chepe (vecino),Venta a crédito,56.92
+2025-06-12,Familia Rivas,Venta a crédito,0.07
+2025-06-13,Panadería La Espiga,Venta a crédito,35.36
+2025-06-13,Familia Orellana,Venta a crédito,0.31
+2025-06-13,Comedor El Pilar,Venta a crédito,28.63
+2025-06-13,Familia Rivas,Venta a crédito,3.98
+2025-06-13,Clínica Dental Sonrisa,Venta a crédito,13.38
+2025-06-14,Familia Menjívar,Venta a crédito,4.52
+2025-06-14,Comedor El Pilar,Venta a crédito,2.43
+2025-06-14,Panadería La Espiga,Venta a crédito,45.11
+2025-06-14,Familia Cruz,Venta a crédito,10.23
+2025-06-14,Taller El Cholo,Venta a crédito,9.56
+2025-06-14,Clínica Dental Sonrisa,Venta a crédito,37.93
+2025-06-15,Escuela Santa Lucía,Venta a crédito,14.22
+2025-06-15,Taller El Cholo,Venta a crédito,24.25
+2025-06-15,Taller Don Memo,Venta a crédito,30.83
+2025-06-15,Familia Alas,Venta a crédito,10.59
+2025-06-15,Barbería Fénix,Venta a crédito,4.35
+2025-06-15,Cafetín UDB Norte,Venta a crédito,1.07
+2025-06-15,Doña Rosa (tienda vecina),Abono,-39.82
+2025-06-15,Comedor Las Palmas,Abono,-52.4
+2025-06-15,Iglesia Betania,Abono,-37.68
+2025-06-15,Escuela Santa Lucía,Abono,-84.47
+2025-06-15,Familia Menjívar,Abono,-42.97
+2025-06-15,Panadería La Espiga,Abono,-50.73
+2025-06-15,Pupusería Doña Tina,Abono,-41.62
+2025-06-15,Familia Alas,Abono,-64.11
+2025-06-15,Barbería Fénix,Abono,-67.31
+2025-06-15,Librería Escolar,Abono,-18.82
+2025-06-15,Familia Pineda,Abono,-32.9
+2025-06-15,Don Chepe (vecino),Abono,-123.29
+2025-06-15,Clínica Dental Sonrisa,Abono,-61.87
+2025-06-15,Cafetín UDB Norte,Abono,-34.49
+2025-06-15,Taller Don Memo,Abono,-64.31
+2025-06-15,Comedor El Pilar,Abono,-49.23
+2025-06-15,Familia Cruz,Abono,-39.94
+2025-06-15,Veterinaria Patitas,Abono,-24.47
+2025-06-15,Ferretería La Unión,Abono,-61.59
+2025-06-15,Familia Orellana,Abono,-53.56
+2025-06-16,Cancha Los Pinos,Venta a crédito,43.7
+2025-06-16,Clínica Dental Sonrisa,Venta a crédito,6.05
+2025-06-16,Vulcanizadora Rápida,Venta a crédito,23.86
+2025-06-17,Vulcanizadora Rápida,Venta a crédito,6.7
+2025-06-17,Pupusería Doña Tina,Venta a crédito,10.34
+2025-06-17,Cancha Los Pinos,Venta a crédito,20.45
+2025-06-17,Cafetín UDB Norte,Venta a crédito,3.93
+2025-06-17,Comedor Las Palmas,Venta a crédito,23.68
+2025-06-18,Cancha Los Pinos,Venta a crédito,36.39
+2025-06-18,Familia Cruz,Venta a crédito,0.8
+2025-06-18,Pupusería Doña Tina,Venta a crédito,30.64
+2025-06-18,Taller El Cholo,Venta a crédito,10.97
+2025-06-19,Familia Alas,Venta a crédito,16.15
+2025-06-19,Cancha Los Pinos,Venta a crédito,42.6
+2025-06-19,Comedor Las Palmas,Venta a crédito,6.74
+2025-06-19,Clínica Dental Sonrisa,Venta a crédito,9.37
+2025-06-20,Familia Orellana,Venta a crédito,8.76
+2025-06-20,Familia Menjívar,Venta a crédito,8.57
+2025-06-20,Familia Alas,Venta a crédito,50.81
+2025-06-20,Panadería La Espiga,Venta a crédito,14.34
+2025-06-20,Don Chepe (vecino),Venta a crédito,3.74
+2025-06-21,Don Chepe (vecino),Venta a crédito,6.29
+2025-06-21,Librería Escolar,Venta a crédito,27.92
+2025-06-21,Familia Orellana,Venta a crédito,21.41
+2025-06-21,Barbería Fénix,Venta a crédito,29.5
+2025-06-21,Escuela Santa Lucía,Venta a crédito,16.13
+2025-06-22,Librería Escolar,Venta a crédito,3.72
+2025-06-22,Doña Rosa (tienda vecina),Venta a crédito,34.77
+2025-06-22,Don Chepe (vecino),Venta a crédito,3.44
+2025-06-22,Cafetín UDB Norte,Venta a crédito,6.91
+2025-06-22,Barbería Fénix,Venta a crédito,23.88
+2025-06-22,Panadería La Espiga,Venta a crédito,21.97
+2025-06-23,Familia Orellana,Venta a crédito,2.07
+2025-06-23,Comedor Las Palmas,Venta a crédito,19.95
+2025-06-23,Taller El Cholo,Venta a crédito,20.44
+2025-06-23,Don Chepe (vecino),Venta a crédito,19.84
+2025-06-24,Don Chepe (vecino),Venta a crédito,24.75
+2025-06-24,Vulcanizadora Rápida,Venta a crédito,21.81
+2025-06-24,Familia Alas,Venta a crédito,7.34
+2025-06-24,Cafetín UDB Norte,Venta a crédito,14.16
+2025-06-25,Familia Cruz,Venta a crédito,22.26
+2025-06-25,Familia Rivas,Venta a crédito,18.53
+2025-06-25,Cafetín UDB Norte,Venta a crédito,9.05
+2025-06-25,Clínica Dental Sonrisa,Venta a crédito,6.38
+2025-06-25,Familia Alas,Venta a crédito,14.45
+2025-06-25,Iglesia Betania,Venta a crédito,1.58
+2025-06-26,Comedor El Pilar,Venta a crédito,55.58
+2025-06-26,Familia Cruz,Venta a crédito,1.3
+2025-06-26,Comedor Las Palmas,Venta a crédito,21.31
+2025-06-27,Clínica Dental Sonrisa,Venta a crédito,2.2
+2025-06-27,Familia Alas,Venta a crédito,23.51
+2025-06-27,Iglesia Betania,Venta a crédito,5.62
+2025-06-27,Familia Menjívar,Venta a crédito,23.73
+2025-06-27,Comedor Las Palmas,Venta a crédito,30.84
+2025-06-28,Familia Alas,Venta a crédito,71.56
+2025-06-28,Librería Escolar,Venta a crédito,5.03
+2025-06-28,Barbería Fénix,Venta a crédito,0.02
+2025-06-28,Taller Don Memo,Venta a crédito,11.61
+2025-06-29,Familia Alas,Venta a crédito,2.15
+2025-06-29,Clínica Dental Sonrisa,Venta a crédito,11.71
+2025-06-29,Panadería La Espiga,Venta a crédito,35.21
+2025-06-29,Barbería Fénix,Venta a crédito,1.38
+2025-06-29,Iglesia Betania,Venta a crédito,32.05
+2025-06-29,Familia Cruz,Venta a crédito,1.48
+2025-06-30,Familia Cruz,Venta a crédito,10.92
+2025-06-30,Familia Menjívar,Venta a crédito,4.05
+2025-06-30,Familia Pineda,Venta a crédito,23.58
+2025-06-30,Panadería La Espiga,Venta a crédito,1.55
+2025-06-30,Comedor El Pilar,Venta a crédito,1.85
+2025-06-30,Comedor Las Palmas,Venta a crédito,19.47
+2025-06-30,Doña Rosa (tienda vecina),Abono,-36.89
+2025-06-30,Comedor Las Palmas,Abono,-116.22
+2025-06-30,Iglesia Betania,Abono,-40.21
+2025-06-30,Escuela Santa Lucía,Abono,-49.46
+2025-06-30,Familia Menjívar,Abono,-50.43
+2025-06-30,Panadería La Espiga,Abono,-59.74
+2025-06-30,Pupusería Doña Tina,Abono,-39.82
+2025-06-30,Familia Alas,Abono,-164.51
+2025-06-30,Barbería Fénix,Abono,-52.1
+2025-06-30,Librería Escolar,Abono,-30.09
+2025-06-30,Familia Pineda,Abono,-24.8
+2025-06-30,Don Chepe (vecino),Abono,-67.18
+2025-06-30,Clínica Dental Sonrisa,Abono,-36.41
+2025-06-30,Cafetín UDB Norte,Abono,-31.89
+2025-06-30,Taller Don Memo,Abono,-26.87
+2025-06-30,Comedor El Pilar,Abono,-62.28
+2025-06-30,Familia Cruz,Abono,-37.98
+2025-06-30,Veterinaria Patitas,Abono,-5.19
+2025-06-30,Ferretería La Unión,Abono,-21.09
+2025-06-30,Familia Orellana,Abono,-38.7
+2025-07-01,Taller El Cholo,Venta a crédito,12.5
+2025-07-01,Familia Cruz,Venta a crédito,5.61
+2025-07-01,Cancha Los Pinos,Venta a crédito,7.2
+2025-07-01,Pupusería Doña Tina,Venta a crédito,6.14
+2025-07-01,Don Chepe (vecino),Venta a crédito,13.86
+2025-07-01,Familia Rivas,Venta a crédito,11.74
+2025-07-02,Vulcanizadora Rápida,Venta a crédito,15.85
+2025-07-02,Panadería La Espiga,Venta a crédito,24.55
+2025-07-02,Doña Rosa (tienda vecina),Venta a crédito,22.0
+2025-07-03,Ferretería La Unión,Venta a crédito,55.42
+2025-07-03,Doña Rosa (tienda vecina),Venta a crédito,4.92
+2025-07-03,Familia Orellana,Venta a crédito,14.61
+2025-07-03,Cafetín UDB Norte,Venta a crédito,0.7
+2025-07-04,Veterinaria Patitas,Venta a crédito,0.32
+2025-07-04,Pupusería Doña Tina,Venta a crédito,12.08
+2025-07-04,Familia Alas,Venta a crédito,31.02
+2025-07-04,Cancha Los Pinos,Venta a crédito,28.31
+2025-07-04,Panadería La Espiga,Venta a crédito,24.77
+2025-07-05,Familia Rivas,Venta a crédito,9.73
+2025-07-05,Familia Menjívar,Venta a crédito,34.25
+2025-07-05,Don Chepe (vecino),Venta a crédito,2.87
+2025-07-05,Escuela Santa Lucía,Venta a crédito,66.73
+2025-07-06,Iglesia Betania,Venta a crédito,10.07
+2025-07-06,Familia Alas,Venta a crédito,31.29
+2025-07-06,Ferretería La Unión,Venta a crédito,10.03
+2025-07-06,Clínica Dental Sonrisa,Venta a crédito,39.72
+2025-07-06,Familia Menjívar,Venta a crédito,3.45
+2025-07-06,Familia Cruz,Venta a crédito,20.8
+2025-07-07,Familia Pineda,Venta a crédito,2.33
+2025-07-07,Clínica Dental Sonrisa,Venta a crédito,38.18
+2025-07-07,Ferretería La Unión,Venta a crédito,32.92
+2025-07-08,Veterinaria Patitas,Venta a crédito,1.32
+2025-07-08,Taller El Cholo,Venta a crédito,41.37
+2025-07-08,Pupusería Doña Tina,Venta a crédito,27.34
+2025-07-09,Familia Pineda,Venta a crédito,28.86
+2025-07-09,Panadería La Espiga,Venta a crédito,14.72
+2025-07-09,Familia Cruz,Venta a crédito,30.86
+2025-07-10,Veterinaria Patitas,Venta a crédito,16.78
+2025-07-10,Vulcanizadora Rápida,Venta a crédito,0.48
+2025-07-10,Comedor El Pilar,Venta a crédito,36.21
+2025-07-10,Familia Menjívar,Venta a crédito,20.03
+2025-07-10,Familia Orellana,Venta a crédito,18.41
+2025-07-10,Familia Alas,Venta a crédito,1.94
+2025-07-11,Familia Cruz,Venta a crédito,1.99
+2025-07-11,Familia Orellana,Venta a crédito,63.73
+2025-07-11,Taller El Cholo,Venta a crédito,37.99
+2025-07-12,Veterinaria Patitas,Venta a crédito,81.42
+2025-07-12,Ferretería La Unión,Venta a crédito,13.12
+2025-07-12,Barbería Fénix,Venta a crédito,0.59
+2025-07-13,Doña Rosa (tienda vecina),Venta a crédito,28.56
+2025-07-13,Cafetín UDB Norte,Venta a crédito,5.49
+2025-07-13,Familia Cruz,Venta a crédito,3.54
+2025-07-13,Barbería Fénix,Venta a crédito,9.45
+2025-07-13,Don Chepe (vecino),Venta a crédito,3.1
+2025-07-13,Veterinaria Patitas,Venta a crédito,41.03
+2025-07-14,Cafetín UDB Norte,Venta a crédito,31.63
+2025-07-14,Barbería Fénix,Venta a crédito,14.62
+2025-07-14,Escuela Santa Lucía,Venta a crédito,3.44
+2025-07-14,Panadería La Espiga,Venta a crédito,22.88
+2025-07-14,Librería Escolar,Venta a crédito,2.91
+2025-07-15,Vulcanizadora Rápida,Venta a crédito,0.93
+2025-07-15,Doña Rosa (tienda vecina),Venta a crédito,1.33
+2025-07-15,Ferretería La Unión,Venta a crédito,23.25
+2025-07-15,Escuela Santa Lucía,Venta a crédito,6.0
+2025-07-15,Familia Rivas,Venta a crédito,36.91
+2025-07-15,Doña Rosa (tienda vecina),Abono,-50.81
+2025-07-15,Comedor Las Palmas,Abono,-14.41
+2025-07-15,Iglesia Betania,Abono,-31.56
+2025-07-15,Escuela Santa Lucía,Abono,-69.69
+2025-07-15,Familia Menjívar,Abono,-51.25
+2025-07-15,Panadería La Espiga,Abono,-63.44
+2025-07-15,Pupusería Doña Tina,Abono,-40.42
+2025-07-15,Familia Alas,Abono,-80.3
+2025-07-15,Barbería Fénix,Abono,-32.87
+2025-07-15,Librería Escolar,Abono,-10.6
+2025-07-15,Familia Pineda,Abono,-30.82
+2025-07-15,Don Chepe (vecino),Abono,-27.13
+2025-07-15,Clínica Dental Sonrisa,Abono,-64.73
+2025-07-15,Cafetín UDB Norte,Abono,-39.77
+2025-07-15,Taller Don Memo,Abono,-9.53
+2025-07-15,Comedor El Pilar,Abono,-32.77
+2025-07-15,Familia Cruz,Abono,-58.98
+2025-07-15,Veterinaria Patitas,Abono,-100.1
+2025-07-15,Ferretería La Unión,Abono,-103.55
+2025-07-15,Familia Orellana,Abono,-80.41
+2025-07-16,Familia Orellana,Venta a crédito,34.19
+2025-07-16,Panadería La Espiga,Venta a crédito,4.78
+2025-07-16,Familia Cruz,Venta a crédito,35.83
+2025-07-17,Don Chepe (vecino),Venta a crédito,12.23
+2025-07-17,Iglesia Betania,Venta a crédito,11.17
+2025-07-17,Taller El Cholo,Venta a crédito,20.17
+2025-07-17,Panadería La Espiga,Venta a crédito,19.37
+2025-07-17,Barbería Fénix,Venta a crédito,12.4
+2025-07-18,Familia Cruz,Venta a crédito,10.15
+2025-07-18,Taller Don Memo,Venta a crédito,32.85
+2025-07-18,Iglesia Betania,Venta a crédito,0.55
+2025-07-18,Comedor El Pilar,Venta a crédito,8.9
+2025-07-18,Pupusería Doña Tina,Venta a crédito,38.92
+2025-07-18,Vulcanizadora Rápida,Venta a crédito,2.5
+2025-07-19,Cafetín UDB Norte,Venta a crédito,47.91
+2025-07-19,Familia Pineda,Venta a crédito,35.66
+2025-07-19,Comedor Las Palmas,Venta a crédito,11.29
+2025-07-20,Familia Cruz,Venta a crédito,12.63
+2025-07-20,Familia Pineda,Venta a crédito,25.87
+2025-07-20,Comedor El Pilar,Venta a crédito,2.75
+2025-07-20,Clínica Dental Sonrisa,Venta a crédito,5.06
+2025-07-20,Familia Orellana,Venta a crédito,30.43
+2025-07-20,Cancha Los Pinos,Venta a crédito,16.03
+2025-07-21,Veterinaria Patitas,Venta a crédito,43.42
+2025-07-21,Ferretería La Unión,Venta a crédito,5.78
+2025-07-21,Doña Rosa (tienda vecina),Venta a crédito,10.74
+2025-07-21,Familia Alas,Venta a crédito,5.27
+2025-07-21,Barbería Fénix,Venta a crédito,3.04
+2025-07-21,Escuela Santa Lucía,Venta a crédito,4.61
+2025-07-22,Vulcanizadora Rápida,Venta a crédito,27.59
+2025-07-22,Cancha Los Pinos,Venta a crédito,7.57
+2025-07-22,Familia Alas,Venta a crédito,29.87
+2025-07-23,Cancha Los Pinos,Venta a crédito,23.56
+2025-07-23,Cafetín UDB Norte,Venta a crédito,3.9
+2025-07-23,Barbería Fénix,Venta a crédito,3.04
+2025-07-23,Panadería La Espiga,Venta a crédito,14.32
+2025-07-23,Don Chepe (vecino),Venta a crédito,28.59
+2025-07-24,Comedor El Pilar,Venta a crédito,6.4
+2025-07-24,Panadería La Espiga,Venta a crédito,44.68
+2025-07-24,Escuela Santa Lucía,Venta a crédito,25.78
+2025-07-24,Familia Rivas,Venta a crédito,1.57
+2025-07-24,Familia Pineda,Venta a crédito,0.58
+2025-07-24,Familia Menjívar,Venta a crédito,5.91
+2025-07-25,Veterinaria Patitas,Venta a crédito,52.81
+2025-07-25,Iglesia Betania,Venta a crédito,3.88
+2025-07-25,Familia Orellana,Venta a crédito,23.87
+2025-07-25,Doña Rosa (tienda vecina),Venta a crédito,4.63
+2025-07-25,Escuela Santa Lucía,Venta a crédito,10.35
+2025-07-26,Cafetín UDB Norte,Venta a crédito,6.51
+2025-07-26,Familia Alas,Venta a crédito,72.41
+2025-07-26,Veterinaria Patitas,Venta a crédito,21.46
+2025-07-27,Taller El Cholo,Venta a crédito,7.14
+2025-07-27,Clínica Dental Sonrisa,Venta a crédito,28.66
+2025-07-27,Vulcanizadora Rápida,Venta a crédito,13.43
+2025-07-27,Familia Rivas,Venta a crédito,31.19
+2025-07-27,Familia Menjívar,Venta a crédito,25.82
+2025-07-28,Escuela Santa Lucía,Venta a crédito,7.25
+2025-07-28,Familia Cruz,Venta a crédito,23.23
+2025-07-28,Don Chepe (vecino),Venta a crédito,6.7
+2025-07-28,Familia Orellana,Venta a crédito,8.37
+2025-07-28,Librería Escolar,Venta a crédito,17.21
+2025-07-29,Cancha Los Pinos,Venta a crédito,5.37
+2025-07-29,Escuela Santa Lucía,Venta a crédito,20.89
+2025-07-29,Taller Don Memo,Venta a crédito,50.16
+2025-07-30,Familia Pineda,Venta a crédito,7.92
+2025-07-30,Don Chepe (vecino),Venta a crédito,41.23
+2025-07-30,Ferretería La Unión,Venta a crédito,2.67
+2025-07-30,Comedor El Pilar,Venta a crédito,17.1
+2025-07-30,Doña Rosa (tienda vecina),Abono,-29.15
+2025-07-30,Comedor Las Palmas,Abono,-13.61
+2025-07-30,Iglesia Betania,Abono,-24.93
+2025-07-30,Escuela Santa Lucía,Abono,-62.7
+2025-07-30,Familia Menjívar,Abono,-44.0
+2025-07-30,Panadería La Espiga,Abono,-64.26
+2025-07-30,Pupusería Doña Tina,Abono,-44.83
+2025-07-30,Familia Alas,Abono,-96.65
+2025-07-30,Barbería Fénix,Abono,-25.51
+2025-07-30,Librería Escolar,Abono,-16.64
+2025-07-30,Familia Pineda,Abono,-57.76
+2025-07-30,Don Chepe (vecino),Abono,-76.18
+2025-07-30,Clínica Dental Sonrisa,Abono,-47.24
+2025-07-30,Cafetín UDB Norte,Abono,-57.52
+2025-07-30,Taller Don Memo,Abono,-69.77
+2025-07-30,Comedor El Pilar,Abono,-40.5
+2025-07-30,Familia Cruz,Abono,-78.54
+2025-07-30,Veterinaria Patitas,Abono,-121.52
+2025-07-30,Ferretería La Unión,Abono,-36.78
+2025-07-30,Familia Orellana,Abono,-93.81
+2025-07-31,Comedor Las Palmas,Venta a crédito,13.7
+2025-07-31,Pupusería Doña Tina,Venta a crédito,18.79
+2025-07-31,Taller Don Memo,Venta a crédito,10.94
+2025-07-31,Familia Rivas,Venta a crédito,28.45
+2025-07-31,Taller El Cholo,Venta a crédito,11.53
+2025-08-01,Ferretería La Unión,Venta a crédito,50.89
+2025-08-01,Familia Orellana,Venta a crédito,9.2
+2025-08-01,Taller El Cholo,Venta a crédito,21.36
+2025-08-01,Familia Pineda,Venta a crédito,19.4
+2025-08-02,Vulcanizadora Rápida,Venta a crédito,10.17
+2025-08-02,Barbería Fénix,Venta a crédito,59.78
+2025-08-02,Ferretería La Unión,Venta a crédito,51.57
+2025-08-02,Familia Cruz,Venta a crédito,12.99
+2025-08-03,Pupusería Doña Tina,Venta a crédito,2.57
+2025-08-03,Familia Pineda,Venta a crédito,15.76
+2025-08-03,Vulcanizadora Rápida,Venta a crédito,3.76
+2025-08-03,Comedor Las Palmas,Venta a crédito,44.96
+2025-08-03,Clínica Dental Sonrisa,Venta a crédito,22.32
+2025-08-03,Veterinaria Patitas,Venta a crédito,18.75
+2025-08-04,Familia Menjívar,Venta a crédito,18.58
+2025-08-04,Comedor El Pilar,Venta a crédito,3.43
+2025-08-04,Librería Escolar,Venta a crédito,39.54
+2025-08-04,Clínica Dental Sonrisa,Venta a crédito,0.1
+2025-08-04,Iglesia Betania,Venta a crédito,10.61
+2025-08-05,Comedor Las Palmas,Venta a crédito,5.0
+2025-08-05,Escuela Santa Lucía,Venta a crédito,22.26
+2025-08-05,Familia Cruz,Venta a crédito,16.2
+2025-08-05,Veterinaria Patitas,Venta a crédito,19.18
+2025-08-05,Taller El Cholo,Venta a crédito,7.74
+2025-08-05,Don Chepe (vecino),Venta a crédito,7.24
+2025-08-06,Taller El Cholo,Venta a crédito,23.83
+2025-08-06,Veterinaria Patitas,Venta a crédito,5.58
+2025-08-06,Librería Escolar,Venta a crédito,40.0
+2025-08-07,Taller El Cholo,Venta a crédito,47.63
+2025-08-07,Iglesia Betania,Venta a crédito,21.71
+2025-08-07,Familia Menjívar,Venta a crédito,24.7
+2025-08-08,Taller El Cholo,Venta a crédito,13.61
+2025-08-08,Veterinaria Patitas,Venta a crédito,30.86
+2025-08-08,Doña Rosa (tienda vecina),Venta a crédito,33.48
+2025-08-08,Vulcanizadora Rápida,Venta a crédito,12.27
+2025-08-08,Familia Orellana,Venta a crédito,10.76
+2025-08-09,Panadería La Espiga,Venta a crédito,21.49
+2025-08-09,Barbería Fénix,Venta a crédito,10.55
+2025-08-09,Vulcanizadora Rápida,Venta a crédito,26.2
+2025-08-09,Clínica Dental Sonrisa,Venta a crédito,29.05
+2025-08-09,Familia Rivas,Venta a crédito,10.24
+2025-08-09,Iglesia Betania,Venta a crédito,23.22
+2025-08-10,Librería Escolar,Venta a crédito,4.29
+2025-08-10,Pupusería Doña Tina,Venta a crédito,25.41
+2025-08-10,Clínica Dental Sonrisa,Venta a crédito,31.49
+2025-08-10,Familia Pineda,Venta a crédito,17.43
+2025-08-10,Ferretería La Unión,Venta a crédito,22.89
+2025-08-10,Familia Orellana,Venta a crédito,8.89
+2025-08-11,Doña Rosa (tienda vecina),Venta a crédito,12.42
+2025-08-11,Cafetín UDB Norte,Venta a crédito,10.48
+2025-08-11,Comedor El Pilar,Venta a crédito,29.31
+2025-08-11,Vulcanizadora Rápida,Venta a crédito,28.3
+2025-08-12,Librería Escolar,Venta a crédito,27.62
+2025-08-12,Iglesia Betania,Venta a crédito,8.87
+2025-08-12,Cancha Los Pinos,Venta a crédito,31.54
+2025-08-12,Familia Cruz,Venta a crédito,3.44
+2025-08-12,Ferretería La Unión,Venta a crédito,6.21
+2025-08-13,Don Chepe (vecino),Venta a crédito,33.93
+2025-08-13,Ferretería La Unión,Venta a crédito,25.52
+2025-08-13,Familia Orellana,Venta a crédito,21.75
+2025-08-14,Panadería La Espiga,Venta a crédito,22.8
+2025-08-14,Ferretería La Unión,Venta a crédito,35.58
+2025-08-14,Vulcanizadora Rápida,Venta a crédito,4.81
+2025-08-14,Familia Pineda,Venta a crédito,12.49
+2025-08-15,Familia Rivas,Venta a crédito,4.87
+2025-08-15,Cancha Los Pinos,Venta a crédito,5.44
+2025-08-15,Barbería Fénix,Venta a crédito,34.14
+2025-08-15,Escuela Santa Lucía,Venta a crédito,49.58
+2025-08-15,Panadería La Espiga,Venta a crédito,18.39
+2025-08-15,Doña Rosa (tienda vecina),Abono,-38.19
+2025-08-15,Comedor Las Palmas,Abono,-55.0
+2025-08-15,Iglesia Betania,Abono,-34.79
+2025-08-15,Escuela Santa Lucía,Abono,-72.22
+2025-08-15,Familia Menjívar,Abono,-42.05
+2025-08-15,Panadería La Espiga,Abono,-69.39
+2025-08-15,Pupusería Doña Tina,Abono,-39.9
+2025-08-15,Familia Alas,Abono,-23.14
+2025-08-15,Barbería Fénix,Abono,-93.22
+2025-08-15,Librería Escolar,Abono,-79.24
+2025-08-15,Familia Pineda,Abono,-64.4
+2025-08-15,Don Chepe (vecino),Abono,-50.26
+2025-08-15,Clínica Dental Sonrisa,Abono,-66.31
+2025-08-15,Cafetín UDB Norte,Abono,-17.94
+2025-08-15,Taller Don Memo,Abono,-19.89
+2025-08-15,Comedor El Pilar,Abono,-35.85
+2025-08-15,Familia Cruz,Abono,-37.48
+2025-08-15,Veterinaria Patitas,Abono,-86.37
+2025-08-15,Ferretería La Unión,Abono,-153.88
+2025-08-15,Familia Orellana,Abono,-66.31
+2025-08-16,Clínica Dental Sonrisa,Venta a crédito,22.35
+2025-08-16,Ferretería La Unión,Venta a crédito,72.71
+2025-08-16,Cancha Los Pinos,Venta a crédito,11.27
+2025-08-17,Taller El Cholo,Venta a crédito,19.6
+2025-08-17,Escuela Santa Lucía,Venta a crédito,11.33
+2025-08-17,Comedor El Pilar,Venta a crédito,51.38
+2025-08-17,Barbería Fénix,Venta a crédito,26.47
+2025-08-17,Doña Rosa (tienda vecina),Venta a crédito,6.9
+2025-08-17,Librería Escolar,Venta a crédito,16.39
+2025-08-18,Vulcanizadora Rápida,Venta a crédito,45.42
+2025-08-18,Ferretería La Unión,Venta a crédito,18.03
+2025-08-18,Clínica Dental Sonrisa,Venta a crédito,0.13
+2025-08-18,Comedor El Pilar,Venta a crédito,13.83
+2025-08-19,Cancha Los Pinos,Venta a crédito,0.08
+2025-08-19,Don Chepe (vecino),Venta a crédito,10.68
+2025-08-19,Clínica Dental Sonrisa,Venta a crédito,18.77
+2025-08-19,Vulcanizadora Rápida,Venta a crédito,24.69
+2025-08-19,Cafetín UDB Norte,Venta a crédito,12.28
+2025-08-20,Vulcanizadora Rápida,Venta a crédito,26.25
+2025-08-20,Familia Pineda,Venta a crédito,11.11
+2025-08-20,Taller Don Memo,Venta a crédito,5.69
+2025-08-20,Cancha Los Pinos,Venta a crédito,10.89
+2025-08-20,Veterinaria Patitas,Venta a crédito,26.41
+2025-08-21,Ferretería La Unión,Venta a crédito,48.46
+2025-08-21,Familia Alas,Venta a crédito,6.29
+2025-08-21,Cancha Los Pinos,Venta a crédito,22.73
+2025-08-22,Comedor El Pilar,Venta a crédito,6.38
+2025-08-22,Ferretería La Unión,Venta a crédito,66.52
+2025-08-22,Familia Pineda,Venta a crédito,7.29
+2025-08-22,Escuela Santa Lucía,Venta a crédito,19.28
+2025-08-22,Iglesia Betania,Venta a crédito,12.82
+2025-08-23,Pupusería Doña Tina,Venta a crédito,50.24
+2025-08-23,Familia Rivas,Venta a crédito,3.68
+2025-08-23,Comedor El Pilar,Venta a crédito,19.31
+2025-08-23,Familia Cruz,Venta a crédito,31.79
+2025-08-24,Familia Pineda,Venta a crédito,68.77
+2025-08-24,Comedor Las Palmas,Venta a crédito,3.21
+2025-08-24,Familia Cruz,Venta a crédito,31.91
+2025-08-25,Escuela Santa Lucía,Venta a crédito,34.99
+2025-08-25,Familia Rivas,Venta a crédito,16.68
+2025-08-25,Familia Menjívar,Venta a crédito,23.5
+2025-08-26,Pupusería Doña Tina,Venta a crédito,5.13
+2025-08-26,Taller El Cholo,Venta a crédito,1.18
+2025-08-26,Cancha Los Pinos,Venta a crédito,3.49
+2025-08-26,Veterinaria Patitas,Venta a crédito,44.79
+2025-08-26,Familia Orellana,Venta a crédito,24.26
+2025-08-27,Familia Pineda,Venta a crédito,10.38
+2025-08-27,Familia Menjívar,Venta a crédito,17.27
+2025-08-27,Vulcanizadora Rápida,Venta a crédito,22.34
+2025-08-27,Familia Rivas,Venta a crédito,2.92
+2025-08-27,Panadería La Espiga,Venta a crédito,26.26
+2025-08-28,Vulcanizadora Rápida,Venta a crédito,0.42
+2025-08-28,Pupusería Doña Tina,Venta a crédito,12.89
+2025-08-28,Comedor El Pilar,Venta a crédito,48.27
+2025-08-28,Iglesia Betania,Venta a crédito,23.13
+2025-08-29,Familia Menjívar,Venta a crédito,57.14
+2025-08-29,Familia Alas,Venta a crédito,0.59
+2025-08-29,Familia Rivas,Venta a crédito,20.05
+2025-08-29,Comedor El Pilar,Venta a crédito,29.18
+2025-08-30,Familia Pineda,Venta a crédito,6.73
+2025-08-30,Ferretería La Unión,Venta a crédito,40.69
+2025-08-30,Doña Rosa (tienda vecina),Venta a crédito,28.25
+2025-08-30,Familia Rivas,Venta a crédito,45.79
+2025-08-30,Doña Rosa (tienda vecina),Abono,-39.36
+2025-08-30,Comedor Las Palmas,Abono,-12.62
+2025-08-30,Iglesia Betania,Abono,-39.88
+2025-08-30,Escuela Santa Lucía,Abono,-64.58
+2025-08-30,Familia Menjívar,Abono,-56.99
+2025-08-30,Panadería La Espiga,Abono,-53.18
+2025-08-30,Pupusería Doña Tina,Abono,-51.08
+2025-08-30,Familia Alas,Abono,-12.49
+2025-08-30,Barbería Fénix,Abono,-32.09
+2025-08-30,Librería Escolar,Abono,-37.51
+2025-08-30,Familia Pineda,Abono,-97.75
+2025-08-30,Don Chepe (vecino),Abono,-14.5
+2025-08-30,Clínica Dental Sonrisa,Abono,-54.02
+2025-08-30,Cafetín UDB Norte,Abono,-13.58
+2025-08-30,Taller Don Memo,Abono,-10.14
+2025-08-30,Comedor El Pilar,Abono,-139.69
+2025-08-30,Familia Cruz,Abono,-57.35
+2025-08-30,Veterinaria Patitas,Abono,-73.2
+2025-08-30,Ferretería La Unión,Abono,-245.03
+2025-08-30,Familia Orellana,Abono,-26.53
+2025-08-31,Comedor Las Palmas,Venta a crédito,9.42
+2025-08-31,Don Chepe (vecino),Venta a crédito,47.83
+2025-08-31,Familia Rivas,Venta a crédito,1.52
+2025-08-31,Clínica Dental Sonrisa,Venta a crédito,1.37
+2025-08-31,Comedor El Pilar,Venta a crédito,42.39
+2025-08-31,Ferretería La Unión,Venta a crédito,5.76
+2025-09-01,Cancha Los Pinos,Venta a crédito,4.91
+2025-09-01,Clínica Dental Sonrisa,Venta a crédito,3.82
+2025-09-01,Ferretería La Unión,Venta a crédito,14.21
+2025-09-01,Barbería Fénix,Venta a crédito,39.4
+2025-09-01,Taller Don Memo,Venta a crédito,2.59
+2025-09-01,Iglesia Betania,Venta a crédito,17.92
+2025-09-02,Familia Orellana,Venta a crédito,3.45
+2025-09-02,Vulcanizadora Rápida,Venta a crédito,14.13
+2025-09-02,Familia Cruz,Venta a crédito,35.09
+2025-09-02,Panadería La Espiga,Venta a crédito,13.79
+2025-09-02,Ferretería La Unión,Venta a crédito,7.71
+2025-09-03,Cafetín UDB Norte,Venta a crédito,39.47
+2025-09-03,Barbería Fénix,Venta a crédito,14.76
+2025-09-03,Veterinaria Patitas,Venta a crédito,7.39
+2025-09-03,Familia Rivas,Venta a crédito,11.74
+2025-09-04,Familia Menjívar,Venta a crédito,9.03
+2025-09-04,Cafetín UDB Norte,Venta a crédito,5.5
+2025-09-04,Iglesia Betania,Venta a crédito,59.31
+2025-09-04,Cancha Los Pinos,Venta a crédito,4.72
+2025-09-04,Familia Alas,Venta a crédito,17.04
+2025-09-04,Comedor El Pilar,Venta a crédito,1.89
+2025-09-05,Familia Menjívar,Venta a crédito,59.89
+2025-09-05,Taller Don Memo,Venta a crédito,9.63
+2025-09-05,Escuela Santa Lucía,Venta a crédito,6.36
+2025-09-05,Familia Cruz,Venta a crédito,16.88
+2025-09-05,Familia Pineda,Venta a crédito,4.65
+2025-09-05,Barbería Fénix,Venta a crédito,6.57
+2025-09-06,Barbería Fénix,Venta a crédito,49.73
+2025-09-06,Familia Pineda,Venta a crédito,57.65
+2025-09-06,Comedor El Pilar,Venta a crédito,0.97
+2025-09-07,Familia Cruz,Venta a crédito,22.77
+2025-09-07,Vulcanizadora Rápida,Venta a crédito,52.96
+2025-09-07,Familia Alas,Venta a crédito,9.18
+2025-09-07,Barbería Fénix,Venta a crédito,2.45
+2025-09-08,Familia Orellana,Venta a crédito,12.03
+2025-09-08,Vulcanizadora Rápida,Venta a crédito,48.23
+2025-09-08,Don Chepe (vecino),Venta a crédito,4.48
+2025-09-08,Familia Pineda,Venta a crédito,5.12
+2025-09-08,Familia Menjívar,Venta a crédito,0.98
+2025-09-09,Comedor Las Palmas,Venta a crédito,13.23
+2025-09-09,Barbería Fénix,Venta a crédito,54.64
+2025-09-09,Taller El Cholo,Venta a crédito,2.01
+2025-09-09,Familia Rivas,Venta a crédito,10.15
+2025-09-10,Iglesia Betania,Venta a crédito,57.29
+2025-09-10,Comedor El Pilar,Venta a crédito,9.99
+2025-09-10,Comedor Las Palmas,Venta a crédito,7.77
+2025-09-11,Ferretería La Unión,Venta a crédito,11.6
+2025-09-11,Pupusería Doña Tina,Venta a crédito,12.33
+2025-09-11,Barbería Fénix,Venta a crédito,3.85
+2025-09-11,Clínica Dental Sonrisa,Venta a crédito,64.32
+2025-09-12,Familia Pineda,Venta a crédito,2.39
+2025-09-12,Barbería Fénix,Venta a crédito,43.36
+2025-09-12,Doña Rosa (tienda vecina),Venta a crédito,11.75
+2025-09-12,Pupusería Doña Tina,Venta a crédito,6.72
+2025-09-12,Familia Menjívar,Venta a crédito,23.54
+2025-09-13,Veterinaria Patitas,Venta a crédito,3.3
+2025-09-13,Comedor El Pilar,Venta a crédito,3.34
+2025-09-13,Vulcanizadora Rápida,Venta a crédito,23.32
+2025-09-13,Familia Rivas,Venta a crédito,27.99
+2025-09-13,Familia Orellana,Venta a crédito,17.15
+2025-09-13,Taller El Cholo,Venta a crédito,21.25
+2025-09-14,Panadería La Espiga,Venta a crédito,13.55
+2025-09-14,Familia Cruz,Venta a crédito,40.48
+2025-09-14,Familia Pineda,Venta a crédito,48.23
+2025-09-15,Iglesia Betania,Venta a crédito,7.61
+2025-09-15,Cafetín UDB Norte,Venta a crédito,11.71
+2025-09-15,Vulcanizadora Rápida,Venta a crédito,9.34
+2025-09-15,Veterinaria Patitas,Venta a crédito,14.47
+2025-09-15,Panadería La Espiga,Venta a crédito,21.2
+2025-09-15,Doña Rosa (tienda vecina),Abono,-15.87
+2025-09-15,Comedor Las Palmas,Abono,-27.46
+2025-09-15,Iglesia Betania,Abono,-70.52
+2025-09-15,Escuela Santa Lucía,Abono,-46.96
+2025-09-15,Familia Menjívar,Abono,-68.74
+2025-09-15,Panadería La Espiga,Abono,-56.76
+2025-09-15,Pupusería Doña Tina,Abono,-40.77
+2025-09-15,Familia Alas,Abono,-24.96
+2025-09-15,Barbería Fénix,Abono,-166.19
+2025-09-15,Librería Escolar,Abono,-12.49
+2025-09-15,Familia Pineda,Abono,-115.89
+2025-09-15,Don Chepe (vecino),Abono,-48.4
+2025-09-15,Clínica Dental Sonrisa,Abono,-66.38
+2025-09-15,Cafetín UDB Norte,Abono,-43.67
+2025-09-15,Taller Don Memo,Abono,-12.35
+2025-09-15,Comedor El Pilar,Abono,-77.43
+2025-09-15,Familia Cruz,Abono,-112.41
+2025-09-15,Veterinaria Patitas,Abono,-41.16
+2025-09-15,Ferretería La Unión,Abono,-68.13
+2025-09-15,Familia Orellana,Abono,-32.18
+2025-09-16,Don Chepe (vecino),Venta a crédito,6.24
+2025-09-16,Librería Escolar,Venta a crédito,9.96
+2025-09-16,Familia Rivas,Venta a crédito,24.02
+2025-09-16,Comedor El Pilar,Venta a crédito,2.57
+2025-09-16,Barbería Fénix,Venta a crédito,12.67
+2025-09-16,Escuela Santa Lucía,Venta a crédito,5.63
+2025-09-17,Familia Orellana,Venta a crédito,12.23
+2025-09-17,Familia Menjívar,Venta a crédito,10.25
+2025-09-17,Vulcanizadora Rápida,Venta a crédito,10.77
+2025-09-17,Cafetín UDB Norte,Venta a crédito,3.03
+2025-09-17,Librería Escolar,Venta a crédito,15.72
+2025-09-17,Iglesia Betania,Venta a crédito,19.95
+2025-09-18,Familia Alas,Venta a crédito,28.56
+2025-09-18,Escuela Santa Lucía,Venta a crédito,15.37
+2025-09-18,Comedor El Pilar,Venta a crédito,15.93
+2025-09-18,Pupusería Doña Tina,Venta a crédito,10.13
+2025-09-18,Familia Orellana,Venta a crédito,5.43
+2025-09-19,Ferretería La Unión,Venta a crédito,10.33
+2025-09-19,Familia Rivas,Venta a crédito,45.14
+2025-09-19,Familia Cruz,Venta a crédito,38.05
+2025-09-20,Comedor Las Palmas,Venta a crédito,41.91
+2025-09-20,Ferretería La Unión,Venta a crédito,2.14
+2025-09-20,Familia Cruz,Venta a crédito,26.27
+2025-09-20,Iglesia Betania,Venta a crédito,12.17
+2025-09-20,Familia Rivas,Venta a crédito,28.22
+2025-09-21,Comedor El Pilar,Venta a crédito,54.59
+2025-09-21,Cafetín UDB Norte,Venta a crédito,15.05
+2025-09-21,Familia Cruz,Venta a crédito,23.14
+2025-09-22,Familia Alas,Venta a crédito,10.97
+2025-09-22,Clínica Dental Sonrisa,Venta a crédito,35.22
+2025-09-22,Familia Menjívar,Venta a crédito,27.78
+2025-09-22,Familia Pineda,Venta a crédito,1.11
+2025-09-23,Taller El Cholo,Venta a crédito,8.97
+2025-09-23,Don Chepe (vecino),Venta a crédito,2.0
+2025-09-23,Barbería Fénix,Venta a crédito,23.23
+2025-09-23,Escuela Santa Lucía,Venta a crédito,22.48
+2025-09-23,Clínica Dental Sonrisa,Venta a crédito,7.15
+2025-09-23,Familia Orellana,Venta a crédito,2.55
+2025-09-24,Familia Orellana,Venta a crédito,1.17
+2025-09-24,Iglesia Betania,Venta a crédito,21.36
+2025-09-24,Clínica Dental Sonrisa,Venta a crédito,39.87
+2025-09-24,Taller Don Memo,Venta a crédito,11.48
+2025-09-25,Familia Alas,Venta a crédito,0.96
+2025-09-25,Cancha Los Pinos,Venta a crédito,75.88
+2025-09-25,Librería Escolar,Venta a crédito,0.18
+2025-09-26,Taller El Cholo,Venta a crédito,27.12
+2025-09-26,Cafetín UDB Norte,Venta a crédito,16.1
+2025-09-26,Panadería La Espiga,Venta a crédito,61.14
+2025-09-26,Vulcanizadora Rápida,Venta a crédito,6.02
+2025-09-27,Panadería La Espiga,Venta a crédito,30.45
+2025-09-27,Doña Rosa (tienda vecina),Venta a crédito,50.71
+2025-09-27,Familia Cruz,Venta a crédito,22.8
+2025-09-28,Iglesia Betania,Venta a crédito,8.76
+2025-09-28,Ferretería La Unión,Venta a crédito,43.57
+2025-09-28,Don Chepe (vecino),Venta a crédito,27.14
+2025-09-28,Panadería La Espiga,Venta a crédito,1.25
+2025-09-28,Pupusería Doña Tina,Venta a crédito,10.93
+2025-09-29,Taller Don Memo,Venta a crédito,13.63
+2025-09-29,Iglesia Betania,Venta a crédito,46.48
+2025-09-29,Comedor El Pilar,Venta a crédito,16.03
+2025-09-30,Taller Don Memo,Venta a crédito,8.8
+2025-09-30,Familia Pineda,Venta a crédito,5.83
+2025-09-30,Familia Cruz,Venta a crédito,15.44
+2025-09-30,Escuela Santa Lucía,Venta a crédito,12.06
+2025-09-30,Clínica Dental Sonrisa,Venta a crédito,8.93
+2025-09-30,Librería Escolar,Venta a crédito,18.68
+2025-09-30,Doña Rosa (tienda vecina),Abono,-45.48
+2025-09-30,Comedor Las Palmas,Abono,-38.91
+2025-09-30,Iglesia Betania,Abono,-83.05
+2025-09-30,Escuela Santa Lucía,Abono,-45.66
+2025-09-30,Familia Menjívar,Abono,-54.97
+2025-09-30,Panadería La Espiga,Abono,-64.02
+2025-09-30,Pupusería Doña Tina,Abono,-36.56
+2025-09-30,Familia Alas,Abono,-34.93
+2025-09-30,Barbería Fénix,Abono,-78.34
+2025-09-30,Librería Escolar,Abono,-36.8
+2025-09-30,Familia Pineda,Abono,-26.95
+2025-09-30,Don Chepe (vecino),Abono,-34.84
+2025-09-30,Clínica Dental Sonrisa,Abono,-88.62
+2025-09-30,Cafetín UDB Norte,Abono,-35.75
+2025-09-30,Taller Don Memo,Abono,-27.41
+2025-09-30,Comedor El Pilar,Abono,-77.37
+2025-09-30,Familia Cruz,Abono,-104.25
+2025-09-30,Veterinaria Patitas,Abono,-7.09
+2025-09-30,Ferretería La Unión,Abono,-60.99
+2025-09-30,Familia Orellana,Abono,-23.05
+2025-10-01,Cafetín UDB Norte,Venta a crédito,1.27
+2025-10-01,Panadería La Espiga,Venta a crédito,21.12
+2025-10-01,Comedor El Pilar,Venta a crédito,56.25
+2025-10-02,Doña Rosa (tienda vecina),Venta a crédito,11.36
+2025-10-02,Cafetín UDB Norte,Venta a crédito,5.7
+2025-10-02,Iglesia Betania,Venta a crédito,6.63
+2025-10-02,Don Chepe (vecino),Venta a crédito,20.81
+2025-10-02,Comedor Las Palmas,Venta a crédito,17.81
+2025-10-02,Familia Cruz,Venta a crédito,16.58
+2025-10-03,Clínica Dental Sonrisa,Venta a crédito,28.06
+2025-10-03,Familia Menjívar,Venta a crédito,35.29
+2025-10-03,Pupusería Doña Tina,Venta a crédito,1.13
+2025-10-03,Cafetín UDB Norte,Venta a crédito,0.39
+2025-10-03,Panadería La Espiga,Venta a crédito,31.0
+2025-10-03,Veterinaria Patitas,Venta a crédito,6.69
+2025-10-04,Cancha Los Pinos,Venta a crédito,72.58
+2025-10-04,Vulcanizadora Rápida,Venta a crédito,5.56
+2025-10-04,Iglesia Betania,Venta a crédito,28.02
+2025-10-05,Pupusería Doña Tina,Venta a crédito,25.95
+2025-10-05,Clínica Dental Sonrisa,Venta a crédito,27.44
+2025-10-05,Familia Alas,Venta a crédito,19.73
+2025-10-05,Taller El Cholo,Venta a crédito,1.57
+2025-10-05,Doña Rosa (tienda vecina),Venta a crédito,7.63
+2025-10-05,Familia Orellana,Venta a crédito,10.2
+2025-10-06,Familia Rivas,Venta a crédito,33.45
+2025-10-06,Comedor El Pilar,Venta a crédito,8.07
+2025-10-06,Taller Don Memo,Venta a crédito,27.54
+2025-10-07,Panadería La Espiga,Venta a crédito,2.08
+2025-10-07,Cancha Los Pinos,Venta a crédito,59.3
+2025-10-07,Familia Orellana,Venta a crédito,3.59
+2025-10-07,Cafetín UDB Norte,Venta a crédito,1.69
+2025-10-07,Taller El Cholo,Venta a crédito,6.05
+2025-10-08,Cafetín UDB Norte,Venta a crédito,16.71
+2025-10-08,Taller Don Memo,Venta a crédito,16.35
+2025-10-08,Cancha Los Pinos,Venta a crédito,16.91
+2025-10-08,Familia Orellana,Venta a crédito,15.06
+2025-10-08,Familia Alas,Venta a crédito,7.6
+2025-10-09,Vulcanizadora Rápida,Venta a crédito,27.57
+2025-10-09,Veterinaria Patitas,Venta a crédito,39.31
+2025-10-09,Cafetín UDB Norte,Venta a crédito,7.2
+2025-10-09,Familia Alas,Venta a crédito,13.8
+2025-10-10,Comedor Las Palmas,Venta a crédito,30.24
+2025-10-10,Familia Cruz,Venta a crédito,4.23
+2025-10-10,Taller Don Memo,Venta a crédito,48.16
+2025-10-11,Comedor El Pilar,Venta a crédito,75.19
+2025-10-11,Clínica Dental Sonrisa,Venta a crédito,25.35
+2025-10-11,Familia Orellana,Venta a crédito,7.78
+2025-10-12,Don Chepe (vecino),Venta a crédito,19.53
+2025-10-12,Panadería La Espiga,Venta a crédito,4.41
+2025-10-12,Familia Alas,Venta a crédito,19.87
+2025-10-12,Pupusería Doña Tina,Venta a crédito,15.94
+2025-10-12,Taller El Cholo,Venta a crédito,59.04
+2025-10-13,Comedor El Pilar,Venta a crédito,0.7
+2025-10-13,Cancha Los Pinos,Venta a crédito,5.13
+2025-10-13,Don Chepe (vecino),Venta a crédito,35.01
+2025-10-13,Pupusería Doña Tina,Venta a crédito,4.48
+2025-10-13,Librería Escolar,Venta a crédito,30.62
+2025-10-14,Don Chepe (vecino),Venta a crédito,46.22
+2025-10-14,Comedor Las Palmas,Venta a crédito,17.74
+2025-10-14,Pupusería Doña Tina,Venta a crédito,5.5
+2025-10-15,Ferretería La Unión,Venta a crédito,30.16
+2025-10-15,Iglesia Betania,Venta a crédito,6.99
+2025-10-15,Comedor El Pilar,Venta a crédito,0.34
+2025-10-15,Comedor Las Palmas,Venta a crédito,34.55
+2025-10-15,Doña Rosa (tienda vecina),Abono,-23.71
+2025-10-15,Comedor Las Palmas,Abono,-76.96
+2025-10-15,Iglesia Betania,Abono,-70.18
+2025-10-15,Escuela Santa Lucía,Abono,-34.72
+2025-10-15,Familia Menjívar,Abono,-50.17
+2025-10-15,Panadería La Espiga,Abono,-65.56
+2025-10-15,Pupusería Doña Tina,Abono,-44.03
+2025-10-15,Familia Alas,Abono,-58.36
+2025-10-15,Barbería Fénix,Abono,-15.41
+2025-10-15,Librería Escolar,Abono,-33.2
+2025-10-15,Familia Pineda,Abono,-6.86
+2025-10-15,Don Chepe (vecino),Abono,-106.85
+2025-10-15,Clínica Dental Sonrisa,Abono,-81.16
+2025-10-15,Cafetín UDB Norte,Abono,-40.74
+2025-10-15,Taller Don Memo,Abono,-71.58
+2025-10-15,Comedor El Pilar,Abono,-130.99
+2025-10-15,Familia Cruz,Abono,-48.45
+2025-10-15,Veterinaria Patitas,Abono,-35.06
+2025-10-15,Ferretería La Unión,Abono,-35.9
+2025-10-15,Familia Orellana,Abono,-31.65
+2025-10-16,Doña Rosa (tienda vecina),Venta a crédito,19.16
+2025-10-16,Cafetín UDB Norte,Venta a crédito,14.78
+2025-10-16,Don Chepe (vecino),Venta a crédito,14.82
+2025-10-16,Comedor El Pilar,Venta a crédito,23.57
+2025-10-16,Familia Menjívar,Venta a crédito,9.47
+2025-10-16,Taller Don Memo,Venta a crédito,0.86
+2025-10-17,Veterinaria Patitas,Venta a crédito,12.62
+2025-10-17,Pupusería Doña Tina,Venta a crédito,4.82
+2025-10-17,Ferretería La Unión,Venta a crédito,15.12
+2025-10-17,Librería Escolar,Venta a crédito,3.97
+2025-10-17,Panadería La Espiga,Venta a crédito,40.04
+2025-10-17,Doña Rosa (tienda vecina),Venta a crédito,29.08
+2025-10-18,Taller El Cholo,Venta a crédito,32.84
+2025-10-18,Taller Don Memo,Venta a crédito,16.0
+2025-10-18,Familia Menjívar,Venta a crédito,16.65
+2025-10-18,Cafetín UDB Norte,Venta a crédito,10.09
+2025-10-18,Comedor Las Palmas,Venta a crédito,31.93
+2025-10-18,Escuela Santa Lucía,Venta a crédito,5.59
+2025-10-19,Barbería Fénix,Venta a crédito,24.98
+2025-10-19,Don Chepe (vecino),Venta a crédito,44.48
+2025-10-19,Familia Menjívar,Venta a crédito,21.34
+2025-10-19,Escuela Santa Lucía,Venta a crédito,6.86
+2025-10-20,Veterinaria Patitas,Venta a crédito,5.33
+2025-10-20,Taller El Cholo,Venta a crédito,52.37
+2025-10-20,Clínica Dental Sonrisa,Venta a crédito,19.22
+2025-10-20,Vulcanizadora Rápida,Venta a crédito,1.06
+2025-10-20,Cafetín UDB Norte,Venta a crédito,1.0
+2025-10-21,Clínica Dental Sonrisa,Venta a crédito,36.87
+2025-10-21,Vulcanizadora Rápida,Venta a crédito,8.26
+2025-10-21,Taller Don Memo,Venta a crédito,14.76
+2025-10-22,Familia Rivas,Venta a crédito,11.03
+2025-10-22,Clínica Dental Sonrisa,Venta a crédito,31.02
+2025-10-22,Ferretería La Unión,Venta a crédito,7.12
+2025-10-22,Librería Escolar,Venta a crédito,4.35
+2025-10-22,Veterinaria Patitas,Venta a crédito,14.44
+2025-10-22,Pupusería Doña Tina,Venta a crédito,6.18
+2025-10-23,Cafetín UDB Norte,Venta a crédito,3.75
+2025-10-23,Familia Pineda,Venta a crédito,1.38
+2025-10-23,Comedor El Pilar,Venta a crédito,31.62
+2025-10-23,Doña Rosa (tienda vecina),Venta a crédito,29.96
+2025-10-23,Barbería Fénix,Venta a crédito,1.54
+2025-10-23,Iglesia Betania,Venta a crédito,12.47
+2025-10-24,Comedor El Pilar,Venta a crédito,60.16
+2025-10-24,Don Chepe (vecino),Venta a crédito,14.51
+2025-10-24,Veterinaria Patitas,Venta a crédito,23.82
+2025-10-25,Ferretería La Unión,Venta a crédito,5.46
+2025-10-25,Doña Rosa (tienda vecina),Venta a crédito,29.69
+2025-10-25,Familia Menjívar,Venta a crédito,17.05
+2025-10-25,Taller Don Memo,Venta a crédito,54.1
+2025-10-26,Taller Don Memo,Venta a crédito,16.12
+2025-10-26,Vulcanizadora Rápida,Venta a crédito,5.56
+2025-10-26,Clínica Dental Sonrisa,Venta a crédito,15.27
+2025-10-26,Comedor Las Palmas,Venta a crédito,39.22
+2025-10-27,Don Chepe (vecino),Venta a crédito,33.07
+2025-10-27,Barbería Fénix,Venta a crédito,35.52
+2025-10-27,Escuela Santa Lucía,Venta a crédito,0.38
+2025-10-28,Escuela Santa Lucía,Venta a crédito,17.68
+2025-10-28,Ferretería La Unión,Venta a crédito,27.85
+2025-10-28,Panadería La Espiga,Venta a crédito,10.79
+2025-10-28,Doña Rosa (tienda vecina),Venta a crédito,4.05
+2025-10-28,Familia Menjívar,Venta a crédito,13.88
+2025-10-29,Taller Don Memo,Venta a crédito,3.91
+2025-10-29,Familia Menjívar,Venta a crédito,10.91
+2025-10-29,Pupusería Doña Tina,Venta a crédito,11.6
+2025-10-29,Familia Rivas,Venta a crédito,50.07
+2025-10-30,Taller Don Memo,Venta a crédito,37.05
+2025-10-30,Panadería La Espiga,Venta a crédito,10.85
+2025-10-30,Familia Pineda,Venta a crédito,5.92
+2025-10-30,Veterinaria Patitas,Venta a crédito,18.14
+2025-10-30,Doña Rosa (tienda vecina),Abono,-93.69
+2025-10-30,Comedor Las Palmas,Abono,-76.13
+2025-10-30,Iglesia Betania,Abono,-53.95
+2025-10-30,Escuela Santa Lucía,Abono,-36.22
+2025-10-30,Familia Menjívar,Abono,-73.61
+2025-10-30,Panadería La Espiga,Abono,-69.06
+2025-10-30,Pupusería Doña Tina,Abono,-34.25
+2025-10-30,Familia Alas,Abono,-11.69
+2025-10-30,Barbería Fénix,Abono,-45.88
+2025-10-30,Librería Escolar,Abono,-12.54
+2025-10-30,Familia Pineda,Abono,-6.27
+2025-10-30,Don Chepe (vecino),Abono,-92.99
+2025-10-30,Clínica Dental Sonrisa,Abono,-93.57
+2025-10-30,Cafetín UDB Norte,Abono,-28.07
+2025-10-30,Taller Don Memo,Abono,-141.15
+2025-10-30,Comedor El Pilar,Abono,-111.3
+2025-10-30,Familia Cruz,Abono,-10.15
+2025-10-30,Veterinaria Patitas,Abono,-71.02
+2025-10-30,Ferretería La Unión,Abono,-53.17
+2025-10-30,Familia Orellana,Abono,-9.61
+2025-10-31,Don Chepe (vecino),Venta a crédito,16.19
+2025-10-31,Librería Escolar,Venta a crédito,10.38
+2025-10-31,Taller Don Memo,Venta a crédito,68.22
+2025-11-01,Ferretería La Unión,Venta a crédito,10.82
+2025-11-01,Pupusería Doña Tina,Venta a crédito,90.8
+2025-11-01,Familia Cruz,Venta a crédito,5.64
+2025-11-02,Comedor El Pilar,Venta a crédito,37.36
+2025-11-02,Comedor Las Palmas,Venta a crédito,25.48
+2025-11-02,Iglesia Betania,Venta a crédito,13.25
+2025-11-02,Librería Escolar,Venta a crédito,22.55
+2025-11-03,Pupusería Doña Tina,Venta a crédito,5.08
+2025-11-03,Familia Orellana,Venta a crédito,73.07
+2025-11-03,Comedor El Pilar,Venta a crédito,6.39
+2025-11-04,Cafetín UDB Norte,Venta a crédito,7.21
+2025-11-04,Familia Pineda,Venta a crédito,3.84
+2025-11-04,Don Chepe (vecino),Venta a crédito,2.71
+2025-11-04,Escuela Santa Lucía,Venta a crédito,42.95
+2025-11-04,Panadería La Espiga,Venta a crédito,1.97
+2025-11-04,Comedor El Pilar,Venta a crédito,2.07
+2025-11-05,Escuela Santa Lucía,Venta a crédito,18.81
+2025-11-05,Vulcanizadora Rápida,Venta a crédito,0.77
+2025-11-05,Comedor Las Palmas,Venta a crédito,56.04
+2025-11-06,Ferretería La Unión,Venta a crédito,7.21
+2025-11-06,Comedor El Pilar,Venta a crédito,1.21
+2025-11-06,Cancha Los Pinos,Venta a crédito,79.27
+2025-11-07,Panadería La Espiga,Venta a crédito,12.04
+2025-11-07,Familia Menjívar,Venta a crédito,24.05
+2025-11-07,Familia Alas,Venta a crédito,46.47
+2025-11-07,Comedor El Pilar,Venta a crédito,18.97
+2025-11-07,Familia Pineda,Venta a crédito,4.94
+2025-11-08,Familia Pineda,Venta a crédito,31.1
+2025-11-08,Pupusería Doña Tina,Venta a crédito,38.16
+2025-11-08,Taller El Cholo,Venta a crédito,37.9
+2025-11-09,Doña Rosa (tienda vecina),Venta a crédito,10.63
+2025-11-09,Cancha Los Pinos,Venta a crédito,9.96
+2025-11-09,Familia Orellana,Venta a crédito,83.1
+2025-11-10,Comedor El Pilar,Venta a crédito,15.47
+2025-11-10,Taller Don Memo,Venta a crédito,3.05
+2025-11-10,Librería Escolar,Venta a crédito,57.25
+2025-11-10,Cancha Los Pinos,Venta a crédito,6.93
+2025-11-11,Iglesia Betania,Venta a crédito,12.76
+2025-11-11,Comedor El Pilar,Venta a crédito,26.99
+2025-11-11,Librería Escolar,Venta a crédito,26.87
+2025-11-12,Cafetín UDB Norte,Venta a crédito,19.91
+2025-11-12,Familia Menjívar,Venta a crédito,33.04
+2025-11-12,Doña Rosa (tienda vecina),Venta a crédito,19.31
+2025-11-12,Familia Pineda,Venta a crédito,9.43
+2025-11-13,Veterinaria Patitas,Venta a crédito,21.06
+2025-11-13,Cafetín UDB Norte,Venta a crédito,32.96
+2025-11-13,Librería Escolar,Venta a crédito,14.23
+2025-11-13,Taller El Cholo,Venta a crédito,0.51
+2025-11-13,Taller Don Memo,Venta a crédito,10.39
+2025-11-13,Ferretería La Unión,Venta a crédito,14.21
+2025-11-14,Vulcanizadora Rápida,Venta a crédito,54.84
+2025-11-14,Don Chepe (vecino),Venta a crédito,5.7
+2025-11-14,Comedor Las Palmas,Venta a crédito,14.08
+2025-11-14,Panadería La Espiga,Venta a crédito,30.37
+2025-11-15,Familia Pineda,Venta a crédito,58.92
+2025-11-15,Barbería Fénix,Venta a crédito,4.36
+2025-11-15,Ferretería La Unión,Venta a crédito,59.43
+2025-11-15,Doña Rosa (tienda vecina),Abono,-37.52
+2025-11-15,Comedor Las Palmas,Abono,-99.5
+2025-11-15,Iglesia Betania,Abono,-39.72
+2025-11-15,Escuela Santa Lucía,Abono,-38.37
+2025-11-15,Familia Menjívar,Abono,-64.78
+2025-11-15,Panadería La Espiga,Abono,-59.62
+2025-11-15,Pupusería Doña Tina,Abono,-59.49
+2025-11-15,Familia Alas,Abono,-34.66
+2025-11-15,Barbería Fénix,Abono,-19.05
+2025-11-15,Librería Escolar,Abono,-112.4
+2025-11-15,Familia Pineda,Abono,-91.96
+2025-11-15,Don Chepe (vecino),Abono,-46.16
+2025-11-15,Clínica Dental Sonrisa,Abono,-20.87
+2025-11-15,Cafetín UDB Norte,Abono,-54.85
+2025-11-15,Taller Don Memo,Abono,-86.13
+2025-11-15,Comedor El Pilar,Abono,-106.91
+2025-11-15,Familia Cruz,Abono,-7.05
+2025-11-15,Veterinaria Patitas,Abono,-28.42
+2025-11-15,Ferretería La Unión,Abono,-69.68
+2025-11-15,Familia Orellana,Abono,-132.09
+2025-11-16,Taller Don Memo,Venta a crédito,4.98
+2025-11-16,Escuela Santa Lucía,Venta a crédito,102.64
+2025-11-16,Doña Rosa (tienda vecina),Venta a crédito,6.66
+2025-11-17,Librería Escolar,Venta a crédito,48.07
+2025-11-17,Pupusería Doña Tina,Venta a crédito,4.03
+2025-11-17,Iglesia Betania,Venta a crédito,1.78
+2025-11-17,Barbería Fénix,Venta a crédito,23.77
+2025-11-18,Escuela Santa Lucía,Venta a crédito,26.23
+2025-11-18,Taller El Cholo,Venta a crédito,25.01
+2025-11-18,Comedor El Pilar,Venta a crédito,17.82
+2025-11-18,Familia Rivas,Venta a crédito,14.82
+2025-11-19,Don Chepe (vecino),Venta a crédito,2.99
+2025-11-19,Pupusería Doña Tina,Venta a crédito,5.89
+2025-11-19,Comedor El Pilar,Venta a crédito,6.0
+2025-11-19,Cafetín UDB Norte,Venta a crédito,16.56
+2025-11-19,Barbería Fénix,Venta a crédito,48.63
+2025-11-20,Clínica Dental Sonrisa,Venta a crédito,8.75
+2025-11-20,Librería Escolar,Venta a crédito,43.06
+2025-11-20,Veterinaria Patitas,Venta a crédito,8.39
+2025-11-20,Familia Alas,Venta a crédito,31.36
+2025-11-21,Clínica Dental Sonrisa,Venta a crédito,13.3
+2025-11-21,Pupusería Doña Tina,Venta a crédito,12.97
+2025-11-21,Familia Alas,Venta a crédito,59.75
+2025-11-22,Clínica Dental Sonrisa,Venta a crédito,30.11
+2025-11-22,Veterinaria Patitas,Venta a crédito,28.24
+2025-11-22,Taller Don Memo,Venta a crédito,33.24
+2025-11-22,Comedor Las Palmas,Venta a crédito,12.98
+2025-11-22,Familia Menjívar,Venta a crédito,0.62
+2025-11-22,Librería Escolar,Venta a crédito,4.23
+2025-11-23,Familia Alas,Venta a crédito,5.42
+2025-11-23,Comedor El Pilar,Venta a crédito,63.57
+2025-11-23,Don Chepe (vecino),Venta a crédito,38.2
+2025-11-24,Familia Cruz,Venta a crédito,34.0
+2025-11-24,Veterinaria Patitas,Venta a crédito,8.72
+2025-11-24,Familia Orellana,Venta a crédito,39.72
+2025-11-25,Taller El Cholo,Venta a crédito,28.01
+2025-11-25,Veterinaria Patitas,Venta a crédito,1.08
+2025-11-25,Familia Cruz,Venta a crédito,39.88
+2025-11-25,Don Chepe (vecino),Venta a crédito,4.72
+2025-11-25,Cafetín UDB Norte,Venta a crédito,4.15
+2025-11-25,Cancha Los Pinos,Venta a crédito,2.25
+2025-11-26,Escuela Santa Lucía,Venta a crédito,4.22
+2025-11-26,Barbería Fénix,Venta a crédito,11.75
+2025-11-26,Vulcanizadora Rápida,Venta a crédito,1.58
+2025-11-26,Taller El Cholo,Venta a crédito,32.9
+2025-11-26,Familia Rivas,Venta a crédito,24.9
+2025-11-27,Pupusería Doña Tina,Venta a crédito,31.12
+2025-11-27,Panadería La Espiga,Venta a crédito,18.86
+2025-11-27,Ferretería La Unión,Venta a crédito,9.23
+2025-11-27,Familia Orellana,Venta a crédito,5.28
+2025-11-27,Familia Rivas,Venta a crédito,15.19
+2025-11-28,Familia Rivas,Venta a crédito,45.85
+2025-11-28,Clínica Dental Sonrisa,Venta a crédito,50.01
+2025-11-28,Familia Pineda,Venta a crédito,6.43
+2025-11-29,Cancha Los Pinos,Venta a crédito,2.41
+2025-11-29,Iglesia Betania,Venta a crédito,33.56
+2025-11-29,Familia Menjívar,Venta a crédito,14.76
+2025-11-29,Familia Pineda,Venta a crédito,50.73
+2025-11-29,Ferretería La Unión,Venta a crédito,15.4
+2025-11-30,Familia Orellana,Venta a crédito,13.56
+2025-11-30,Cafetín UDB Norte,Venta a crédito,47.17
+2025-11-30,Cancha Los Pinos,Venta a crédito,13.13
+2025-11-30,Comedor El Pilar,Venta a crédito,7.01
+2025-11-30,Don Chepe (vecino),Venta a crédito,32.6
+2025-11-30,Doña Rosa (tienda vecina),Abono,-17.97
+2025-11-30,Comedor Las Palmas,Abono,-25.46
+2025-11-30,Iglesia Betania,Abono,-38.14
+2025-11-30,Escuela Santa Lucía,Abono,-63.65
+2025-11-30,Familia Menjívar,Abono,-43.18
+2025-11-30,Panadería La Espiga,Abono,-42.55
+2025-11-30,Pupusería Doña Tina,Abono,-65.93
+2025-11-30,Familia Alas,Abono,-90.29
+2025-11-30,Barbería Fénix,Abono,-65.72
+2025-11-30,Librería Escolar,Abono,-90.35
+2025-11-30,Familia Pineda,Abono,-54.03
+2025-11-30,Don Chepe (vecino),Abono,-76.36
+2025-11-30,Clínica Dental Sonrisa,Abono,-80.47
+2025-11-30,Cafetín UDB Norte,Abono,-60.57
+2025-11-30,Taller Don Memo,Abono,-49.34
+2025-11-30,Comedor El Pilar,Abono,-105.74
+2025-11-30,Familia Cruz,Abono,-55.04
+2025-11-30,Veterinaria Patitas,Abono,-40.67
+2025-11-30,Ferretería La Unión,Abono,-39.04
+2025-11-30,Familia Orellana,Abono,-71.16
+2025-12-01,Familia Menjívar,Venta a crédito,41.83
+2025-12-01,Escuela Santa Lucía,Venta a crédito,40.5
+2025-12-01,Familia Cruz,Venta a crédito,2.83
+2025-12-01,Comedor El Pilar,Venta a crédito,17.37
+2025-12-02,Familia Cruz,Venta a crédito,43.64
+2025-12-02,Familia Pineda,Venta a crédito,38.08
+2025-12-02,Familia Alas,Venta a crédito,4.74
+2025-12-03,Taller Don Memo,Venta a crédito,68.78
+2025-12-03,Escuela Santa Lucía,Venta a crédito,5.24
+2025-12-03,Familia Orellana,Venta a crédito,21.16
+2025-12-03,Cafetín UDB Norte,Venta a crédito,0.23
+2025-12-04,Iglesia Betania,Venta a crédito,1.03
+2025-12-04,Librería Escolar,Venta a crédito,51.36
+2025-12-04,Comedor Las Palmas,Venta a crédito,38.12
+2025-12-04,Escuela Santa Lucía,Venta a crédito,20.65
+2025-12-05,Panadería La Espiga,Venta a crédito,16.59
+2025-12-05,Vulcanizadora Rápida,Venta a crédito,5.72
+2025-12-05,Librería Escolar,Venta a crédito,19.28
+2025-12-05,Don Chepe (vecino),Venta a crédito,75.4
+2025-12-06,Pupusería Doña Tina,Venta a crédito,23.0
+2025-12-06,Comedor Las Palmas,Venta a crédito,68.26
+2025-12-06,Cafetín UDB Norte,Venta a crédito,46.07
+2025-12-07,Familia Rivas,Venta a crédito,30.5
+2025-12-07,Don Chepe (vecino),Venta a crédito,24.21
+2025-12-07,Doña Rosa (tienda vecina),Venta a crédito,61.28
+2025-12-07,Comedor Las Palmas,Venta a crédito,7.96
+2025-12-08,Clínica Dental Sonrisa,Venta a crédito,42.87
+2025-12-08,Ferretería La Unión,Venta a crédito,25.27
+2025-12-08,Taller El Cholo,Venta a crédito,24.77
+2025-12-09,Barbería Fénix,Venta a crédito,90.01
+2025-12-09,Familia Orellana,Venta a crédito,14.78
+2025-12-09,Doña Rosa (tienda vecina),Venta a crédito,1.36
+2025-12-10,Veterinaria Patitas,Venta a crédito,42.66
+2025-12-10,Familia Pineda,Venta a crédito,1.4
+2025-12-10,Barbería Fénix,Venta a crédito,65.34
+2025-12-10,Taller Don Memo,Venta a crédito,9.58
+2025-12-11,Cancha Los Pinos,Venta a crédito,38.11
+2025-12-11,Familia Orellana,Venta a crédito,10.25
+2025-12-11,Familia Pineda,Venta a crédito,24.52
+2025-12-11,Pupusería Doña Tina,Venta a crédito,3.73
+2025-12-11,Ferretería La Unión,Venta a crédito,6.87
+2025-12-11,Clínica Dental Sonrisa,Venta a crédito,7.47
+2025-12-12,Familia Cruz,Venta a crédito,11.45
+2025-12-12,Familia Pineda,Venta a crédito,44.18
+2025-12-12,Librería Escolar,Venta a crédito,45.96
+2025-12-12,Familia Alas,Venta a crédito,18.19
+2025-12-12,Taller Don Memo,Venta a crédito,4.7
+2025-12-13,Librería Escolar,Venta a crédito,17.1
+2025-12-13,Familia Menjívar,Venta a crédito,84.03
+2025-12-13,Don Chepe (vecino),Venta a crédito,4.55
+2025-12-13,Cafetín UDB Norte,Venta a crédito,14.01
+2025-12-13,Comedor El Pilar,Venta a crédito,3.27
+2025-12-14,Cancha Los Pinos,Venta a crédito,18.21
+2025-12-14,Doña Rosa (tienda vecina),Venta a crédito,42.16
+2025-12-14,Familia Menjívar,Venta a crédito,86.14
+2025-12-15,Comedor Las Palmas,Venta a crédito,1.12
+2025-12-15,Cafetín UDB Norte,Venta a crédito,37.34
+2025-12-15,Familia Rivas,Venta a crédito,10.91
+2025-12-15,Panadería La Espiga,Venta a crédito,57.93
+2025-12-15,Comedor El Pilar,Venta a crédito,6.81
+2025-12-15,Doña Rosa (tienda vecina),Abono,-77.35
+2025-12-15,Comedor Las Palmas,Abono,-107.43
+2025-12-15,Iglesia Betania,Abono,-28.5
+2025-12-15,Escuela Santa Lucía,Abono,-70.14
+2025-12-15,Familia Menjívar,Abono,-98.15
+2025-12-15,Panadería La Espiga,Abono,-51.63
+2025-12-15,Pupusería Doña Tina,Abono,-48.06
+2025-12-15,Familia Alas,Abono,-36.38
+2025-12-15,Barbería Fénix,Abono,-128.55
+2025-12-15,Librería Escolar,Abono,-116.43
+2025-12-15,Familia Pineda,Abono,-91.88
+2025-12-15,Don Chepe (vecino),Abono,-91.74
+2025-12-15,Clínica Dental Sonrisa,Abono,-59.73
+2025-12-15,Cafetín UDB Norte,Abono,-87.42
+2025-12-15,Taller Don Memo,Abono,-70.95
+2025-12-15,Comedor El Pilar,Abono,-42.57
+2025-12-15,Familia Cruz,Abono,-61.01
+2025-12-15,Veterinaria Patitas,Abono,-40.76
+2025-12-15,Ferretería La Unión,Abono,-34.44
+2025-12-15,Familia Orellana,Abono,-51.47
+2025-12-16,Comedor Las Palmas,Venta a crédito,15.92
+2025-12-16,Clínica Dental Sonrisa,Venta a crédito,2.15
+2025-12-16,Familia Rivas,Venta a crédito,32.57
+2025-12-16,Familia Orellana,Venta a crédito,0.37
+2025-12-16,Barbería Fénix,Venta a crédito,31.05
+2025-12-16,Veterinaria Patitas,Venta a crédito,4.63
+2025-12-17,Comedor El Pilar,Venta a crédito,61.61
+2025-12-17,Barbería Fénix,Venta a crédito,15.22
+2025-12-17,Clínica Dental Sonrisa,Venta a crédito,12.27
+2025-12-18,Clínica Dental Sonrisa,Venta a crédito,80.13
+2025-12-18,Vulcanizadora Rápida,Venta a crédito,20.08
+2025-12-18,Familia Alas,Venta a crédito,9.04
+2025-12-19,Familia Orellana,Venta a crédito,3.94
+2025-12-19,Escuela Santa Lucía,Venta a crédito,11.84
+2025-12-19,Familia Cruz,Venta a crédito,7.1
+2025-12-19,Vulcanizadora Rápida,Venta a crédito,28.6
+2025-12-19,Taller Don Memo,Venta a crédito,63.5
+2025-12-20,Familia Rivas,Venta a crédito,71.7
+2025-12-20,Veterinaria Patitas,Venta a crédito,1.02
+2025-12-20,Ferretería La Unión,Venta a crédito,11.56
+2025-12-20,Librería Escolar,Venta a crédito,20.56
+2025-12-20,Cafetín UDB Norte,Venta a crédito,41.31
+2025-12-20,Vulcanizadora Rápida,Venta a crédito,6.74
+2025-12-21,Veterinaria Patitas,Venta a crédito,51.78
+2025-12-21,Familia Menjívar,Venta a crédito,73.05
+2025-12-21,Familia Pineda,Venta a crédito,22.27
+2025-12-22,Doña Rosa (tienda vecina),Venta a crédito,12.07
+2025-12-22,Familia Pineda,Venta a crédito,39.55
+2025-12-22,Familia Menjívar,Venta a crédito,20.28
+2025-12-22,Panadería La Espiga,Venta a crédito,19.7
+2025-12-23,Veterinaria Patitas,Venta a crédito,5.78
+2025-12-23,Comedor Las Palmas,Venta a crédito,17.86
+2025-12-23,Vulcanizadora Rápida,Venta a crédito,52.21
+2025-12-23,Librería Escolar,Venta a crédito,4.83
+2025-12-24,Escuela Santa Lucía,Venta a crédito,71.14
+2025-12-24,Familia Orellana,Venta a crédito,17.77
+2025-12-24,Barbería Fénix,Venta a crédito,8.3
+2025-12-25,Iglesia Betania,Venta a crédito,48.5
+2025-12-25,Clínica Dental Sonrisa,Venta a crédito,8.34
+2025-12-25,Ferretería La Unión,Venta a crédito,17.27
+2025-12-25,Taller Don Memo,Venta a crédito,32.81
+2025-12-26,Taller Don Memo,Venta a crédito,11.98
+2025-12-26,Cancha Los Pinos,Venta a crédito,6.52
+2025-12-26,Familia Orellana,Venta a crédito,8.21
+2025-12-26,Taller El Cholo,Venta a crédito,33.73
+2025-12-26,Ferretería La Unión,Venta a crédito,44.88
+2025-12-26,Clínica Dental Sonrisa,Venta a crédito,20.22
+2025-12-27,Vulcanizadora Rápida,Venta a crédito,10.52
+2025-12-27,Veterinaria Patitas,Venta a crédito,28.2
+2025-12-27,Clínica Dental Sonrisa,Venta a crédito,98.55
+2025-12-28,Comedor Las Palmas,Venta a crédito,13.5
+2025-12-28,Don Chepe (vecino),Venta a crédito,27.63
+2025-12-28,Cancha Los Pinos,Venta a crédito,9.05
+2025-12-28,Veterinaria Patitas,Venta a crédito,9.31
+2025-12-28,Doña Rosa (tienda vecina),Venta a crédito,20.53
+2025-12-28,Familia Pineda,Venta a crédito,50.83
+2025-12-29,Cafetín UDB Norte,Venta a crédito,3.13
+2025-12-29,Veterinaria Patitas,Venta a crédito,7.66
+2025-12-29,Vulcanizadora Rápida,Venta a crédito,14.57
+2025-12-29,Familia Alas,Venta a crédito,7.36
+2025-12-29,Taller El Cholo,Venta a crédito,50.5
+2025-12-29,Don Chepe (vecino),Venta a crédito,7.71
+2025-12-30,Don Chepe (vecino),Venta a crédito,11.11
+2025-12-30,Escuela Santa Lucía,Venta a crédito,8.16
+2025-12-30,Ferretería La Unión,Venta a crédito,28.08
+2025-12-30,Familia Orellana,Venta a crédito,4.78
+2025-12-30,Familia Alas,Venta a crédito,39.82
+2025-12-30,Doña Rosa (tienda vecina),Venta a crédito,3.93
+2025-12-30,Doña Rosa (tienda vecina),Abono,-57.69
+2025-12-30,Comedor Las Palmas,Abono,-54.44
+2025-12-30,Iglesia Betania,Abono,-33.2
+2025-12-30,Escuela Santa Lucía,Abono,-72.07
+2025-12-30,Familia Menjívar,Abono,-106.06
+2025-12-30,Panadería La Espiga,Abono,-41.13
+2025-12-30,Pupusería Doña Tina,Abono,-37.04
+2025-12-30,Familia Alas,Abono,-45.86
+2025-12-30,Barbería Fénix,Abono,-81.79
+2025-12-30,Librería Escolar,Abono,-57.72
+2025-12-30,Familia Pineda,Abono,-103.32
+2025-12-30,Don Chepe (vecino),Abono,-61.55
+2025-12-30,Clínica Dental Sonrisa,Abono,-196.83
+2025-12-30,Cafetín UDB Norte,Abono,-63.41
+2025-12-30,Taller Don Memo,Abono,-93.25
+2025-12-30,Comedor El Pilar,Abono,-54.41
+2025-12-30,Familia Cruz,Abono,-19.04
+2025-12-30,Veterinaria Patitas,Abono,-102.38
+2025-12-30,Ferretería La Unión,Abono,-96.89
+2025-12-30,Familia Orellana,Abono,-38.0
+2025-12-31,Cafetín UDB Norte,Venta a crédito,3.99
+2025-12-31,Iglesia Betania,Venta a crédito,76.34
+2025-12-31,Vulcanizadora Rápida,Venta a crédito,0.26
+2025-12-31,Cancha Los Pinos,Venta a crédito,2.04
+2025-12-31,Familia Pineda,Venta a crédito,9.95

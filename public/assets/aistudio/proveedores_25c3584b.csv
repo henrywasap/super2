@@ -1,0 +1,9 @@
+proveedor_id,proveedor,plazo_credito_dias,tiempo_entrega_prometido_dias
+S01,Distribuidora Campo Real,15,3
+S02,Alimentos Casa Nova,30,4
+S03,Lácteos Fresquita,8,1
+S04,Embotelladora Volcán,8,2
+S05,Snacks y Dulces Crujitos,15,3
+S06,Aseo y Hogar Blanca,30,3
+S07,Mayorista Central,0,2
+S08,Panificadora Pan Real,7,1

@@ -1,0 +1,1081 @@
+mes_conteo,sku,nombre,existencia_sistema,existencia_fisica,diferencia,valor_diferencia
+3,SKU-0001,Arroz Campo Real 1 lb,202,198,-4,-2.0
+3,SKU-0002,Arroz Campo Real 2 lb,161,161,0,0.0
+3,SKU-0003,Arroz Campo Real 5 lb,151,151,0,0.0
+3,SKU-0004,Arroz Grano Dorado 1 lb,94,93,-1,-0.52
+3,SKU-0005,Arroz Grano Dorado 2 lb,127,127,0,0.0
+3,SKU-0006,Arroz Grano Dorado 5 lb,50,50,0,0.0
+3,SKU-0007,Arroz Doña Lupe 1 lb,86,86,0,0.0
+3,SKU-0008,Arroz Doña Lupe 2 lb,69,69,0,0.0
+3,SKU-0009,Arroz Doña Lupe 5 lb,39,39,0,0.0
+3,SKU-0010,Frijol rojo Campo Real 1 lb,144,144,0,0.0
+3,SKU-0011,Frijol rojo Campo Real 2 lb,218,217,-1,-1.8
+3,SKU-0012,Frijol rojo Campo Real 5 lb,79,79,0,0.0
+3,SKU-0013,Frijol rojo Doña Lupe 1 lb,219,219,0,0.0
+3,SKU-0014,Frijol rojo Doña Lupe 2 lb,51,51,0,0.0
+3,SKU-0015,Frijol rojo Doña Lupe 5 lb,36,36,0,0.0
+3,SKU-0016,Azúcar blanca Dulce Valle 1 lb,290,288,-2,-0.88
+3,SKU-0017,Azúcar blanca Dulce Valle 2 lb,70,69,-1,-0.86
+3,SKU-0018,Azúcar blanca Dulce Valle 5 lb,79,79,0,0.0
+3,SKU-0019,Azúcar blanca Grano Dorado 1 lb,278,275,-3,-1.38
+3,SKU-0020,Azúcar blanca Grano Dorado 2 lb,164,163,-1,-0.89
+3,SKU-0021,Azúcar blanca Grano Dorado 5 lb,42,42,0,0.0
+3,SKU-0022,Harina de maíz Maíz Fino 2 lb,116,116,0,0.0
+3,SKU-0023,Harina de maíz Maíz Fino 5 lb,68,68,0,0.0
+3,SKU-0024,Harina de maíz Doña Lupe 2 lb,112,112,0,0.0
+3,SKU-0025,Harina de maíz Doña Lupe 5 lb,56,56,0,0.0
+3,SKU-0026,Harina de trigo Pan Real 1 lb,33,32,-1,-0.62
+3,SKU-0027,Harina de trigo Pan Real 2 lb,37,36,-1,-1.15
+3,SKU-0028,Sal yodada Mar Azul 1 lb,141,141,0,0.0
+3,SKU-0029,Espagueti Casa Nova 200 g,86,85,-1,-0.38
+3,SKU-0030,Espagueti Casa Nova 400 g,90,89,-1,-0.72
+3,SKU-0031,Espagueti Don Pasta 200 g,130,130,0,0.0
+3,SKU-0032,Espagueti Don Pasta 400 g,65,65,0,0.0
+3,SKU-0033,Codito Casa Nova 200 g,75,75,0,0.0
+3,SKU-0034,Codito Casa Nova 400 g,41,40,-1,-0.72
+3,SKU-0035,Codito Don Pasta 200 g,32,32,0,0.0
+3,SKU-0036,Codito Don Pasta 400 g,47,47,0,0.0
+3,SKU-0037,Avena Campo Real 400 g,107,107,0,0.0
+3,SKU-0038,Avena Campo Real 800 g,63,63,0,0.0
+3,SKU-0039,Avena Sol Naciente 400 g,37,37,0,0.0
+3,SKU-0040,Avena Sol Naciente 800 g,21,21,0,0.0
+3,SKU-0041,Cereal de hojuelas Sol Naciente 300 g,102,102,0,0.0
+3,SKU-0042,Cereal de hojuelas Sol Naciente 500 g,53,53,0,0.0
+3,SKU-0043,Cereal de hojuelas Crujitos 300 g,41,41,0,0.0
+3,SKU-0044,Cereal de hojuelas Crujitos 500 g,29,29,0,0.0
+3,SKU-0045,Lenteja Campo Real 1 lb,27,27,0,0.0
+3,SKU-0046,Garbanzo Campo Real 1 lb,19,18,-1,-1.1
+3,SKU-0047,Aceite vegetal Sol Naciente 500 ml,156,154,-2,-2.5
+3,SKU-0048,Aceite vegetal Sol Naciente 1 L,313,308,-5,-11.5
+3,SKU-0049,Aceite vegetal Sol Naciente 3 L,29,29,0,0.0
+3,SKU-0050,Aceite vegetal Casa Nova 500 ml,117,114,-3,-3.9
+3,SKU-0051,Aceite vegetal Casa Nova 1 L,121,121,0,0.0
+3,SKU-0052,Aceite vegetal Casa Nova 3 L,23,23,0,0.0
+3,SKU-0053,Aceite de oliva Bella Oliva 250 ml,140,139,-1,-4.2
+3,SKU-0054,Aceite de oliva Bella Oliva 500 ml,79,79,0,0.0
+3,SKU-0055,Atún en agua Mar Azul 142 g,284,280,-4,-3.92
+3,SKU-0056,Atún en agua Mar Azul pack 3,28,28,0,0.0
+3,SKU-0057,Atún en agua Pacífico Sur 142 g,145,144,-1,-1.02
+3,SKU-0058,Atún en agua Pacífico Sur pack 3,1,0,-1,-2.91
+3,SKU-0059,Sardina en tomate Mar Azul 155 g,127,125,-2,-1.56
+3,SKU-0060,Salsa de tomate Casa Nova 200 g,143,141,-2,-1.04
+3,SKU-0061,Salsa de tomate Casa Nova 400 g,123,120,-3,-2.85
+3,SKU-0062,Salsa de tomate Verde Valle 200 g,77,75,-2,-1.08
+3,SKU-0063,Salsa de tomate Verde Valle 400 g,69,69,0,0.0
+3,SKU-0064,Mayonesa Casa Nova 200 g,103,100,-3,-3.0
+3,SKU-0065,Mayonesa Casa Nova 400 g,51,51,0,0.0
+3,SKU-0066,Mayonesa Verde Valle 200 g,61,60,-1,-1.04
+3,SKU-0067,Mayonesa Verde Valle 400 g,44,44,0,0.0
+3,SKU-0068,Mostaza Casa Nova 200 g,57,57,0,0.0
+3,SKU-0069,Consomé de pollo Sazón Casero sobre 8 g,454,440,-14,-1.4
+3,SKU-0070,Consomé de pollo Sazón Casero caja 12,55,54,-1,-1.15
+3,SKU-0071,Frijol refrito en lata Doña Lupe 430 g,86,85,-1,-0.85
+3,SKU-0072,Maíz dulce en lata Verde Valle 425 g,67,67,0,0.0
+3,SKU-0073,Champiñón en lata Verde Valle 400 g,347,347,0,0.0
+3,SKU-0074,Alcaparras Bella Oliva 120 g,261,261,0,0.0
+3,SKU-0075,Salsa inglesa Casa Nova 150 ml,66,65,-1,-0.85
+3,SKU-0076,Salsa de soya Casa Nova 150 ml,27,26,-1,-0.85
+3,SKU-0077,Salsa picante Volcán Picante 150 ml,27,27,0,0.0
+3,SKU-0078,Aceitunas rellenas Bella Oliva 200 g,321,321,0,0.0
+3,SKU-0079,Pimientos en vinagre Bella Oliva 220 g,346,345,-1,-1.7
+3,SKU-0080,Pasta de tomate Casa Nova 100 g,126,125,-1,-0.35
+3,SKU-0081,Leche entera Fresquita 500 ml,77,43,-34,-17.0
+3,SKU-0082,Leche entera Fresquita 1 L,122,69,-53,-50.35
+3,SKU-0083,Leche entera Valle Verde 500 ml,25,15,-10,-5.2
+3,SKU-0084,Leche entera Valle Verde 1 L,62,35,-27,-26.73
+3,SKU-0085,Leche deslactosada Fresquita 1 L,29,16,-13,-14.3
+3,SKU-0086,Yogurt natural Fresquita 200 g,49,34,-15,-6.3
+3,SKU-0087,Yogurt natural Fresquita 1 L,13,8,-5,-7.75
+3,SKU-0088,Yogurt natural Valle Verde 200 g,16,0,-16,-7.04
+3,SKU-0089,Yogurt natural Valle Verde 1 L,22,19,-3,-4.83
+3,SKU-0090,Yogurt de fresa Fresquita 200 g,41,26,-15,-6.6
+3,SKU-0091,Yogurt de fresa Fresquita 1 L,19,11,-8,-12.8
+3,SKU-0092,Yogurt de fresa Valle Verde 200 g,26,17,-9,-4.14
+3,SKU-0093,Yogurt de fresa Valle Verde 1 L,20,11,-9,-14.94
+3,SKU-0094,Yogurt de durazno Fresquita 200 g,43,25,-18,-7.92
+3,SKU-0095,Yogurt de durazno Fresquita 1 L,12,8,-4,-6.4
+3,SKU-0096,Crema Fresquita 200 g,30,13,-17,-10.54
+3,SKU-0097,Crema Fresquita 400 g,22,17,-5,-5.75
+3,SKU-0098,Crema Valle Verde 200 g,20,12,-8,-5.12
+3,SKU-0099,Crema Valle Verde 400 g,5,2,-3,-3.6
+3,SKU-0100,Queso fresco Fresquita 1 lb,6,0,-6,-13.8
+3,SKU-0101,Queso duro Valle Verde 1 lb,16,10,-6,-15.6
+3,SKU-0102,Mantequilla Fresquita 115 g,32,25,-7,-5.95
+3,SKU-0103,Huevos Granja Sol docena,110,78,-32,-88.0
+3,SKU-0104,Huevos Granja Sol media docena,41,30,-11,-15.95
+3,SKU-0105,Huevos Granja Sol cartón 30,28,15,-13,-87.1
+3,SKU-0106,Leche en polvo Valle Verde 400 g,43,29,-14,-50.4
+3,SKU-0107,Leche en polvo Valle Verde 900 g,28,22,-6,-46.8
+3,SKU-0108,Leche UHT Fresquita 1 L caja,74,38,-36,-37.8
+3,SKU-0109,Agua purificada Brisa Tropical 600 ml,582,554,-28,-7.28
+3,SKU-0110,Agua purificada Brisa Tropical 1.5 L,571,562,-9,-4.68
+3,SKU-0111,Agua purificada Brisa Tropical galón,164,160,-4,-3.12
+3,SKU-0112,Gaseosa cola Volcán Cola lata 355 ml,633,623,-10,-4.8
+3,SKU-0113,Gaseosa cola Volcán Cola 600 ml,297,283,-14,-8.12
+3,SKU-0114,Gaseosa cola Volcán Cola 2 L,299,290,-9,-10.08
+3,SKU-0115,Gaseosa cola Volcán Cola 3 L,53,52,-1,-1.55
+3,SKU-0116,Gaseosa naranja Naranja Sol lata 355 ml,259,257,-2,-0.96
+3,SKU-0117,Gaseosa naranja Naranja Sol 600 ml,164,152,-12,-6.96
+3,SKU-0118,Gaseosa naranja Naranja Sol 2 L,89,85,-4,-4.48
+3,SKU-0119,Gaseosa lima Lima Fresca lata 355 ml,94,89,-5,-2.4
+3,SKU-0120,Gaseosa lima Lima Fresca 600 ml,217,216,-1,-0.58
+3,SKU-0121,Gaseosa lima Lima Fresca 2 L,59,56,-3,-3.36
+3,SKU-0122,Jugo Verde Valle 250 ml,221,212,-9,-3.42
+3,SKU-0123,Jugo Verde Valle 1 L,217,209,-8,-8.4
+3,SKU-0124,Jugo Sol Naciente 250 ml,75,72,-3,-1.2
+3,SKU-0125,Jugo Sol Naciente 1 L,43,40,-3,-3.27
+3,SKU-0126,Energizante Rayo 250 ml,221,217,-4,-3.28
+3,SKU-0127,Energizante Rayo 500 ml,79,76,-3,-3.45
+3,SKU-0128,Bebida hidratante Hidra 500 ml,86,83,-3,-1.86
+3,SKU-0129,Bebida hidratante Hidra 1 L,62,61,-1,-1.0
+3,SKU-0130,Cerveza en lata Cumbre Lager 355 ml,264,254,-10,-7.8
+3,SKU-0131,Cerveza en lata Cumbre Lager six pack,87,85,-2,-8.8
+3,SKU-0132,Cerveza en lata Volcán Negra 355 ml,299,296,-3,-2.43
+3,SKU-0133,Cerveza en lata Volcán Negra six pack,29,28,-1,-4.58
+3,SKU-0134,Cerveza retornable Cumbre Lager botella 355 ml,308,301,-7,-5.74
+3,SKU-0135,Cerveza retornable Cumbre Lager caja 24,20,20,0,0.0
+3,SKU-0136,Té frío Verde Valle 500 ml,58,55,-3,-1.65
+3,SKU-0137,Malta Cumbre Lager 355 ml,35,33,-2,-1.1
+3,SKU-0138,Refresco en polvo Frutal sobre,245,239,-6,-0.72
+3,SKU-0139,Papas fritas Crujitos 30 g,1064,997,-67,-12.73
+3,SKU-0140,Papas fritas Crujitos 90 g,270,252,-18,-9.36
+3,SKU-0141,Papas fritas Crujitos 170 g,83,79,-4,-4.0
+3,SKU-0142,Papas fritas Tostiplus 30 g,541,504,-37,-7.4
+3,SKU-0143,Papas fritas Tostiplus 90 g,134,127,-7,-3.78
+3,SKU-0144,Papas fritas Tostiplus 170 g,49,48,-1,-1.04
+3,SKU-0145,Tortilla chips Crujitos 70 g,124,112,-12,-5.4
+3,SKU-0146,Tortilla chips Crujitos 200 g,60,51,-9,-10.8
+3,SKU-0147,Chicharrón de harina Tostiplus 40 g,353,327,-26,-5.2
+3,SKU-0148,Maní salado Casa Nova 35 g,146,128,-18,-3.6
+3,SKU-0149,Pepitoria Casa Nova 40 g,139,129,-10,-2.5
+3,SKU-0150,Chocolate en barra Dulcera Dorada 40 g,150,126,-24,-10.8
+3,SKU-0151,Chocolate en barra Dulcera Dorada 100 g,55,51,-4,-4.0
+3,SKU-0152,Chocolate en barra Choco Sur 40 g,147,136,-11,-5.17
+3,SKU-0153,Chocolate en barra Choco Sur 100 g,53,51,-2,-2.08
+3,SKU-0154,Caramelos duros Dulcera Dorada bolsa 100 g,135,120,-15,-8.25
+3,SKU-0155,Caramelos duros Dulcera Dorada unidad,1108,1026,-82,-2.46
+3,SKU-0156,Chicles Mentix paquete 5,808,773,-35,-6.3
+3,SKU-0157,Chicles Mentix caja 20,25,23,-2,-4.0
+3,SKU-0158,Gomitas Dulcera Dorada 80 g,401,384,-17,-6.8
+3,SKU-0159,Paleta de caramelo Dulcera Dorada unidad,667,613,-54,-6.48
+3,SKU-0160,Mentas Mentix tubo,289,267,-22,-4.4
+3,SKU-0161,Palomitas de microondas Crujitos 90 g,95,90,-5,-2.75
+3,SKU-0162,Turrón importado Casa Real barra 150 g,234,233,-1,-2.6
+3,SKU-0163,Pan de caja Pan Real blanco 600 g,119,93,-26,-35.1
+3,SKU-0164,Pan de caja Pan Real integral 600 g,20,12,-8,-13.2
+3,SKU-0165,Pan dulce empacado Pan Real bolsa 6,10,0,-10,-11.0
+3,SKU-0166,Tortillas empacadas Maíz Fino bolsa 20,18,0,-18,-17.1
+3,SKU-0167,Pan para hamburguesa Pan Real bolsa 8,17,8,-9,-9.9
+3,SKU-0168,Galletas de soda Casa Nova sleeve,396,366,-30,-12.6
+3,SKU-0169,Galletas de soda Casa Nova familiar,51,48,-3,-4.2
+3,SKU-0170,Galletas de soda Don Pasta sleeve,198,185,-13,-5.72
+3,SKU-0171,Galletas de soda Don Pasta familiar,66,65,-1,-1.46
+3,SKU-0172,Galletas rellenas Dulcera Dorada paquete 6,271,242,-29,-11.02
+3,SKU-0173,Galletas rellenas Dulcera Dorada familiar,69,64,-5,-9.5
+3,SKU-0174,Galletas rellenas Crujitos paquete 6,150,143,-7,-2.8
+3,SKU-0175,Galletas rellenas Crujitos familiar,57,52,-5,-9.9
+3,SKU-0176,Bizcocho Pan Real bolsa,20,14,-6,-5.7
+3,SKU-0177,Café molido Altura 200 g,77,77,0,0.0
+3,SKU-0178,Café molido Altura 400 g,45,44,-1,-4.1
+3,SKU-0179,Café molido Café Volcán 200 g,29,28,-1,-2.29
+3,SKU-0180,Café molido Café Volcán 400 g,42,42,0,0.0
+3,SKU-0181,Café instantáneo Altura 50 g,84,84,0,0.0
+3,SKU-0182,Café instantáneo Altura 100 g,48,48,0,0.0
+3,SKU-0183,Chocolate de mesa Dulcera Dorada 200 g,54,54,0,0.0
+3,SKU-0184,Mermelada Verde Valle 250 g,44,43,-1,-1.25
+3,SKU-0185,Miel de abeja Apiario Real 250 ml,13,13,0,0.0
+3,SKU-0186,Té en cajita Apiario Real caja 20,34,33,-1,-1.0
+3,SKU-0187,Leche condensada Valle Verde lata 397 g,111,110,-1,-1.2
+3,SKU-0188,Mantequilla de maní Casa Nova 340 g,22,22,0,0.0
+3,SKU-0189,Detergente en polvo Blanca 500 g,120,116,-4,-3.96
+3,SKU-0190,Detergente en polvo Blanca 1 kg,181,178,-3,-5.46
+3,SKU-0191,Detergente en polvo Blanca 2 kg,42,37,-5,-17.15
+3,SKU-0192,Detergente en polvo Espuma Nova 500 g,91,86,-5,-5.15
+3,SKU-0193,Detergente en polvo Espuma Nova 1 kg,66,65,-1,-1.89
+3,SKU-0194,Detergente en polvo Espuma Nova 2 kg,38,35,-3,-10.71
+3,SKU-0195,Jabón de lavar Blanca barra 200 g,346,338,-8,-3.2
+3,SKU-0196,Cloro Blanca 1 L,276,266,-10,-6.4
+3,SKU-0197,Cloro Blanca 2 L,76,72,-4,-4.56
+3,SKU-0198,Desinfectante Aroma Fresco 1 L,84,81,-3,-3.27
+3,SKU-0199,Desinfectante Aroma Fresco 2 L,83,82,-1,-1.87
+3,SKU-0200,Desinfectante Blanca 1 L,61,59,-2,-2.26
+3,SKU-0201,Desinfectante Blanca 2 L,41,41,0,0.0
+3,SKU-0202,Suavizante Espuma Nova 1 L,88,83,-5,-6.75
+3,SKU-0203,Suavizante Espuma Nova 2 L,27,26,-1,-2.39
+3,SKU-0204,Lavaplatos Blanca 400 g,148,145,-3,-2.43
+3,SKU-0205,Lavaplatos Blanca 750 g,65,59,-6,-8.4
+3,SKU-0206,Lavaplatos Espuma Nova 400 g,74,71,-3,-2.52
+3,SKU-0207,Lavaplatos Espuma Nova 750 g,43,43,0,0.0
+3,SKU-0208,Papel higiénico Suave Plus 4 rollos,159,155,-4,-4.8
+3,SKU-0209,Papel higiénico Suave Plus 12 rollos,176,171,-5,-17.15
+3,SKU-0210,Papel higiénico Hogar 4 rollos,129,128,-1,-1.25
+3,SKU-0211,Papel higiénico Hogar 12 rollos,47,44,-3,-10.71
+3,SKU-0212,Servilletas Suave Plus paquete 100,120,112,-8,-4.16
+3,SKU-0213,Bolsas para basura Hogar paquete 10,106,104,-2,-1.66
+3,SKU-0214,Esponja Hogar 2 unidades,112,104,-8,-4.56
+3,SKU-0215,Insecticida Mata Ya aerosol 300 ml,48,46,-2,-4.78
+3,SKU-0216,Escoba y trapeador Hogar escoba,16,16,0,0.0
+3,SKU-0217,Escoba y trapeador Hogar trapeador,11,11,0,0.0
+3,SKU-0218,Ambientador Aroma Fresco aerosol 400 ml,14,13,-1,-1.98
+3,SKU-0219,Detergente líquido Espuma Nova 1 L,37,35,-2,-5.4
+3,SKU-0220,Shampoo Fresca 400 ml,72,68,-4,-7.08
+3,SKU-0221,Shampoo Fresca 750 ml,73,70,-3,-9.36
+3,SKU-0222,Shampoo Natural Bell 400 ml,67,63,-4,-7.36
+3,SKU-0223,Shampoo Natural Bell 750 ml,37,37,0,0.0
+3,SKU-0224,Acondicionador Fresca 400 ml,24,24,0,0.0
+3,SKU-0225,Acondicionador Natural Bell 400 ml,11,11,0,0.0
+3,SKU-0226,Jabón de baño Fresca barra,380,364,-16,-6.4
+3,SKU-0227,Jabón de baño Fresca pack 3,122,118,-4,-4.16
+3,SKU-0228,Jabón de baño Natural Bell barra,93,88,-5,-2.1
+3,SKU-0229,Jabón de baño Natural Bell pack 3,33,31,-2,-2.16
+3,SKU-0230,Pasta dental Sonrisa 75 ml,50,45,-5,-4.25
+3,SKU-0231,Pasta dental Sonrisa 150 ml,78,73,-5,-7.55
+3,SKU-0232,Pasta dental Fresca 75 ml,37,34,-3,-2.64
+3,SKU-0233,Pasta dental Fresca 150 ml,48,43,-5,-7.85
+3,SKU-0234,Cepillo dental Sonrisa unidad,58,53,-5,-3.1
+3,SKU-0235,Desodorante Fresca roll-on,64,61,-3,-4.38
+3,SKU-0236,Desodorante Fresca aerosol,88,85,-3,-6.24
+3,SKU-0237,Desodorante Natural Bell roll-on,9,7,-2,-3.04
+3,SKU-0238,Desodorante Natural Bell aerosol,24,20,-4,-8.64
+3,SKU-0239,Toallas sanitarias Lunita paquete 10,176,171,-5,-4.95
+3,SKU-0240,Toallas sanitarias Lunita paquete 20,51,48,-3,-5.31
+3,SKU-0241,Rastrillos Sonrisa pack 2,46,44,-2,-1.66
+3,SKU-0242,Crema corporal Natural Bell 200 ml,34,33,-1,-2.29
+3,SKU-0243,Loción premium Maison Bleu 100 ml,77,76,-1,-7.8
+3,SKU-0244,Perfume de bolsillo Maison Bleu 30 ml,130,127,-3,-13.11
+3,SKU-0245,Pañales Bebé Feliz talla P x20,28,28,0,0.0
+3,SKU-0246,Pañales Bebé Feliz talla M x20,68,68,0,0.0
+3,SKU-0247,Pañales Bebé Feliz talla G x20,49,48,-1,-5.6
+3,SKU-0248,Pañales Bebé Feliz talla XG x20,39,38,-1,-6.0
+3,SKU-0249,Pañales Mimitos talla P x20,39,39,0,0.0
+3,SKU-0250,Pañales Mimitos talla M x20,45,44,-1,-5.41
+3,SKU-0251,Pañales Mimitos talla G x20,24,24,0,0.0
+3,SKU-0252,Pañales Mimitos talla XG x20,21,21,0,0.0
+3,SKU-0253,Toallitas húmedas Bebé Feliz paquete 50,82,82,0,0.0
+3,SKU-0254,Fórmula infantil NutriBebé 400 g,29,29,0,0.0
+3,SKU-0255,Fórmula infantil NutriBebé 900 g,15,15,0,0.0
+3,SKU-0256,Compota Bebé Feliz 113 g,60,58,-2,-1.4
+3,SKU-0257,Cereal infantil NutriBebé 227 g,5,4,-1,-2.6
+3,SKU-0258,Shampoo de bebé Bebé Feliz 250 ml,26,26,0,0.0
+3,SKU-0259,Pilas AA Voltix par,103,102,-1,-0.75
+3,SKU-0260,Pilas AAA Voltix par,49,48,-1,-0.75
+3,SKU-0261,Velas Hogar paquete 6,20,20,0,0.0
+3,SKU-0262,Encendedor Flama unidad,61,60,-1,-0.3
+3,SKU-0263,Fósforos Flama caja,167,164,-3,-0.36
+3,SKU-0264,Cuaderno Escolar 100 hojas,19,19,0,0.0
+3,SKU-0265,Lapicero Escolar unidad,76,74,-2,-0.24
+3,SKU-0266,Bolsas plásticas Hogar paquete 50,72,71,-1,-0.7
+3,SKU-0267,Carbón Hogar bolsa 5 lb,31,31,0,0.0
+3,SKU-0268,Foco LED Voltix 9 W,23,23,0,0.0
+3,SKU-0269,Extensión eléctrica Voltix 3 m,201,201,0,0.0
+3,SKU-0270,Mascarilla desechable Hogar caja 50,250,250,0,0.0
+6,SKU-0001,Arroz Campo Real 1 lb,312,310,-2,-1.04
+6,SKU-0002,Arroz Campo Real 2 lb,181,178,-3,-3.03
+6,SKU-0003,Arroz Campo Real 5 lb,105,105,0,0.0
+6,SKU-0004,Arroz Grano Dorado 1 lb,162,161,-1,-0.54
+6,SKU-0005,Arroz Grano Dorado 2 lb,58,58,0,0.0
+6,SKU-0006,Arroz Grano Dorado 5 lb,41,41,0,0.0
+6,SKU-0007,Arroz Doña Lupe 1 lb,46,46,0,0.0
+6,SKU-0008,Arroz Doña Lupe 2 lb,65,65,0,0.0
+6,SKU-0009,Arroz Doña Lupe 5 lb,38,38,0,0.0
+6,SKU-0010,Frijol rojo Campo Real 1 lb,377,375,-2,-1.9
+6,SKU-0011,Frijol rojo Campo Real 2 lb,96,95,-1,-1.85
+6,SKU-0012,Frijol rojo Campo Real 5 lb,38,38,0,0.0
+6,SKU-0013,Frijol rojo Doña Lupe 1 lb,151,149,-2,-1.98
+6,SKU-0014,Frijol rojo Doña Lupe 2 lb,84,84,0,0.0
+6,SKU-0015,Frijol rojo Doña Lupe 5 lb,39,39,0,0.0
+6,SKU-0016,Azúcar blanca Dulce Valle 1 lb,377,374,-3,-1.35
+6,SKU-0017,Azúcar blanca Dulce Valle 2 lb,185,185,0,0.0
+6,SKU-0018,Azúcar blanca Dulce Valle 5 lb,89,89,0,0.0
+6,SKU-0019,Azúcar blanca Grano Dorado 1 lb,156,154,-2,-0.94
+6,SKU-0020,Azúcar blanca Grano Dorado 2 lb,82,82,0,0.0
+6,SKU-0021,Azúcar blanca Grano Dorado 5 lb,31,31,0,0.0
+6,SKU-0022,Harina de maíz Maíz Fino 2 lb,102,99,-3,-3.15
+6,SKU-0023,Harina de maíz Maíz Fino 5 lb,101,100,-1,-2.58
+6,SKU-0024,Harina de maíz Doña Lupe 2 lb,153,152,-1,-1.09
+6,SKU-0025,Harina de maíz Doña Lupe 5 lb,52,52,0,0.0
+6,SKU-0026,Harina de trigo Pan Real 1 lb,77,77,0,0.0
+6,SKU-0027,Harina de trigo Pan Real 2 lb,20,20,0,0.0
+6,SKU-0028,Sal yodada Mar Azul 1 lb,80,77,-3,-0.84
+6,SKU-0029,Espagueti Casa Nova 200 g,164,163,-1,-0.39
+6,SKU-0030,Espagueti Casa Nova 400 g,152,151,-1,-0.74
+6,SKU-0031,Espagueti Don Pasta 200 g,77,77,0,0.0
+6,SKU-0032,Espagueti Don Pasta 400 g,78,78,0,0.0
+6,SKU-0033,Codito Casa Nova 200 g,121,121,0,0.0
+6,SKU-0034,Codito Casa Nova 400 g,77,77,0,0.0
+6,SKU-0035,Codito Don Pasta 200 g,33,33,0,0.0
+6,SKU-0036,Codito Don Pasta 400 g,40,39,-1,-0.77
+6,SKU-0037,Avena Campo Real 400 g,54,54,0,0.0
+6,SKU-0038,Avena Campo Real 800 g,62,61,-1,-1.8
+6,SKU-0039,Avena Sol Naciente 400 g,50,50,0,0.0
+6,SKU-0040,Avena Sol Naciente 800 g,35,35,0,0.0
+6,SKU-0041,Cereal de hojuelas Sol Naciente 300 g,99,99,0,0.0
+6,SKU-0042,Cereal de hojuelas Sol Naciente 500 g,34,34,0,0.0
+6,SKU-0043,Cereal de hojuelas Crujitos 300 g,63,63,0,0.0
+6,SKU-0044,Cereal de hojuelas Crujitos 500 g,43,42,-1,-2.58
+6,SKU-0045,Lenteja Campo Real 1 lb,34,34,0,0.0
+6,SKU-0046,Garbanzo Campo Real 1 lb,13,13,0,0.0
+6,SKU-0047,Aceite vegetal Sol Naciente 500 ml,108,107,-1,-1.25
+6,SKU-0048,Aceite vegetal Sol Naciente 1 L,212,212,0,0.0
+6,SKU-0049,Aceite vegetal Sol Naciente 3 L,40,39,-1,-6.5
+6,SKU-0050,Aceite vegetal Casa Nova 500 ml,94,91,-3,-3.9
+6,SKU-0051,Aceite vegetal Casa Nova 1 L,111,110,-1,-2.39
+6,SKU-0052,Aceite vegetal Casa Nova 3 L,32,32,0,0.0
+6,SKU-0053,Aceite de oliva Bella Oliva 250 ml,104,103,-1,-4.2
+6,SKU-0054,Aceite de oliva Bella Oliva 500 ml,67,67,0,0.0
+6,SKU-0055,Atún en agua Mar Azul 142 g,185,182,-3,-2.94
+6,SKU-0056,Atún en agua Mar Azul pack 3,40,39,-1,-2.8
+6,SKU-0057,Atún en agua Pacífico Sur 142 g,32,29,-3,-3.06
+6,SKU-0058,Atún en agua Pacífico Sur pack 3,30,30,0,0.0
+6,SKU-0059,Sardina en tomate Mar Azul 155 g,131,131,0,0.0
+6,SKU-0060,Salsa de tomate Casa Nova 200 g,65,61,-4,-2.08
+6,SKU-0061,Salsa de tomate Casa Nova 400 g,81,79,-2,-1.9
+6,SKU-0062,Salsa de tomate Verde Valle 200 g,120,117,-3,-1.62
+6,SKU-0063,Salsa de tomate Verde Valle 400 g,56,55,-1,-0.99
+6,SKU-0064,Mayonesa Casa Nova 200 g,108,107,-1,-1.0
+6,SKU-0065,Mayonesa Casa Nova 400 g,22,21,-1,-1.8
+6,SKU-0066,Mayonesa Verde Valle 200 g,88,86,-2,-2.08
+6,SKU-0067,Mayonesa Verde Valle 400 g,39,38,-1,-1.87
+6,SKU-0068,Mostaza Casa Nova 200 g,47,45,-2,-1.44
+6,SKU-0069,Consomé de pollo Sazón Casero sobre 8 g,701,691,-10,-1.0
+6,SKU-0070,Consomé de pollo Sazón Casero caja 12,46,45,-1,-1.15
+6,SKU-0071,Frijol refrito en lata Doña Lupe 430 g,81,81,0,0.0
+6,SKU-0072,Maíz dulce en lata Verde Valle 425 g,26,25,-1,-0.88
+6,SKU-0073,Champiñón en lata Verde Valle 400 g,307,307,0,0.0
+6,SKU-0074,Alcaparras Bella Oliva 120 g,242,241,-1,-2.4
+6,SKU-0075,Salsa inglesa Casa Nova 150 ml,44,43,-1,-0.85
+6,SKU-0076,Salsa de soya Casa Nova 150 ml,31,29,-2,-1.7
+6,SKU-0077,Salsa picante Volcán Picante 150 ml,74,74,0,0.0
+6,SKU-0078,Aceitunas rellenas Bella Oliva 200 g,287,286,-1,-1.9
+6,SKU-0079,Pimientos en vinagre Bella Oliva 220 g,316,316,0,0.0
+6,SKU-0080,Pasta de tomate Casa Nova 100 g,125,122,-3,-1.05
+6,SKU-0081,Leche entera Fresquita 500 ml,84,51,-33,-16.5
+6,SKU-0082,Leche entera Fresquita 1 L,106,60,-46,-43.7
+6,SKU-0083,Leche entera Valle Verde 500 ml,19,6,-13,-6.76
+6,SKU-0084,Leche entera Valle Verde 1 L,47,24,-23,-22.77
+6,SKU-0085,Leche deslactosada Fresquita 1 L,13,0,-13,-14.3
+6,SKU-0086,Yogurt natural Fresquita 200 g,43,30,-13,-5.46
+6,SKU-0087,Yogurt natural Fresquita 1 L,22,11,-11,-17.05
+6,SKU-0088,Yogurt natural Valle Verde 200 g,18,4,-14,-6.16
+6,SKU-0089,Yogurt natural Valle Verde 1 L,16,10,-6,-9.66
+6,SKU-0090,Yogurt de fresa Fresquita 200 g,36,22,-14,-6.16
+6,SKU-0091,Yogurt de fresa Fresquita 1 L,12,0,-12,-19.2
+6,SKU-0092,Yogurt de fresa Valle Verde 200 g,45,34,-11,-5.06
+6,SKU-0093,Yogurt de fresa Valle Verde 1 L,8,0,-8,-13.28
+6,SKU-0094,Yogurt de durazno Fresquita 200 g,13,0,-13,-5.72
+6,SKU-0095,Yogurt de durazno Fresquita 1 L,13,5,-8,-12.8
+6,SKU-0096,Crema Fresquita 200 g,41,35,-6,-3.72
+6,SKU-0097,Crema Fresquita 400 g,26,23,-3,-3.45
+6,SKU-0098,Crema Valle Verde 200 g,23,16,-7,-4.48
+6,SKU-0099,Crema Valle Verde 400 g,10,6,-4,-4.8
+6,SKU-0100,Queso fresco Fresquita 1 lb,4,0,-4,-9.2
+6,SKU-0101,Queso duro Valle Verde 1 lb,15,11,-4,-10.4
+6,SKU-0102,Mantequilla Fresquita 115 g,26,12,-14,-11.9
+6,SKU-0103,Huevos Granja Sol docena,74,27,-47,-129.25
+6,SKU-0104,Huevos Granja Sol media docena,39,24,-15,-21.75
+6,SKU-0105,Huevos Granja Sol cartón 30,9,0,-9,-60.3
+6,SKU-0106,Leche en polvo Valle Verde 400 g,43,28,-15,-54.0
+6,SKU-0107,Leche en polvo Valle Verde 900 g,17,14,-3,-23.4
+6,SKU-0108,Leche UHT Fresquita 1 L caja,56,11,-45,-47.25
+6,SKU-0109,Agua purificada Brisa Tropical 600 ml,705,676,-29,-7.83
+6,SKU-0110,Agua purificada Brisa Tropical 1.5 L,417,407,-10,-5.3
+6,SKU-0111,Agua purificada Brisa Tropical galón,160,160,0,0.0
+6,SKU-0112,Gaseosa cola Volcán Cola lata 355 ml,591,582,-9,-4.41
+6,SKU-0113,Gaseosa cola Volcán Cola 600 ml,371,350,-21,-12.39
+6,SKU-0114,Gaseosa cola Volcán Cola 2 L,338,330,-8,-9.12
+6,SKU-0115,Gaseosa cola Volcán Cola 3 L,35,32,-3,-4.74
+6,SKU-0116,Gaseosa naranja Naranja Sol lata 355 ml,232,225,-7,-3.43
+6,SKU-0117,Gaseosa naranja Naranja Sol 600 ml,152,143,-9,-5.31
+6,SKU-0118,Gaseosa naranja Naranja Sol 2 L,71,64,-7,-7.98
+6,SKU-0119,Gaseosa lima Lima Fresca lata 355 ml,167,164,-3,-1.47
+6,SKU-0120,Gaseosa lima Lima Fresca 600 ml,191,181,-10,-5.9
+6,SKU-0121,Gaseosa lima Lima Fresca 2 L,108,102,-6,-6.84
+6,SKU-0122,Jugo Verde Valle 250 ml,218,212,-6,-2.34
+6,SKU-0123,Jugo Verde Valle 1 L,122,120,-2,-2.14
+6,SKU-0124,Jugo Sol Naciente 250 ml,126,117,-9,-3.69
+6,SKU-0125,Jugo Sol Naciente 1 L,114,111,-3,-3.33
+6,SKU-0126,Energizante Rayo 250 ml,158,153,-5,-4.2
+6,SKU-0127,Energizante Rayo 500 ml,63,60,-3,-3.51
+6,SKU-0128,Bebida hidratante Hidra 500 ml,182,179,-3,-1.89
+6,SKU-0129,Bebida hidratante Hidra 1 L,36,34,-2,-2.04
+6,SKU-0130,Cerveza en lata Cumbre Lager 355 ml,289,285,-4,-3.2
+6,SKU-0131,Cerveza en lata Cumbre Lager six pack,44,42,-2,-8.98
+6,SKU-0132,Cerveza en lata Volcán Negra 355 ml,148,140,-8,-6.64
+6,SKU-0133,Cerveza en lata Volcán Negra six pack,38,38,0,0.0
+6,SKU-0134,Cerveza retornable Cumbre Lager botella 355 ml,263,257,-6,-5.04
+6,SKU-0135,Cerveza retornable Cumbre Lager caja 24,26,26,0,0.0
+6,SKU-0136,Té frío Verde Valle 500 ml,95,93,-2,-1.12
+6,SKU-0137,Malta Cumbre Lager 355 ml,121,121,0,0.0
+6,SKU-0138,Refresco en polvo Frutal sobre,155,144,-11,-1.32
+6,SKU-0139,Papas fritas Crujitos 30 g,587,524,-63,-11.97
+6,SKU-0140,Papas fritas Crujitos 90 g,358,332,-26,-13.52
+6,SKU-0141,Papas fritas Crujitos 170 g,140,127,-13,-13.0
+6,SKU-0142,Papas fritas Tostiplus 30 g,252,214,-38,-7.6
+6,SKU-0143,Papas fritas Tostiplus 90 g,130,119,-11,-5.94
+6,SKU-0144,Papas fritas Tostiplus 170 g,66,62,-4,-4.16
+6,SKU-0145,Tortilla chips Crujitos 70 g,239,224,-15,-6.75
+6,SKU-0146,Tortilla chips Crujitos 200 g,36,27,-9,-10.8
+6,SKU-0147,Chicharrón de harina Tostiplus 40 g,486,450,-36,-7.2
+6,SKU-0148,Maní salado Casa Nova 35 g,215,191,-24,-4.8
+6,SKU-0149,Pepitoria Casa Nova 40 g,217,200,-17,-4.25
+6,SKU-0150,Chocolate en barra Dulcera Dorada 40 g,330,305,-25,-11.25
+6,SKU-0151,Chocolate en barra Dulcera Dorada 100 g,117,108,-9,-9.0
+6,SKU-0152,Chocolate en barra Choco Sur 40 g,119,113,-6,-2.82
+6,SKU-0153,Chocolate en barra Choco Sur 100 g,70,68,-2,-2.08
+6,SKU-0154,Caramelos duros Dulcera Dorada bolsa 100 g,202,189,-13,-7.15
+6,SKU-0155,Caramelos duros Dulcera Dorada unidad,1543,1454,-89,-2.67
+6,SKU-0156,Chicles Mentix paquete 5,453,408,-45,-8.1
+6,SKU-0157,Chicles Mentix caja 20,15,10,-5,-10.0
+6,SKU-0158,Gomitas Dulcera Dorada 80 g,239,211,-28,-11.2
+6,SKU-0159,Paleta de caramelo Dulcera Dorada unidad,907,841,-66,-7.92
+6,SKU-0160,Mentas Mentix tubo,396,367,-29,-5.8
+6,SKU-0161,Palomitas de microondas Crujitos 90 g,93,89,-4,-2.2
+6,SKU-0162,Turrón importado Casa Real barra 150 g,207,207,0,0.0
+6,SKU-0163,Pan de caja Pan Real blanco 600 g,26,11,-15,-20.25
+6,SKU-0164,Pan de caja Pan Real integral 600 g,6,3,-3,-4.95
+6,SKU-0165,Pan dulce empacado Pan Real bolsa 6,14,0,-14,-15.4
+6,SKU-0166,Tortillas empacadas Maíz Fino bolsa 20,99,77,-22,-20.9
+6,SKU-0167,Pan para hamburguesa Pan Real bolsa 8,46,41,-5,-5.5
+6,SKU-0168,Galletas de soda Casa Nova sleeve,398,374,-24,-10.08
+6,SKU-0169,Galletas de soda Casa Nova familiar,131,128,-3,-4.2
+6,SKU-0170,Galletas de soda Don Pasta sleeve,223,213,-10,-4.4
+6,SKU-0171,Galletas de soda Don Pasta familiar,49,47,-2,-2.92
+6,SKU-0172,Galletas rellenas Dulcera Dorada paquete 6,408,390,-18,-6.84
+6,SKU-0173,Galletas rellenas Dulcera Dorada familiar,80,74,-6,-11.4
+6,SKU-0174,Galletas rellenas Crujitos paquete 6,204,190,-14,-5.6
+6,SKU-0175,Galletas rellenas Crujitos familiar,63,59,-4,-7.92
+6,SKU-0176,Bizcocho Pan Real bolsa,15,9,-6,-5.7
+6,SKU-0177,Café molido Altura 200 g,134,134,0,0.0
+6,SKU-0178,Café molido Altura 400 g,72,70,-2,-8.2
+6,SKU-0179,Café molido Café Volcán 200 g,78,77,-1,-2.29
+6,SKU-0180,Café molido Café Volcán 400 g,22,22,0,0.0
+6,SKU-0181,Café instantáneo Altura 50 g,66,63,-3,-5.7
+6,SKU-0182,Café instantáneo Altura 100 g,55,55,0,0.0
+6,SKU-0183,Chocolate de mesa Dulcera Dorada 200 g,74,74,0,0.0
+6,SKU-0184,Mermelada Verde Valle 250 g,79,78,-1,-1.25
+6,SKU-0185,Miel de abeja Apiario Real 250 ml,11,11,0,0.0
+6,SKU-0186,Té en cajita Apiario Real caja 20,46,46,0,0.0
+6,SKU-0187,Leche condensada Valle Verde lata 397 g,44,42,-2,-2.4
+6,SKU-0188,Mantequilla de maní Casa Nova 340 g,8,8,0,0.0
+6,SKU-0189,Detergente en polvo Blanca 500 g,270,265,-5,-4.95
+6,SKU-0190,Detergente en polvo Blanca 1 kg,177,170,-7,-12.74
+6,SKU-0191,Detergente en polvo Blanca 2 kg,45,42,-3,-10.29
+6,SKU-0192,Detergente en polvo Espuma Nova 500 g,139,138,-1,-1.03
+6,SKU-0193,Detergente en polvo Espuma Nova 1 kg,68,68,0,0.0
+6,SKU-0194,Detergente en polvo Espuma Nova 2 kg,45,45,0,0.0
+6,SKU-0195,Jabón de lavar Blanca barra 200 g,229,220,-9,-3.6
+6,SKU-0196,Cloro Blanca 1 L,187,180,-7,-4.48
+6,SKU-0197,Cloro Blanca 2 L,127,123,-4,-4.56
+6,SKU-0198,Desinfectante Aroma Fresco 1 L,50,45,-5,-5.45
+6,SKU-0199,Desinfectante Aroma Fresco 2 L,50,49,-1,-1.87
+6,SKU-0200,Desinfectante Blanca 1 L,73,70,-3,-3.39
+6,SKU-0201,Desinfectante Blanca 2 L,38,38,0,0.0
+6,SKU-0202,Suavizante Espuma Nova 1 L,50,46,-4,-5.4
+6,SKU-0203,Suavizante Espuma Nova 2 L,35,35,0,0.0
+6,SKU-0204,Lavaplatos Blanca 400 g,218,209,-9,-7.29
+6,SKU-0205,Lavaplatos Blanca 750 g,40,38,-2,-2.8
+6,SKU-0206,Lavaplatos Espuma Nova 400 g,82,79,-3,-2.52
+6,SKU-0207,Lavaplatos Espuma Nova 750 g,21,21,0,0.0
+6,SKU-0208,Papel higiénico Suave Plus 4 rollos,145,139,-6,-7.2
+6,SKU-0209,Papel higiénico Suave Plus 12 rollos,134,130,-4,-13.72
+6,SKU-0210,Papel higiénico Hogar 4 rollos,190,187,-3,-3.75
+6,SKU-0211,Papel higiénico Hogar 12 rollos,54,49,-5,-17.85
+6,SKU-0212,Servilletas Suave Plus paquete 100,189,185,-4,-2.08
+6,SKU-0213,Bolsas para basura Hogar paquete 10,143,140,-3,-2.49
+6,SKU-0214,Esponja Hogar 2 unidades,111,103,-8,-4.56
+6,SKU-0215,Insecticida Mata Ya aerosol 300 ml,35,33,-2,-4.78
+6,SKU-0216,Escoba y trapeador Hogar escoba,17,17,0,0.0
+6,SKU-0217,Escoba y trapeador Hogar trapeador,7,6,-1,-2.7
+6,SKU-0218,Ambientador Aroma Fresco aerosol 400 ml,14,13,-1,-1.98
+6,SKU-0219,Detergente líquido Espuma Nova 1 L,29,29,0,0.0
+6,SKU-0220,Shampoo Fresca 400 ml,108,105,-3,-5.31
+6,SKU-0221,Shampoo Fresca 750 ml,33,31,-2,-6.24
+6,SKU-0222,Shampoo Natural Bell 400 ml,33,31,-2,-3.68
+6,SKU-0223,Shampoo Natural Bell 750 ml,21,21,0,0.0
+6,SKU-0224,Acondicionador Fresca 400 ml,58,58,0,0.0
+6,SKU-0225,Acondicionador Natural Bell 400 ml,31,31,0,0.0
+6,SKU-0226,Jabón de baño Fresca barra,352,339,-13,-5.2
+6,SKU-0227,Jabón de baño Fresca pack 3,107,105,-2,-2.08
+6,SKU-0228,Jabón de baño Natural Bell barra,196,193,-3,-1.26
+6,SKU-0229,Jabón de baño Natural Bell pack 3,76,73,-3,-3.24
+6,SKU-0230,Pasta dental Sonrisa 75 ml,226,220,-6,-5.1
+6,SKU-0231,Pasta dental Sonrisa 150 ml,68,65,-3,-4.53
+6,SKU-0232,Pasta dental Fresca 75 ml,116,111,-5,-4.4
+6,SKU-0233,Pasta dental Fresca 150 ml,6,6,0,0.0
+6,SKU-0234,Cepillo dental Sonrisa unidad,145,145,0,0.0
+6,SKU-0235,Desodorante Fresca roll-on,139,137,-2,-2.92
+6,SKU-0236,Desodorante Fresca aerosol,51,50,-1,-2.08
+6,SKU-0237,Desodorante Natural Bell roll-on,44,40,-4,-6.08
+6,SKU-0238,Desodorante Natural Bell aerosol,45,44,-1,-2.16
+6,SKU-0239,Toallas sanitarias Lunita paquete 10,87,84,-3,-2.97
+6,SKU-0240,Toallas sanitarias Lunita paquete 20,89,87,-2,-3.54
+6,SKU-0241,Rastrillos Sonrisa pack 2,44,40,-4,-3.32
+6,SKU-0242,Crema corporal Natural Bell 200 ml,9,6,-3,-6.87
+6,SKU-0243,Loción premium Maison Bleu 100 ml,53,53,0,0.0
+6,SKU-0244,Perfume de bolsillo Maison Bleu 30 ml,107,106,-1,-4.37
+6,SKU-0245,Pañales Bebé Feliz talla P x20,56,55,-1,-4.8
+6,SKU-0246,Pañales Bebé Feliz talla M x20,88,85,-3,-15.6
+6,SKU-0247,Pañales Bebé Feliz talla G x20,30,29,-1,-5.6
+6,SKU-0248,Pañales Bebé Feliz talla XG x20,48,48,0,0.0
+6,SKU-0249,Pañales Mimitos talla P x20,17,16,-1,-4.99
+6,SKU-0250,Pañales Mimitos talla M x20,44,42,-2,-10.82
+6,SKU-0251,Pañales Mimitos talla G x20,16,16,0,0.0
+6,SKU-0252,Pañales Mimitos talla XG x20,24,22,-2,-12.48
+6,SKU-0253,Toallitas húmedas Bebé Feliz paquete 50,63,63,0,0.0
+6,SKU-0254,Fórmula infantil NutriBebé 400 g,33,33,0,0.0
+6,SKU-0255,Fórmula infantil NutriBebé 900 g,6,6,0,0.0
+6,SKU-0256,Compota Bebé Feliz 113 g,105,105,0,0.0
+6,SKU-0257,Cereal infantil NutriBebé 227 g,11,11,0,0.0
+6,SKU-0258,Shampoo de bebé Bebé Feliz 250 ml,19,18,-1,-1.8
+6,SKU-0259,Pilas AA Voltix par,95,95,0,0.0
+6,SKU-0260,Pilas AAA Voltix par,10,10,0,0.0
+6,SKU-0261,Velas Hogar paquete 6,27,27,0,0.0
+6,SKU-0262,Encendedor Flama unidad,148,147,-1,-0.3
+6,SKU-0263,Fósforos Flama caja,78,76,-2,-0.24
+6,SKU-0264,Cuaderno Escolar 100 hojas,43,43,0,0.0
+6,SKU-0265,Lapicero Escolar unidad,153,153,0,0.0
+6,SKU-0266,Bolsas plásticas Hogar paquete 50,9,9,0,0.0
+6,SKU-0267,Carbón Hogar bolsa 5 lb,24,24,0,0.0
+6,SKU-0268,Foco LED Voltix 9 W,16,16,0,0.0
+6,SKU-0269,Extensión eléctrica Voltix 3 m,168,168,0,0.0
+6,SKU-0270,Mascarilla desechable Hogar caja 50,221,220,-1,-2.5
+9,SKU-0001,Arroz Campo Real 1 lb,542,541,-1,-0.52
+9,SKU-0002,Arroz Campo Real 2 lb,298,297,-1,-1.01
+9,SKU-0003,Arroz Campo Real 5 lb,87,86,-1,-2.42
+9,SKU-0004,Arroz Grano Dorado 1 lb,89,89,0,0.0
+9,SKU-0005,Arroz Grano Dorado 2 lb,75,74,-1,-1.05
+9,SKU-0006,Arroz Grano Dorado 5 lb,59,59,0,0.0
+9,SKU-0007,Arroz Doña Lupe 1 lb,159,159,0,0.0
+9,SKU-0008,Arroz Doña Lupe 2 lb,52,52,0,0.0
+9,SKU-0009,Arroz Doña Lupe 5 lb,42,42,0,0.0
+9,SKU-0010,Frijol rojo Campo Real 1 lb,195,195,0,0.0
+9,SKU-0011,Frijol rojo Campo Real 2 lb,190,190,0,0.0
+9,SKU-0012,Frijol rojo Campo Real 5 lb,41,39,-2,-8.86
+9,SKU-0013,Frijol rojo Doña Lupe 1 lb,95,93,-2,-1.98
+9,SKU-0014,Frijol rojo Doña Lupe 2 lb,72,71,-1,-1.93
+9,SKU-0015,Frijol rojo Doña Lupe 5 lb,15,15,0,0.0
+9,SKU-0016,Azúcar blanca Dulce Valle 1 lb,446,444,-2,-0.9
+9,SKU-0017,Azúcar blanca Dulce Valle 2 lb,113,109,-4,-3.56
+9,SKU-0018,Azúcar blanca Dulce Valle 5 lb,90,90,0,0.0
+9,SKU-0019,Azúcar blanca Grano Dorado 1 lb,167,164,-3,-1.41
+9,SKU-0020,Azúcar blanca Grano Dorado 2 lb,131,131,0,0.0
+9,SKU-0021,Azúcar blanca Grano Dorado 5 lb,29,29,0,0.0
+9,SKU-0022,Harina de maíz Maíz Fino 2 lb,248,246,-2,-2.1
+9,SKU-0023,Harina de maíz Maíz Fino 5 lb,72,71,-1,-2.58
+9,SKU-0024,Harina de maíz Doña Lupe 2 lb,85,84,-1,-1.09
+9,SKU-0025,Harina de maíz Doña Lupe 5 lb,27,26,-1,-2.68
+9,SKU-0026,Harina de trigo Pan Real 1 lb,81,80,-1,-0.64
+9,SKU-0027,Harina de trigo Pan Real 2 lb,66,66,0,0.0
+9,SKU-0028,Sal yodada Mar Azul 1 lb,152,152,0,0.0
+9,SKU-0029,Espagueti Casa Nova 200 g,153,151,-2,-0.78
+9,SKU-0030,Espagueti Casa Nova 400 g,43,42,-1,-0.74
+9,SKU-0031,Espagueti Don Pasta 200 g,129,129,0,0.0
+9,SKU-0032,Espagueti Don Pasta 400 g,64,64,0,0.0
+9,SKU-0033,Codito Casa Nova 200 g,189,188,-1,-0.39
+9,SKU-0034,Codito Casa Nova 400 g,70,70,0,0.0
+9,SKU-0035,Codito Don Pasta 200 g,88,88,0,0.0
+9,SKU-0036,Codito Don Pasta 400 g,31,31,0,0.0
+9,SKU-0037,Avena Campo Real 400 g,126,126,0,0.0
+9,SKU-0038,Avena Campo Real 800 g,15,14,-1,-1.8
+9,SKU-0039,Avena Sol Naciente 400 g,56,56,0,0.0
+9,SKU-0040,Avena Sol Naciente 800 g,20,20,0,0.0
+9,SKU-0041,Cereal de hojuelas Sol Naciente 300 g,97,97,0,0.0
+9,SKU-0042,Cereal de hojuelas Sol Naciente 500 g,26,26,0,0.0
+9,SKU-0043,Cereal de hojuelas Crujitos 300 g,42,42,0,0.0
+9,SKU-0044,Cereal de hojuelas Crujitos 500 g,36,36,0,0.0
+9,SKU-0045,Lenteja Campo Real 1 lb,37,37,0,0.0
+9,SKU-0046,Garbanzo Campo Real 1 lb,28,28,0,0.0
+9,SKU-0047,Aceite vegetal Sol Naciente 500 ml,213,211,-2,-2.52
+9,SKU-0048,Aceite vegetal Sol Naciente 1 L,313,309,-4,-9.28
+9,SKU-0049,Aceite vegetal Sol Naciente 3 L,59,58,-1,-6.57
+9,SKU-0050,Aceite vegetal Casa Nova 500 ml,122,120,-2,-2.62
+9,SKU-0051,Aceite vegetal Casa Nova 1 L,157,155,-2,-4.82
+9,SKU-0052,Aceite vegetal Casa Nova 3 L,26,26,0,0.0
+9,SKU-0053,Aceite de oliva Bella Oliva 250 ml,73,73,0,0.0
+9,SKU-0054,Aceite de oliva Bella Oliva 500 ml,52,52,0,0.0
+9,SKU-0055,Atún en agua Mar Azul 142 g,281,279,-2,-1.98
+9,SKU-0056,Atún en agua Mar Azul pack 3,60,59,-1,-2.83
+9,SKU-0057,Atún en agua Pacífico Sur 142 g,148,147,-1,-1.03
+9,SKU-0058,Atún en agua Pacífico Sur pack 3,13,11,-2,-5.88
+9,SKU-0059,Sardina en tomate Mar Azul 155 g,44,44,0,0.0
+9,SKU-0060,Salsa de tomate Casa Nova 200 g,145,139,-6,-3.18
+9,SKU-0061,Salsa de tomate Casa Nova 400 g,122,121,-1,-0.96
+9,SKU-0062,Salsa de tomate Verde Valle 200 g,83,80,-3,-1.65
+9,SKU-0063,Salsa de tomate Verde Valle 400 g,26,25,-1,-1.0
+9,SKU-0064,Mayonesa Casa Nova 200 g,73,72,-1,-1.01
+9,SKU-0065,Mayonesa Casa Nova 400 g,81,80,-1,-1.82
+9,SKU-0066,Mayonesa Verde Valle 200 g,83,83,0,0.0
+9,SKU-0067,Mayonesa Verde Valle 400 g,17,17,0,0.0
+9,SKU-0068,Mostaza Casa Nova 200 g,52,52,0,0.0
+9,SKU-0069,Consomé de pollo Sazón Casero sobre 8 g,437,429,-8,-0.8
+9,SKU-0070,Consomé de pollo Sazón Casero caja 12,70,69,-1,-1.16
+9,SKU-0071,Frijol refrito en lata Doña Lupe 430 g,126,123,-3,-2.58
+9,SKU-0072,Maíz dulce en lata Verde Valle 425 g,44,44,0,0.0
+9,SKU-0073,Champiñón en lata Verde Valle 400 g,259,259,0,0.0
+9,SKU-0074,Alcaparras Bella Oliva 120 g,221,220,-1,-2.42
+9,SKU-0075,Salsa inglesa Casa Nova 150 ml,64,63,-1,-0.86
+9,SKU-0076,Salsa de soya Casa Nova 150 ml,32,29,-3,-2.58
+9,SKU-0077,Salsa picante Volcán Picante 150 ml,27,27,0,0.0
+9,SKU-0078,Aceitunas rellenas Bella Oliva 200 g,254,254,0,0.0
+9,SKU-0079,Pimientos en vinagre Bella Oliva 220 g,288,288,0,0.0
+9,SKU-0080,Pasta de tomate Casa Nova 100 g,104,98,-6,-2.1
+9,SKU-0081,Leche entera Fresquita 500 ml,116,76,-40,-20.0
+9,SKU-0082,Leche entera Fresquita 1 L,149,106,-43,-40.85
+9,SKU-0083,Leche entera Valle Verde 500 ml,7,1,-6,-3.12
+9,SKU-0084,Leche entera Valle Verde 1 L,48,29,-19,-18.81
+9,SKU-0085,Leche deslactosada Fresquita 1 L,22,12,-10,-11.0
+9,SKU-0086,Yogurt natural Fresquita 200 g,32,11,-21,-8.82
+9,SKU-0087,Yogurt natural Fresquita 1 L,40,30,-10,-15.5
+9,SKU-0088,Yogurt natural Valle Verde 200 g,19,16,-3,-1.32
+9,SKU-0089,Yogurt natural Valle Verde 1 L,21,12,-9,-14.49
+9,SKU-0090,Yogurt de fresa Fresquita 200 g,88,59,-29,-12.76
+9,SKU-0091,Yogurt de fresa Fresquita 1 L,40,30,-10,-16.0
+9,SKU-0092,Yogurt de fresa Valle Verde 200 g,57,42,-15,-6.9
+9,SKU-0093,Yogurt de fresa Valle Verde 1 L,12,7,-5,-8.3
+9,SKU-0094,Yogurt de durazno Fresquita 200 g,25,10,-15,-6.6
+9,SKU-0095,Yogurt de durazno Fresquita 1 L,24,22,-2,-3.2
+9,SKU-0096,Crema Fresquita 200 g,36,19,-17,-10.54
+9,SKU-0097,Crema Fresquita 400 g,21,12,-9,-10.35
+9,SKU-0098,Crema Valle Verde 200 g,24,17,-7,-4.48
+9,SKU-0099,Crema Valle Verde 400 g,4,0,-4,-4.8
+9,SKU-0100,Queso fresco Fresquita 1 lb,8,6,-2,-4.6
+9,SKU-0101,Queso duro Valle Verde 1 lb,23,15,-8,-20.8
+9,SKU-0102,Mantequilla Fresquita 115 g,18,8,-10,-8.5
+9,SKU-0103,Huevos Granja Sol docena,137,100,-37,-101.75
+9,SKU-0104,Huevos Granja Sol media docena,32,17,-15,-21.75
+9,SKU-0105,Huevos Granja Sol cartón 30,39,24,-15,-100.5
+9,SKU-0106,Leche en polvo Valle Verde 400 g,51,38,-13,-46.8
+9,SKU-0107,Leche en polvo Valle Verde 900 g,14,9,-5,-39.0
+9,SKU-0108,Leche UHT Fresquita 1 L caja,114,74,-40,-42.0
+9,SKU-0109,Agua purificada Brisa Tropical 600 ml,1397,1370,-27,-7.29
+9,SKU-0110,Agua purificada Brisa Tropical 1.5 L,451,444,-7,-3.71
+9,SKU-0111,Agua purificada Brisa Tropical galón,130,129,-1,-0.8
+9,SKU-0112,Gaseosa cola Volcán Cola lata 355 ml,588,581,-7,-3.43
+9,SKU-0113,Gaseosa cola Volcán Cola 600 ml,628,616,-12,-7.08
+9,SKU-0114,Gaseosa cola Volcán Cola 2 L,308,300,-8,-9.12
+9,SKU-0115,Gaseosa cola Volcán Cola 3 L,37,33,-4,-6.32
+9,SKU-0116,Gaseosa naranja Naranja Sol lata 355 ml,195,185,-10,-4.9
+9,SKU-0117,Gaseosa naranja Naranja Sol 600 ml,121,112,-9,-5.31
+9,SKU-0118,Gaseosa naranja Naranja Sol 2 L,167,163,-4,-4.56
+9,SKU-0119,Gaseosa lima Lima Fresca lata 355 ml,98,96,-2,-0.98
+9,SKU-0120,Gaseosa lima Lima Fresca 600 ml,109,106,-3,-1.77
+9,SKU-0121,Gaseosa lima Lima Fresca 2 L,65,62,-3,-3.42
+9,SKU-0122,Jugo Verde Valle 250 ml,141,132,-9,-3.51
+9,SKU-0123,Jugo Verde Valle 1 L,96,92,-4,-4.28
+9,SKU-0124,Jugo Sol Naciente 250 ml,165,162,-3,-1.23
+9,SKU-0125,Jugo Sol Naciente 1 L,45,42,-3,-3.33
+9,SKU-0126,Energizante Rayo 250 ml,184,182,-2,-1.68
+9,SKU-0127,Energizante Rayo 500 ml,108,107,-1,-1.17
+9,SKU-0128,Bebida hidratante Hidra 500 ml,90,85,-5,-3.15
+9,SKU-0129,Bebida hidratante Hidra 1 L,57,56,-1,-1.02
+9,SKU-0130,Cerveza en lata Cumbre Lager 355 ml,279,270,-9,-7.2
+9,SKU-0131,Cerveza en lata Cumbre Lager six pack,91,89,-2,-8.98
+9,SKU-0132,Cerveza en lata Volcán Negra 355 ml,189,180,-9,-7.47
+9,SKU-0133,Cerveza en lata Volcán Negra six pack,25,24,-1,-4.67
+9,SKU-0134,Cerveza retornable Cumbre Lager botella 355 ml,350,346,-4,-3.36
+9,SKU-0135,Cerveza retornable Cumbre Lager caja 24,34,33,-1,-18.87
+9,SKU-0136,Té frío Verde Valle 500 ml,51,48,-3,-1.68
+9,SKU-0137,Malta Cumbre Lager 355 ml,109,107,-2,-1.12
+9,SKU-0138,Refresco en polvo Frutal sobre,198,191,-7,-0.84
+9,SKU-0139,Papas fritas Crujitos 30 g,1138,1028,-110,-23.1
+9,SKU-0140,Papas fritas Crujitos 90 g,173,153,-20,-11.2
+9,SKU-0141,Papas fritas Crujitos 170 g,47,37,-10,-10.8
+9,SKU-0142,Papas fritas Tostiplus 30 g,139,88,-51,-11.22
+9,SKU-0143,Papas fritas Tostiplus 90 g,146,132,-14,-8.12
+9,SKU-0144,Papas fritas Tostiplus 170 g,26,20,-6,-6.72
+9,SKU-0145,Tortilla chips Crujitos 70 g,216,185,-31,-15.19
+9,SKU-0146,Tortilla chips Crujitos 200 g,13,6,-7,-9.1
+9,SKU-0147,Chicharrón de harina Tostiplus 40 g,176,136,-40,-8.8
+9,SKU-0148,Maní salado Casa Nova 35 g,297,284,-13,-2.86
+9,SKU-0149,Pepitoria Casa Nova 40 g,112,100,-12,-3.24
+9,SKU-0150,Chocolate en barra Dulcera Dorada 40 g,103,74,-29,-14.21
+9,SKU-0151,Chocolate en barra Dulcera Dorada 100 g,45,33,-12,-12.96
+9,SKU-0152,Chocolate en barra Choco Sur 40 g,170,154,-16,-8.16
+9,SKU-0153,Chocolate en barra Choco Sur 100 g,48,47,-1,-1.12
+9,SKU-0154,Caramelos duros Dulcera Dorada bolsa 100 g,74,60,-14,-8.26
+9,SKU-0155,Caramelos duros Dulcera Dorada unidad,675,555,-120,-3.6
+9,SKU-0156,Chicles Mentix paquete 5,713,666,-47,-8.93
+9,SKU-0157,Chicles Mentix caja 20,31,30,-1,-2.16
+9,SKU-0158,Gomitas Dulcera Dorada 80 g,322,284,-38,-16.34
+9,SKU-0159,Paleta de caramelo Dulcera Dorada unidad,771,690,-81,-10.53
+9,SKU-0160,Mentas Mentix tubo,179,160,-19,-4.18
+9,SKU-0161,Palomitas de microondas Crujitos 90 g,124,116,-8,-4.72
+9,SKU-0162,Turrón importado Casa Real barra 150 g,0,0,0,0.0
+9,SKU-0163,Pan de caja Pan Real blanco 600 g,111,93,-18,-24.3
+9,SKU-0164,Pan de caja Pan Real integral 600 g,27,17,-10,-16.5
+9,SKU-0165,Pan dulce empacado Pan Real bolsa 6,26,14,-12,-13.2
+9,SKU-0166,Tortillas empacadas Maíz Fino bolsa 20,73,53,-20,-19.0
+9,SKU-0167,Pan para hamburguesa Pan Real bolsa 8,40,30,-10,-11.0
+9,SKU-0168,Galletas de soda Casa Nova sleeve,376,349,-27,-12.15
+9,SKU-0169,Galletas de soda Casa Nova familiar,65,58,-7,-10.57
+9,SKU-0170,Galletas de soda Don Pasta sleeve,127,118,-9,-4.32
+9,SKU-0171,Galletas de soda Don Pasta familiar,38,36,-2,-3.16
+9,SKU-0172,Galletas rellenas Dulcera Dorada paquete 6,379,356,-23,-9.43
+9,SKU-0173,Galletas rellenas Dulcera Dorada familiar,100,88,-12,-24.6
+9,SKU-0174,Galletas rellenas Crujitos paquete 6,212,202,-10,-4.3
+9,SKU-0175,Galletas rellenas Crujitos familiar,26,26,0,0.0
+9,SKU-0176,Bizcocho Pan Real bolsa,29,27,-2,-1.9
+9,SKU-0177,Café molido Altura 200 g,178,177,-1,-2.2
+9,SKU-0178,Café molido Altura 400 g,71,70,-1,-4.1
+9,SKU-0179,Café molido Café Volcán 200 g,34,34,0,0.0
+9,SKU-0180,Café molido Café Volcán 400 g,38,38,0,0.0
+9,SKU-0181,Café instantáneo Altura 50 g,66,66,0,0.0
+9,SKU-0182,Café instantáneo Altura 100 g,55,54,-1,-3.4
+9,SKU-0183,Chocolate de mesa Dulcera Dorada 200 g,47,47,0,0.0
+9,SKU-0184,Mermelada Verde Valle 250 g,54,53,-1,-1.25
+9,SKU-0185,Miel de abeja Apiario Real 250 ml,10,8,-2,-4.4
+9,SKU-0186,Té en cajita Apiario Real caja 20,35,35,0,0.0
+9,SKU-0187,Leche condensada Valle Verde lata 397 g,49,48,-1,-1.2
+9,SKU-0188,Mantequilla de maní Casa Nova 340 g,11,10,-1,-2.0
+9,SKU-0189,Detergente en polvo Blanca 500 g,188,172,-16,-15.84
+9,SKU-0190,Detergente en polvo Blanca 1 kg,177,174,-3,-5.46
+9,SKU-0191,Detergente en polvo Blanca 2 kg,55,54,-1,-3.43
+9,SKU-0192,Detergente en polvo Espuma Nova 500 g,97,94,-3,-3.09
+9,SKU-0193,Detergente en polvo Espuma Nova 1 kg,56,52,-4,-7.56
+9,SKU-0194,Detergente en polvo Espuma Nova 2 kg,48,48,0,0.0
+9,SKU-0195,Jabón de lavar Blanca barra 200 g,143,139,-4,-1.6
+9,SKU-0196,Cloro Blanca 1 L,178,172,-6,-3.84
+9,SKU-0197,Cloro Blanca 2 L,35,34,-1,-1.14
+9,SKU-0198,Desinfectante Aroma Fresco 1 L,67,66,-1,-1.09
+9,SKU-0199,Desinfectante Aroma Fresco 2 L,62,58,-4,-7.48
+9,SKU-0200,Desinfectante Blanca 1 L,41,40,-1,-1.13
+9,SKU-0201,Desinfectante Blanca 2 L,49,49,0,0.0
+9,SKU-0202,Suavizante Espuma Nova 1 L,86,82,-4,-5.4
+9,SKU-0203,Suavizante Espuma Nova 2 L,46,45,-1,-2.39
+9,SKU-0204,Lavaplatos Blanca 400 g,86,78,-8,-6.48
+9,SKU-0205,Lavaplatos Blanca 750 g,61,60,-1,-1.4
+9,SKU-0206,Lavaplatos Espuma Nova 400 g,117,114,-3,-2.52
+9,SKU-0207,Lavaplatos Espuma Nova 750 g,47,45,-2,-2.92
+9,SKU-0208,Papel higiénico Suave Plus 4 rollos,281,270,-11,-13.2
+9,SKU-0209,Papel higiénico Suave Plus 12 rollos,184,179,-5,-17.15
+9,SKU-0210,Papel higiénico Hogar 4 rollos,200,197,-3,-3.75
+9,SKU-0211,Papel higiénico Hogar 12 rollos,87,86,-1,-3.57
+9,SKU-0212,Servilletas Suave Plus paquete 100,124,119,-5,-2.6
+9,SKU-0213,Bolsas para basura Hogar paquete 10,132,130,-2,-1.66
+9,SKU-0214,Esponja Hogar 2 unidades,59,54,-5,-2.85
+9,SKU-0215,Insecticida Mata Ya aerosol 300 ml,26,26,0,0.0
+9,SKU-0216,Escoba y trapeador Hogar escoba,14,14,0,0.0
+9,SKU-0217,Escoba y trapeador Hogar trapeador,6,4,-2,-5.4
+9,SKU-0218,Ambientador Aroma Fresco aerosol 400 ml,18,18,0,0.0
+9,SKU-0219,Detergente líquido Espuma Nova 1 L,40,39,-1,-2.7
+9,SKU-0220,Shampoo Fresca 400 ml,64,61,-3,-5.31
+9,SKU-0221,Shampoo Fresca 750 ml,65,58,-7,-21.84
+9,SKU-0222,Shampoo Natural Bell 400 ml,47,46,-1,-1.84
+9,SKU-0223,Shampoo Natural Bell 750 ml,35,32,-3,-9.72
+9,SKU-0224,Acondicionador Fresca 400 ml,61,58,-3,-5.61
+9,SKU-0225,Acondicionador Natural Bell 400 ml,22,22,0,0.0
+9,SKU-0226,Jabón de baño Fresca barra,352,340,-12,-4.8
+9,SKU-0227,Jabón de baño Fresca pack 3,94,87,-7,-7.28
+9,SKU-0228,Jabón de baño Natural Bell barra,81,76,-5,-2.1
+9,SKU-0229,Jabón de baño Natural Bell pack 3,32,31,-1,-1.08
+9,SKU-0230,Pasta dental Sonrisa 75 ml,128,116,-12,-10.2
+9,SKU-0231,Pasta dental Sonrisa 150 ml,62,61,-1,-1.51
+9,SKU-0232,Pasta dental Fresca 75 ml,87,86,-1,-0.88
+9,SKU-0233,Pasta dental Fresca 150 ml,34,30,-4,-6.28
+9,SKU-0234,Cepillo dental Sonrisa unidad,50,48,-2,-1.24
+9,SKU-0235,Desodorante Fresca roll-on,82,77,-5,-7.3
+9,SKU-0236,Desodorante Fresca aerosol,72,70,-2,-4.16
+9,SKU-0237,Desodorante Natural Bell roll-on,69,65,-4,-6.08
+9,SKU-0238,Desodorante Natural Bell aerosol,42,41,-1,-2.16
+9,SKU-0239,Toallas sanitarias Lunita paquete 10,173,168,-5,-4.95
+9,SKU-0240,Toallas sanitarias Lunita paquete 20,89,85,-4,-7.08
+9,SKU-0241,Rastrillos Sonrisa pack 2,89,86,-3,-2.49
+9,SKU-0242,Crema corporal Natural Bell 200 ml,18,17,-1,-2.29
+9,SKU-0243,Loción premium Maison Bleu 100 ml,36,34,-2,-15.6
+9,SKU-0244,Perfume de bolsillo Maison Bleu 30 ml,80,79,-1,-4.37
+9,SKU-0245,Pañales Bebé Feliz talla P x20,29,29,0,0.0
+9,SKU-0246,Pañales Bebé Feliz talla M x20,66,66,0,0.0
+9,SKU-0247,Pañales Bebé Feliz talla G x20,49,49,0,0.0
+9,SKU-0248,Pañales Bebé Feliz talla XG x20,14,13,-1,-6.0
+9,SKU-0249,Pañales Mimitos talla P x20,34,34,0,0.0
+9,SKU-0250,Pañales Mimitos talla M x20,42,42,0,0.0
+9,SKU-0251,Pañales Mimitos talla G x20,30,30,0,0.0
+9,SKU-0252,Pañales Mimitos talla XG x20,22,21,-1,-6.24
+9,SKU-0253,Toallitas húmedas Bebé Feliz paquete 50,75,73,-2,-3.2
+9,SKU-0254,Fórmula infantil NutriBebé 400 g,25,25,0,0.0
+9,SKU-0255,Fórmula infantil NutriBebé 900 g,10,7,-3,-61.5
+9,SKU-0256,Compota Bebé Feliz 113 g,42,40,-2,-1.4
+9,SKU-0257,Cereal infantil NutriBebé 227 g,14,14,0,0.0
+9,SKU-0258,Shampoo de bebé Bebé Feliz 250 ml,23,23,0,0.0
+9,SKU-0259,Pilas AA Voltix par,121,119,-2,-1.5
+9,SKU-0260,Pilas AAA Voltix par,25,24,-1,-0.75
+9,SKU-0261,Velas Hogar paquete 6,50,50,0,0.0
+9,SKU-0262,Encendedor Flama unidad,58,58,0,0.0
+9,SKU-0263,Fósforos Flama caja,224,222,-2,-0.24
+9,SKU-0264,Cuaderno Escolar 100 hojas,24,23,-1,-0.95
+9,SKU-0265,Lapicero Escolar unidad,192,191,-1,-0.12
+9,SKU-0266,Bolsas plásticas Hogar paquete 50,82,82,0,0.0
+9,SKU-0267,Carbón Hogar bolsa 5 lb,16,15,-1,-1.7
+9,SKU-0268,Foco LED Voltix 9 W,9,8,-1,-1.35
+9,SKU-0269,Extensión eléctrica Voltix 3 m,136,136,0,0.0
+9,SKU-0270,Mascarilla desechable Hogar caja 50,177,177,0,0.0
+12,SKU-0001,Arroz Campo Real 1 lb,114,113,-1,-0.52
+12,SKU-0002,Arroz Campo Real 2 lb,86,85,-1,-1.01
+12,SKU-0003,Arroz Campo Real 5 lb,57,57,0,0.0
+12,SKU-0004,Arroz Grano Dorado 1 lb,58,56,-2,-1.08
+12,SKU-0005,Arroz Grano Dorado 2 lb,105,105,0,0.0
+12,SKU-0006,Arroz Grano Dorado 5 lb,26,26,0,0.0
+12,SKU-0007,Arroz Doña Lupe 1 lb,109,107,-2,-0.98
+12,SKU-0008,Arroz Doña Lupe 2 lb,73,73,0,0.0
+12,SKU-0009,Arroz Doña Lupe 5 lb,2,2,0,0.0
+12,SKU-0010,Frijol rojo Campo Real 1 lb,159,158,-1,-0.95
+12,SKU-0011,Frijol rojo Campo Real 2 lb,136,136,0,0.0
+12,SKU-0012,Frijol rojo Campo Real 5 lb,52,52,0,0.0
+12,SKU-0013,Frijol rojo Doña Lupe 1 lb,41,39,-2,-1.98
+12,SKU-0014,Frijol rojo Doña Lupe 2 lb,32,32,0,0.0
+12,SKU-0015,Frijol rojo Doña Lupe 5 lb,20,20,0,0.0
+12,SKU-0016,Azúcar blanca Dulce Valle 1 lb,274,272,-2,-0.9
+12,SKU-0017,Azúcar blanca Dulce Valle 2 lb,56,54,-2,-1.78
+12,SKU-0018,Azúcar blanca Dulce Valle 5 lb,65,65,0,0.0
+12,SKU-0019,Azúcar blanca Grano Dorado 1 lb,28,25,-3,-1.41
+12,SKU-0020,Azúcar blanca Grano Dorado 2 lb,22,21,-1,-0.92
+12,SKU-0021,Azúcar blanca Grano Dorado 5 lb,11,11,0,0.0
+12,SKU-0022,Harina de maíz Maíz Fino 2 lb,39,38,-1,-1.05
+12,SKU-0023,Harina de maíz Maíz Fino 5 lb,61,60,-1,-2.58
+12,SKU-0024,Harina de maíz Doña Lupe 2 lb,97,96,-1,-1.09
+12,SKU-0025,Harina de maíz Doña Lupe 5 lb,2,2,0,0.0
+12,SKU-0026,Harina de trigo Pan Real 1 lb,69,69,0,0.0
+12,SKU-0027,Harina de trigo Pan Real 2 lb,20,20,0,0.0
+12,SKU-0028,Sal yodada Mar Azul 1 lb,118,117,-1,-0.28
+12,SKU-0029,Espagueti Casa Nova 200 g,28,28,0,0.0
+12,SKU-0030,Espagueti Casa Nova 400 g,23,22,-1,-0.74
+12,SKU-0031,Espagueti Don Pasta 200 g,108,107,-1,-0.41
+12,SKU-0032,Espagueti Don Pasta 400 g,22,22,0,0.0
+12,SKU-0033,Codito Casa Nova 200 g,11,9,-2,-0.78
+12,SKU-0034,Codito Casa Nova 400 g,75,74,-1,-0.74
+12,SKU-0035,Codito Don Pasta 200 g,38,37,-1,-0.41
+12,SKU-0036,Codito Don Pasta 400 g,40,40,0,0.0
+12,SKU-0037,Avena Campo Real 400 g,55,55,0,0.0
+12,SKU-0038,Avena Campo Real 800 g,40,40,0,0.0
+12,SKU-0039,Avena Sol Naciente 400 g,51,51,0,0.0
+12,SKU-0040,Avena Sol Naciente 800 g,17,17,0,0.0
+12,SKU-0041,Cereal de hojuelas Sol Naciente 300 g,19,19,0,0.0
+12,SKU-0042,Cereal de hojuelas Sol Naciente 500 g,53,53,0,0.0
+12,SKU-0043,Cereal de hojuelas Crujitos 300 g,35,35,0,0.0
+12,SKU-0044,Cereal de hojuelas Crujitos 500 g,4,4,0,0.0
+12,SKU-0045,Lenteja Campo Real 1 lb,36,36,0,0.0
+12,SKU-0046,Garbanzo Campo Real 1 lb,21,20,-1,-1.13
+12,SKU-0047,Aceite vegetal Sol Naciente 500 ml,137,135,-2,-2.52
+12,SKU-0048,Aceite vegetal Sol Naciente 1 L,153,149,-4,-9.28
+12,SKU-0049,Aceite vegetal Sol Naciente 3 L,52,52,0,0.0
+12,SKU-0050,Aceite vegetal Casa Nova 500 ml,60,60,0,0.0
+12,SKU-0051,Aceite vegetal Casa Nova 1 L,140,138,-2,-4.82
+12,SKU-0052,Aceite vegetal Casa Nova 3 L,23,23,0,0.0
+12,SKU-0053,Aceite de oliva Bella Oliva 250 ml,67,67,0,0.0
+12,SKU-0054,Aceite de oliva Bella Oliva 500 ml,52,52,0,0.0
+12,SKU-0055,Atún en agua Mar Azul 142 g,143,141,-2,-1.98
+12,SKU-0056,Atún en agua Mar Azul pack 3,13,13,0,0.0
+12,SKU-0057,Atún en agua Pacífico Sur 142 g,72,71,-1,-1.03
+12,SKU-0058,Atún en agua Pacífico Sur pack 3,19,18,-1,-2.94
+12,SKU-0059,Sardina en tomate Mar Azul 155 g,105,102,-3,-2.37
+12,SKU-0060,Salsa de tomate Casa Nova 200 g,206,204,-2,-1.06
+12,SKU-0061,Salsa de tomate Casa Nova 400 g,103,101,-2,-1.92
+12,SKU-0062,Salsa de tomate Verde Valle 200 g,47,45,-2,-1.1
+12,SKU-0063,Salsa de tomate Verde Valle 400 g,37,37,0,0.0
+12,SKU-0064,Mayonesa Casa Nova 200 g,147,145,-2,-2.02
+12,SKU-0065,Mayonesa Casa Nova 400 g,76,76,0,0.0
+12,SKU-0066,Mayonesa Verde Valle 200 g,36,34,-2,-2.1
+12,SKU-0067,Mayonesa Verde Valle 400 g,31,30,-1,-1.89
+12,SKU-0068,Mostaza Casa Nova 200 g,29,28,-1,-0.73
+12,SKU-0069,Consomé de pollo Sazón Casero sobre 8 g,343,328,-15,-1.5
+12,SKU-0070,Consomé de pollo Sazón Casero caja 12,34,32,-2,-2.32
+12,SKU-0071,Frijol refrito en lata Doña Lupe 430 g,110,109,-1,-0.86
+12,SKU-0072,Maíz dulce en lata Verde Valle 425 g,33,32,-1,-0.89
+12,SKU-0073,Champiñón en lata Verde Valle 400 g,244,244,0,0.0
+12,SKU-0074,Alcaparras Bella Oliva 120 g,216,216,0,0.0
+12,SKU-0075,Salsa inglesa Casa Nova 150 ml,64,63,-1,-0.86
+12,SKU-0076,Salsa de soya Casa Nova 150 ml,17,16,-1,-0.86
+12,SKU-0077,Salsa picante Volcán Picante 150 ml,75,74,-1,-0.71
+12,SKU-0078,Aceitunas rellenas Bella Oliva 200 g,242,242,0,0.0
+12,SKU-0079,Pimientos en vinagre Bella Oliva 220 g,279,279,0,0.0
+12,SKU-0080,Pasta de tomate Casa Nova 100 g,62,60,-2,-0.7
+12,SKU-0081,Leche entera Fresquita 500 ml,83,45,-38,-19.0
+12,SKU-0082,Leche entera Fresquita 1 L,158,124,-34,-32.3
+12,SKU-0083,Leche entera Valle Verde 500 ml,17,0,-17,-8.84
+12,SKU-0084,Leche entera Valle Verde 1 L,71,45,-26,-25.74
+12,SKU-0085,Leche deslactosada Fresquita 1 L,39,28,-11,-12.1
+12,SKU-0086,Yogurt natural Fresquita 200 g,20,0,-20,-8.4
+12,SKU-0087,Yogurt natural Fresquita 1 L,27,16,-11,-17.05
+12,SKU-0088,Yogurt natural Valle Verde 200 g,43,34,-9,-3.96
+12,SKU-0089,Yogurt natural Valle Verde 1 L,12,4,-8,-12.88
+12,SKU-0090,Yogurt de fresa Fresquita 200 g,61,34,-27,-11.88
+12,SKU-0091,Yogurt de fresa Fresquita 1 L,27,12,-15,-24.0
+12,SKU-0092,Yogurt de fresa Valle Verde 200 g,18,6,-12,-5.52
+12,SKU-0093,Yogurt de fresa Valle Verde 1 L,20,19,-1,-1.66
+12,SKU-0094,Yogurt de durazno Fresquita 200 g,18,2,-16,-7.04
+12,SKU-0095,Yogurt de durazno Fresquita 1 L,6,0,-6,-9.6
+12,SKU-0096,Crema Fresquita 200 g,18,10,-8,-4.96
+12,SKU-0097,Crema Fresquita 400 g,29,22,-7,-8.05
+12,SKU-0098,Crema Valle Verde 200 g,11,0,-11,-7.04
+12,SKU-0099,Crema Valle Verde 400 g,10,6,-4,-4.8
+12,SKU-0100,Queso fresco Fresquita 1 lb,20,0,-20,-46.0
+12,SKU-0101,Queso duro Valle Verde 1 lb,10,7,-3,-7.8
+12,SKU-0102,Mantequilla Fresquita 115 g,9,0,-9,-7.65
+12,SKU-0103,Huevos Granja Sol docena,67,29,-38,-104.5
+12,SKU-0104,Huevos Granja Sol media docena,38,18,-20,-29.0
+12,SKU-0105,Huevos Granja Sol cartón 30,33,20,-13,-87.1
+12,SKU-0106,Leche en polvo Valle Verde 400 g,43,33,-10,-36.0
+12,SKU-0107,Leche en polvo Valle Verde 900 g,19,14,-5,-39.0
+12,SKU-0108,Leche UHT Fresquita 1 L caja,182,141,-41,-43.05
+12,SKU-0109,Agua purificada Brisa Tropical 600 ml,1548,1534,-14,-3.78
+12,SKU-0110,Agua purificada Brisa Tropical 1.5 L,587,580,-7,-3.71
+12,SKU-0111,Agua purificada Brisa Tropical galón,120,120,0,0.0
+12,SKU-0112,Gaseosa cola Volcán Cola lata 355 ml,349,341,-8,-3.92
+12,SKU-0113,Gaseosa cola Volcán Cola 600 ml,244,237,-7,-4.13
+12,SKU-0114,Gaseosa cola Volcán Cola 2 L,201,197,-4,-4.56
+12,SKU-0115,Gaseosa cola Volcán Cola 3 L,116,115,-1,-1.58
+12,SKU-0116,Gaseosa naranja Naranja Sol lata 355 ml,273,272,-1,-0.49
+12,SKU-0117,Gaseosa naranja Naranja Sol 600 ml,139,127,-12,-7.08
+12,SKU-0118,Gaseosa naranja Naranja Sol 2 L,105,102,-3,-3.42
+12,SKU-0119,Gaseosa lima Lima Fresca lata 355 ml,117,116,-1,-0.49
+12,SKU-0120,Gaseosa lima Lima Fresca 600 ml,97,95,-2,-1.18
+12,SKU-0121,Gaseosa lima Lima Fresca 2 L,64,60,-4,-4.56
+12,SKU-0122,Jugo Verde Valle 250 ml,251,238,-13,-5.07
+12,SKU-0123,Jugo Verde Valle 1 L,93,92,-1,-1.07
+12,SKU-0124,Jugo Sol Naciente 250 ml,215,207,-8,-3.28
+12,SKU-0125,Jugo Sol Naciente 1 L,89,87,-2,-2.22
+12,SKU-0126,Energizante Rayo 250 ml,114,106,-8,-6.72
+12,SKU-0127,Energizante Rayo 500 ml,116,114,-2,-2.34
+12,SKU-0128,Bebida hidratante Hidra 500 ml,107,105,-2,-1.26
+12,SKU-0129,Bebida hidratante Hidra 1 L,28,26,-2,-2.04
+12,SKU-0130,Cerveza en lata Cumbre Lager 355 ml,468,461,-7,-5.6
+12,SKU-0131,Cerveza en lata Cumbre Lager six pack,91,90,-1,-4.49
+12,SKU-0132,Cerveza en lata Volcán Negra 355 ml,287,277,-10,-8.3
+12,SKU-0133,Cerveza en lata Volcán Negra six pack,49,49,0,0.0
+12,SKU-0134,Cerveza retornable Cumbre Lager botella 355 ml,302,297,-5,-4.2
+12,SKU-0135,Cerveza retornable Cumbre Lager caja 24,19,19,0,0.0
+12,SKU-0136,Té frío Verde Valle 500 ml,79,75,-4,-2.24
+12,SKU-0137,Malta Cumbre Lager 355 ml,74,69,-5,-2.8
+12,SKU-0138,Refresco en polvo Frutal sobre,114,107,-7,-0.84
+12,SKU-0139,Papas fritas Crujitos 30 g,398,299,-99,-20.79
+12,SKU-0140,Papas fritas Crujitos 90 g,302,287,-15,-8.4
+12,SKU-0141,Papas fritas Crujitos 170 g,105,91,-14,-15.12
+12,SKU-0142,Papas fritas Tostiplus 30 g,297,242,-55,-12.1
+12,SKU-0143,Papas fritas Tostiplus 90 g,4,0,-4,-2.32
+12,SKU-0144,Papas fritas Tostiplus 170 g,19,11,-8,-8.96
+12,SKU-0145,Tortilla chips Crujitos 70 g,18,0,-18,-8.82
+12,SKU-0146,Tortilla chips Crujitos 200 g,56,50,-6,-7.8
+12,SKU-0147,Chicharrón de harina Tostiplus 40 g,346,290,-56,-12.32
+12,SKU-0148,Maní salado Casa Nova 35 g,117,97,-20,-4.4
+12,SKU-0149,Pepitoria Casa Nova 40 g,150,137,-13,-3.51
+12,SKU-0150,Chocolate en barra Dulcera Dorada 40 g,295,254,-41,-20.09
+12,SKU-0151,Chocolate en barra Dulcera Dorada 100 g,4,0,-4,-4.32
+12,SKU-0152,Chocolate en barra Choco Sur 40 g,58,50,-8,-4.08
+12,SKU-0153,Chocolate en barra Choco Sur 100 g,31,30,-1,-1.12
+12,SKU-0154,Caramelos duros Dulcera Dorada bolsa 100 g,147,137,-10,-5.9
+12,SKU-0155,Caramelos duros Dulcera Dorada unidad,1147,1032,-115,-3.45
+12,SKU-0156,Chicles Mentix paquete 5,317,284,-33,-6.27
+12,SKU-0157,Chicles Mentix caja 20,10,8,-2,-4.32
+12,SKU-0158,Gomitas Dulcera Dorada 80 g,284,242,-42,-18.06
+12,SKU-0159,Paleta de caramelo Dulcera Dorada unidad,493,421,-72,-9.36
+12,SKU-0160,Mentas Mentix tubo,333,310,-23,-5.06
+12,SKU-0161,Palomitas de microondas Crujitos 90 g,55,51,-4,-2.36
+12,SKU-0162,Turrón importado Casa Real barra 150 g,0,0,0,0.0
+12,SKU-0163,Pan de caja Pan Real blanco 600 g,105,84,-21,-28.35
+12,SKU-0164,Pan de caja Pan Real integral 600 g,25,20,-5,-8.25
+12,SKU-0165,Pan dulce empacado Pan Real bolsa 6,40,31,-9,-9.9
+12,SKU-0166,Tortillas empacadas Maíz Fino bolsa 20,76,57,-19,-18.05
+12,SKU-0167,Pan para hamburguesa Pan Real bolsa 8,9,0,-9,-9.9
+12,SKU-0168,Galletas de soda Casa Nova sleeve,320,295,-25,-11.25
+12,SKU-0169,Galletas de soda Casa Nova familiar,58,52,-6,-9.06
+12,SKU-0170,Galletas de soda Don Pasta sleeve,76,63,-13,-6.24
+12,SKU-0171,Galletas de soda Don Pasta familiar,34,32,-2,-3.16
+12,SKU-0172,Galletas rellenas Dulcera Dorada paquete 6,352,334,-18,-7.38
+12,SKU-0173,Galletas rellenas Dulcera Dorada familiar,99,93,-6,-12.3
+12,SKU-0174,Galletas rellenas Crujitos paquete 6,127,117,-10,-4.3
+12,SKU-0175,Galletas rellenas Crujitos familiar,41,40,-1,-2.14
+12,SKU-0176,Bizcocho Pan Real bolsa,16,12,-4,-3.8
+12,SKU-0177,Café molido Altura 200 g,150,148,-2,-4.4
+12,SKU-0178,Café molido Altura 400 g,65,65,0,0.0
+12,SKU-0179,Café molido Café Volcán 200 g,43,43,0,0.0
+12,SKU-0180,Café molido Café Volcán 400 g,37,37,0,0.0
+12,SKU-0181,Café instantáneo Altura 50 g,83,82,-1,-1.9
+12,SKU-0182,Café instantáneo Altura 100 g,21,19,-2,-6.8
+12,SKU-0183,Chocolate de mesa Dulcera Dorada 200 g,68,68,0,0.0
+12,SKU-0184,Mermelada Verde Valle 250 g,49,49,0,0.0
+12,SKU-0185,Miel de abeja Apiario Real 250 ml,19,19,0,0.0
+12,SKU-0186,Té en cajita Apiario Real caja 20,32,32,0,0.0
+12,SKU-0187,Leche condensada Valle Verde lata 397 g,27,26,-1,-1.2
+12,SKU-0188,Mantequilla de maní Casa Nova 340 g,18,18,0,0.0
+12,SKU-0189,Detergente en polvo Blanca 500 g,238,229,-9,-8.91
+12,SKU-0190,Detergente en polvo Blanca 1 kg,86,78,-8,-14.56
+12,SKU-0191,Detergente en polvo Blanca 2 kg,55,53,-2,-6.86
+12,SKU-0192,Detergente en polvo Espuma Nova 500 g,120,118,-2,-2.06
+12,SKU-0193,Detergente en polvo Espuma Nova 1 kg,52,51,-1,-1.89
+12,SKU-0194,Detergente en polvo Espuma Nova 2 kg,24,23,-1,-3.57
+12,SKU-0195,Jabón de lavar Blanca barra 200 g,319,307,-12,-4.8
+12,SKU-0196,Cloro Blanca 1 L,137,133,-4,-2.56
+12,SKU-0197,Cloro Blanca 2 L,129,127,-2,-2.28
+12,SKU-0198,Desinfectante Aroma Fresco 1 L,115,112,-3,-3.27
+12,SKU-0199,Desinfectante Aroma Fresco 2 L,45,44,-1,-1.87
+12,SKU-0200,Desinfectante Blanca 1 L,39,33,-6,-6.78
+12,SKU-0201,Desinfectante Blanca 2 L,30,28,-2,-3.88
+12,SKU-0202,Suavizante Espuma Nova 1 L,43,41,-2,-2.7
+12,SKU-0203,Suavizante Espuma Nova 2 L,22,22,0,0.0
+12,SKU-0204,Lavaplatos Blanca 400 g,204,197,-7,-5.67
+12,SKU-0205,Lavaplatos Blanca 750 g,89,88,-1,-1.4
+12,SKU-0206,Lavaplatos Espuma Nova 400 g,99,98,-1,-0.84
+12,SKU-0207,Lavaplatos Espuma Nova 750 g,25,24,-1,-1.46
+12,SKU-0208,Papel higiénico Suave Plus 4 rollos,380,366,-14,-16.8
+12,SKU-0209,Papel higiénico Suave Plus 12 rollos,170,163,-7,-24.01
+12,SKU-0210,Papel higiénico Hogar 4 rollos,169,162,-7,-8.75
+12,SKU-0211,Papel higiénico Hogar 12 rollos,78,76,-2,-7.14
+12,SKU-0212,Servilletas Suave Plus paquete 100,76,73,-3,-1.56
+12,SKU-0213,Bolsas para basura Hogar paquete 10,3,0,-3,-2.49
+12,SKU-0214,Esponja Hogar 2 unidades,117,112,-5,-2.85
+12,SKU-0215,Insecticida Mata Ya aerosol 300 ml,25,24,-1,-2.39
+12,SKU-0216,Escoba y trapeador Hogar escoba,17,17,0,0.0
+12,SKU-0217,Escoba y trapeador Hogar trapeador,9,9,0,0.0
+12,SKU-0218,Ambientador Aroma Fresco aerosol 400 ml,21,21,0,0.0
+12,SKU-0219,Detergente líquido Espuma Nova 1 L,38,38,0,0.0
+12,SKU-0220,Shampoo Fresca 400 ml,118,109,-9,-15.93
+12,SKU-0221,Shampoo Fresca 750 ml,34,32,-2,-6.24
+12,SKU-0222,Shampoo Natural Bell 400 ml,61,61,0,0.0
+12,SKU-0223,Shampoo Natural Bell 750 ml,13,12,-1,-3.24
+12,SKU-0224,Acondicionador Fresca 400 ml,24,22,-2,-3.74
+12,SKU-0225,Acondicionador Natural Bell 400 ml,16,14,-2,-3.88
+12,SKU-0226,Jabón de baño Fresca barra,159,151,-8,-3.2
+12,SKU-0227,Jabón de baño Fresca pack 3,117,112,-5,-5.2
+12,SKU-0228,Jabón de baño Natural Bell barra,100,91,-9,-3.78
+12,SKU-0229,Jabón de baño Natural Bell pack 3,71,68,-3,-3.24
+12,SKU-0230,Pasta dental Sonrisa 75 ml,92,81,-11,-9.35
+12,SKU-0231,Pasta dental Sonrisa 150 ml,71,71,0,0.0
+12,SKU-0232,Pasta dental Fresca 75 ml,57,49,-8,-7.04
+12,SKU-0233,Pasta dental Fresca 150 ml,41,41,0,0.0
+12,SKU-0234,Cepillo dental Sonrisa unidad,73,69,-4,-2.48
+12,SKU-0235,Desodorante Fresca roll-on,66,64,-2,-2.92
+12,SKU-0236,Desodorante Fresca aerosol,78,77,-1,-2.08
+12,SKU-0237,Desodorante Natural Bell roll-on,56,53,-3,-4.56
+12,SKU-0238,Desodorante Natural Bell aerosol,50,49,-1,-2.16
+12,SKU-0239,Toallas sanitarias Lunita paquete 10,161,159,-2,-1.98
+12,SKU-0240,Toallas sanitarias Lunita paquete 20,48,46,-2,-3.54
+12,SKU-0241,Rastrillos Sonrisa pack 2,80,78,-2,-1.66
+12,SKU-0242,Crema corporal Natural Bell 200 ml,28,27,-1,-2.29
+12,SKU-0243,Loción premium Maison Bleu 100 ml,28,27,-1,-7.8
+12,SKU-0244,Perfume de bolsillo Maison Bleu 30 ml,70,70,0,0.0
+12,SKU-0245,Pañales Bebé Feliz talla P x20,74,73,-1,-4.8
+12,SKU-0246,Pañales Bebé Feliz talla M x20,37,37,0,0.0
+12,SKU-0247,Pañales Bebé Feliz talla G x20,55,55,0,0.0
+12,SKU-0248,Pañales Bebé Feliz talla XG x20,41,39,-2,-12.0
+12,SKU-0249,Pañales Mimitos talla P x20,8,7,-1,-4.99
+12,SKU-0250,Pañales Mimitos talla M x20,43,41,-2,-10.82
+12,SKU-0251,Pañales Mimitos talla G x20,22,21,-1,-5.82
+12,SKU-0252,Pañales Mimitos talla XG x20,5,4,-1,-6.24
+12,SKU-0253,Toallitas húmedas Bebé Feliz paquete 50,64,63,-1,-1.6
+12,SKU-0254,Fórmula infantil NutriBebé 400 g,10,10,0,0.0
+12,SKU-0255,Fórmula infantil NutriBebé 900 g,10,10,0,0.0
+12,SKU-0256,Compota Bebé Feliz 113 g,45,45,0,0.0
+12,SKU-0257,Cereal infantil NutriBebé 227 g,21,20,-1,-2.6
+12,SKU-0258,Shampoo de bebé Bebé Feliz 250 ml,25,24,-1,-1.8
+12,SKU-0259,Pilas AA Voltix par,45,45,0,0.0
+12,SKU-0260,Pilas AAA Voltix par,37,37,0,0.0
+12,SKU-0261,Velas Hogar paquete 6,30,30,0,0.0
+12,SKU-0262,Encendedor Flama unidad,95,94,-1,-0.3
+12,SKU-0263,Fósforos Flama caja,214,212,-2,-0.24
+12,SKU-0264,Cuaderno Escolar 100 hojas,24,24,0,0.0
+12,SKU-0265,Lapicero Escolar unidad,159,159,0,0.0
+12,SKU-0266,Bolsas plásticas Hogar paquete 50,72,72,0,0.0
+12,SKU-0267,Carbón Hogar bolsa 5 lb,19,19,0,0.0
+12,SKU-0268,Foco LED Voltix 9 W,21,21,0,0.0
+12,SKU-0269,Extensión eléctrica Voltix 3 m,127,127,0,0.0
+12,SKU-0270,Mascarilla desechable Hogar caja 50,167,165,-2,-5.0
