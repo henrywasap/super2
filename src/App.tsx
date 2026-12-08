@@ -26,12 +26,14 @@ import { InventarioFefo, MermaRegistro } from './components/InventarioFefo';
 import { CajaTarjetas } from './components/CajaTarjetas';
 import { ComprasCxCPlanilla } from './components/ComprasCxCPlanilla';
 import { CargaDatosModelo } from './components/CargaDatosModelo';
+import { LoginScreen, RolAcceso, UsuarioSesion } from './components/LoginScreen';
 import {
   BarChart3,
   Boxes,
   CreditCard,
   Database,
   FileCheck2,
+  LogOut,
   MapPin,
   ShoppingCart,
   Store
@@ -46,11 +48,18 @@ type VistaId =
   | 'compras'
   | 'datos';
 
-type RolPerfil = 'Admin (Don Rigoberto / Gerencia)' | 'Ventas y Caja' | 'Bodega';
+const SESSION_KEY = 'ceiba_sesion_usuario';
 
 export function App() {
+  const [sesion, setSesion] = useState<UsuarioSesion | null>(() => {
+    try {
+      const raw = sessionStorage.getItem(SESSION_KEY);
+      return raw ? (JSON.parse(raw) as UsuarioSesion) : null;
+    } catch {
+      return null;
+    }
+  });
   const [vista, setVista] = useState<VistaId>('fugas');
-  const [rol, setRol] = useState<RolPerfil>('Admin (Don Rigoberto / Gerencia)');
 
   const [csvBundle, setCsvBundle] = useState<CeibaCsvBundle | null>(null);
   const [cargandoCsv, setCargandoCsv] = useState(true);
@@ -347,53 +356,75 @@ export function App() {
     id: VistaId;
     label: string;
     icon: React.ReactNode;
-    roles: RolPerfil[];
+    roles: RolAcceso[];
   }[] = [
     {
       id: 'fugas',
       label: 'Dashboard de Fugas',
       icon: <BarChart3 className="w-4 h-4" />,
-      roles: ['Admin (Don Rigoberto / Gerencia)', 'Ventas y Caja', 'Bodega']
+      roles: ['Admin', 'Ventas y Caja', 'Bodega']
     },
     {
       id: 'pos',
       label: 'Punto de Venta (POS)',
       icon: <ShoppingCart className="w-4 h-4" />,
-      roles: ['Admin (Don Rigoberto / Gerencia)', 'Ventas y Caja']
+      roles: ['Admin', 'Ventas y Caja']
     },
     {
       id: 'ubicaciones',
       label: 'Ubicaciones y Trimestres',
       icon: <MapPin className="w-4 h-4" />,
-      roles: ['Admin (Don Rigoberto / Gerencia)', 'Bodega', 'Ventas y Caja']
+      roles: ['Admin', 'Bodega', 'Ventas y Caja']
     },
     {
       id: 'inventario',
       label: 'Inventario FEFO y Mermas',
       icon: <Boxes className="w-4 h-4" />,
-      roles: ['Admin (Don Rigoberto / Gerencia)', 'Bodega', 'Ventas y Caja']
+      roles: ['Admin', 'Bodega', 'Ventas y Caja']
     },
     {
       id: 'caja',
       label: 'Caja Ciega y Tarjetas',
       icon: <CreditCard className="w-4 h-4" />,
-      roles: ['Admin (Don Rigoberto / Gerencia)', 'Ventas y Caja']
+      roles: ['Admin', 'Ventas y Caja']
     },
     {
       id: 'compras',
       label: 'Compras 3-Way, CxC y Planilla',
       icon: <FileCheck2 className="w-4 h-4" />,
-      roles: ['Admin (Don Rigoberto / Gerencia)', 'Bodega']
+      roles: ['Admin', 'Bodega']
     },
     {
       id: 'datos',
       label: 'Carga CSV y Google Sheets',
       icon: <Database className="w-4 h-4" />,
-      roles: ['Admin (Don Rigoberto / Gerencia)']
+      roles: ['Admin']
     }
   ];
 
-  const itemsVisibles = navItems.filter((n) => n.roles.includes(rol));
+  const handleLoginSuccess = (nuevaSesion: UsuarioSesion) => {
+    setSesion(nuevaSesion);
+    sessionStorage.setItem(SESSION_KEY, JSON.stringify(nuevaSesion));
+    const vistaInicial: VistaId =
+      nuevaSesion.rol === 'Admin'
+        ? 'fugas'
+        : nuevaSesion.rol === 'Ventas y Caja'
+        ? 'pos'
+        : 'inventario';
+    setVista(vistaInicial);
+  };
+
+  const handleCerrarSesion = () => {
+    sessionStorage.removeItem(SESSION_KEY);
+    setSesion(null);
+  };
+
+  if (!sesion) {
+    return <LoginScreen empleados={empleados} onLoginSuccess={handleLoginSuccess} />;
+  }
+
+  const itemsVisibles = navItems.filter((n) => n.roles.includes(sesion.rol));
+  const vistaActualValida = itemsVisibles.some((i) => i.id === vista) ? vista : itemsVisibles[0].id;
 
   return (
     <div className="min-h-screen flex flex-col bg-[#F4F6F9] text-[#1E293B]">
@@ -413,7 +444,7 @@ export function App() {
               key={item.id}
               onClick={() => setVista(item.id)}
               className={`py-2 whitespace-nowrap shrink-0 border-b-2 transition-colors cursor-pointer ${
-                vista === item.id
+                vistaActualValida === item.id
                   ? 'border-[#D37897] text-slate-900 font-bold'
                   : 'border-transparent hover:text-slate-900'
               }`}
@@ -423,24 +454,18 @@ export function App() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-2 shrink-0">
-          <select
-            aria-label="Perfil activo"
-            value={rol}
-            onChange={(e) => {
-              const nuevoRol = e.target.value as RolPerfil;
-              setRol(nuevoRol);
-              const permitidos = navItems.filter((n) => n.roles.includes(nuevoRol));
-              if (!permitidos.some((n) => n.id === vista)) {
-                setVista(permitidos[0].id);
-              }
-            }}
-            className="h-9 px-3 rounded-lg border border-slate-200 bg-white text-xs font-semibold text-slate-800 whitespace-nowrap"
+        <div className="flex items-center gap-3 shrink-0">
+          <div className="hidden sm:block text-right">
+            <div className="text-xs font-bold text-slate-900 whitespace-nowrap">{sesion.nombre}</div>
+            <div className="text-[11px] text-slate-500 whitespace-nowrap">{sesion.rol}</div>
+          </div>
+          <button
+            onClick={handleCerrarSesion}
+            className="h-9 px-3 rounded-lg border border-slate-200 bg-white hover:bg-slate-50 text-xs font-semibold text-slate-700 flex items-center gap-1.5 cursor-pointer whitespace-nowrap"
           >
-            <option>Admin (Don Rigoberto / Gerencia)</option>
-            <option>Ventas y Caja</option>
-            <option>Bodega</option>
-          </select>
+            <LogOut className="w-3.5 h-3.5" />
+            Salir
+          </button>
         </div>
       </header>
 
@@ -454,7 +479,7 @@ export function App() {
               key={item.id}
               onClick={() => setVista(item.id)}
               className={`flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-xs font-semibold text-left transition-colors cursor-pointer ${
-                vista === item.id
+                vistaActualValida === item.id
                   ? 'bg-[#D37897] text-white'
                   : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
               }`}
@@ -471,7 +496,7 @@ export function App() {
               key={item.id}
               onClick={() => setVista(item.id)}
               className={`px-3 py-2 rounded-lg text-[11px] font-semibold whitespace-nowrap shrink-0 ${
-                vista === item.id ? 'bg-[#D37897] text-white' : 'text-slate-600'
+                vistaActualValida === item.id ? 'bg-[#D37897] text-white' : 'text-slate-600'
               }`}
             >
               {item.label}
@@ -480,7 +505,7 @@ export function App() {
         </div>
 
         <main className="flex-1 p-5 md:p-6 pb-20 md:pb-8 min-w-0">
-          {vista === 'fugas' && (
+          {vistaActualValida === 'fugas' && (
             <DashboardFugas
               resumenMensual={resumenMensual}
               categorias={categorias}
@@ -491,22 +516,22 @@ export function App() {
               desgloseCaja={desgloseCajaFn}
             />
           )}
-          {vista === 'pos' && (
+          {vistaActualValida === 'pos' && (
             <PosTerminal
               productos={productos}
               clientesFiado={clientesFiado}
               ventas={ventas}
               quiebres={quiebres}
-              usuarioNombre={rol}
+              usuarioNombre={sesion.nombre}
               onRegistrarVenta={handleRegistrarVenta}
               onAnularVenta={handleAnularVenta}
               onRegistrarQuiebre={(q) => setQuiebres((prev) => [q, ...prev])}
             />
           )}
-          {vista === 'ubicaciones' && (
+          {vistaActualValida === 'ubicaciones' && (
             <MapaUbicaciones productos={productos} onReubicarSku={handleReubicarSku} />
           )}
-          {vista === 'inventario' && (
+          {vistaActualValida === 'inventario' && (
             <InventarioFefo
               productos={productos}
               mermas={mermas}
@@ -515,10 +540,10 @@ export function App() {
               onAplicarConteoCiego={handleAplicarConteoCiego}
             />
           )}
-          {vista === 'caja' && (
-            <CajaTarjetas ventasEfectivoTurno={ventasEfectivoTurno} usuarioNombre={rol} />
+          {vistaActualValida === 'caja' && (
+            <CajaTarjetas ventasEfectivoTurno={ventasEfectivoTurno} usuarioNombre={sesion.nombre} />
           )}
-          {vista === 'compras' && (
+          {vistaActualValida === 'compras' && (
             <ComprasCxCPlanilla
               clientesFiado={clientesFiado}
               proveedores={proveedores}
@@ -527,7 +552,7 @@ export function App() {
               onToggleBloqueoFiado={handleToggleBloqueoFiado}
             />
           )}
-          {vista === 'datos' && (
+          {vistaActualValida === 'datos' && (
             <CargaDatosModelo
               bundle={csvBundle}
               cargando={cargandoCsv}
